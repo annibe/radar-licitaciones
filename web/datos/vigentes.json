@@ -124,80 +124,6 @@
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=mQtFRXBryzbqQ2GETVy5b3E7IiITgWHB0H2HrAwpIqKb8p%2b%2fDTlDcuG9T%2btKf62Pm08AeIbrMEKpcXkRUsiR5v4oImPF2P3hHfLaA3ibVQ%2bWFciynR3BNUk3dBySAJXOOkPEiwHrf0syHBWs0R4x59sdApwIvDs3030EnBUnOu96ScwgtkdozgiGnLC%2b%2bDOMNnWulmfx6WoSHvvM6GqfUBprXx2sx2nNe9j41P6Xq8FaI9nDGoPg7fW2F%2bFNIUXzcHgCWmuyuMhCs69OPvLzHJr5hUNy%2f9nxk%2bekBAjCNwLwij7cktkn6m4UM%2ft%2bw5Ty"
  },
  {
-  "codigo": "2332-142-LE26",
-  "nombre": "ADQUISICIÓN DE ORTOPANTOMÓGRAFO DIGITAL Y CBCT 3D PARA EL DEPARTAMENTO DE SALUD MUNICIPAL DE PUERTO MONTT",
-  "descripcion": "El Departamento de Salud Municipal de Puerto Montt, dentro de su estrategia de compras, tiene definido la “ADQUISICIÓN DE ORTOPANTOMÓGRAFO DIGITAL Y CBCT 3D PARA EL DEPARTAMENTO DE SALUD MUNICIPAL DE PUERTO MONTT”. Destinados a cubrir los requerimientos del Departamento de Salud Municipal y preservar la continuidad de las atenciones dentales a la comunidad de Puerto Montt.\r\n\r\nTodas las líneas se evaluarán de manera global y se adjudicarán a un solo proveedor, asegurando el suministro total del servicio.",
-  "estado": "Publicada",
-  "codigo_estado": "5",
-  "tipo": "LE",
-  "publicacion": "2026-11-26T15:11:57.557",
-  "cierre": "2026-12-07T15:00:00",
-  "monto": 70091000.0,
-  "moneda": "CLP",
-  "organismo": "I MUNICIPALIDAD DE PUERTO MONTT",
-  "unidad": "Oficina de Adquisiciones del Departamento de Salud",
-  "region": "Región de los Lagos ",
-  "comuna": "",
-  "categorias": [
-   "Artículos eléctricos y de iluminación / Equipamiento y artículos eléctricos / Equipamiento para distribución y transformación eléctrica",
-   "Equipamiento y suministros médicos / Equipos y suministros odontológicos / Equipo y suministros para imágenes dentales",
-   "Tecnologías de la información, telecomunicaciones y radiodifusión / Equipos informáticos y accesorios / Computadores"
-  ],
-  "requerimientos": {
-   "items": [
-    {
-     "producto": "Unidades de Rayos X dentales",
-     "categoria": "Equipamiento y suministros médicos / Equipos y suministros odontológicos / Equipo y suministros para imágenes dentales",
-     "cantidad": 1.0,
-     "unidad": "Unidad",
-     "detalle": "ORTOPANTOMÓGRAFO DIGITAL Y CBCT 3D, INCLUYE ACCESORIOS. SEGÚN BASES TÉCNICAS ADJUNTAS."
-    },
-    {
-     "producto": "Computadores de escritorio",
-     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Equipos informáticos y accesorios / Computadores",
-     "cantidad": 1.0,
-     "unidad": "Unidad",
-     "detalle": "PC. SEGÚN BASES TÉCNICAS ADJUNTAS."
-    },
-    {
-     "producto": "Fuentes de alimentación continua",
-     "categoria": "Artículos eléctricos y de iluminación / Equipamiento y artículos eléctricos / Equipamiento para distribución y transformación eléctrica",
-     "cantidad": 1.0,
-     "unidad": "Unidad",
-     "detalle": "UPS. SEGÚN BASES TÉCNICAS ADJUNTAS."
-    }
-   ],
-   "items_total": 3,
-   "etapas": 1,
-   "toma_razon": false,
-   "visita_terreno": null,
-   "direccion_visita": "",
-   "entrega_antecedentes": null,
-   "soporte_fisico": null,
-   "direccion_entrega": "",
-   "apertura_tecnica": "2026-12-07T15:00:00",
-   "apertura_economica": "2026-12-07T15:00:00",
-   "respuestas": "2026-12-02T18:00:00",
-   "estimada_adjudicacion": "2027-01-15T18:00:00",
-   "duracion": null,
-   "renovable": false,
-   "prohibiciones": "",
-   "extension_plazo": false,
-   "modalidad_pago": "pago a 30 días",
-   "estimacion": "precio referencial",
-   "monto_nota": "",
-   "financiamiento": "215-29-05",
-   "obras": false,
-   "reclamos_comprador": 2561,
-   "contacto": "Mauro Oyarzun",
-   "contacto_email": "",
-   "contacto_fono": ""
-  },
-  "visto": "2026-11-26",
-  "actualizado": "2026-11-26",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=fI76ZMsCgvMV1hC1dNXa0%2bMeu%2fqD53w5QNUu2zBt0RuiMaI7AyovvKgLYBdvGg9pKffIei4oIJWBBjvPovoUIZT4m2q8KJXz0c2P%2bcKeeBIh36%2bCLknpuHcBKXxgaVgZmPFEvyS3EfVtpPmSwlcJ%2b8N8QtJGstLu%2bahqUQSgodkHjeGJgEntQhQ090gP9Hh5b7tVL9JromEmZLo2GTZg5dXzBrKW%2fEvwxz%2fdIH%2baBgBFGDdkorBb%2b3NG2elwi18pK4JXXdkS5aZp8lNPayXeb9jR%2ft%2fosrQYXGNgNDk1MaWZSqHeI5SKACQD8KhKYhr5"
- },
- {
   "codigo": "2483-279-LE26",
   "nombre": "“SERVICIO HOSTING SITIO WEB MUNICIPAL DE QUILICURA DESARROLLO REDISEÑO HEADLESS”",
   "descripcion": "“SERVICIO HOSTING SITIO WEB MUNICIPAL DE QUILICURA DESARROLLO, REDISEÑO HEADLESS”\r\nDECRETO ALCALDICIO E. Nº4593 APRUEBA BASES",
@@ -312,6 +238,80 @@
   "visto": "2026-11-17",
   "actualizado": "2026-12-02",
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=RCre8VrQ9ZSUq%2feKL8U6H9JEGKnpn3zCz%2fn8Nsatw71Bs6q9%2bmczsTYZaAtzB2MCJemsB%2f9DgKq%2f0head8TSTMXYH8hyMTKq7eompcHJhuf3Xr7dVeq9fZXxB8nK%2fvRznq0R%2fgr5ZfqLbB302UmJMh3Aop9cIj914DMpQ7JuLfN9m2WIdClNVu0kZNMtvsrsTsAcMcTNQVOdN87kLBJkgc%2bUIs800xVCJ20A5jDksfvkklX5WXDrcBzsOcEgbjevfb8m%2fATtiA6btVCzx5i%2fccxOzvdAaaxw3Cp0Ym9OPmmHC2qy7Zt5Lh7qyJftCTPb"
+ },
+ {
+  "codigo": "2332-142-LE26",
+  "nombre": "ADQUISICIÓN DE ORTOPANTOMÓGRAFO DIGITAL Y CBCT 3D PARA EL DEPARTAMENTO DE SALUD MUNICIPAL DE PUERTO MONTT",
+  "descripcion": "El Departamento de Salud Municipal de Puerto Montt, dentro de su estrategia de compras, tiene definido la “ADQUISICIÓN DE ORTOPANTOMÓGRAFO DIGITAL Y CBCT 3D PARA EL DEPARTAMENTO DE SALUD MUNICIPAL DE PUERTO MONTT”. Destinados a cubrir los requerimientos del Departamento de Salud Municipal y preservar la continuidad de las atenciones dentales a la comunidad de Puerto Montt.\r\n\r\nTodas las líneas se evaluarán de manera global y se adjudicarán a un solo proveedor, asegurando el suministro total del servicio.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LE",
+  "publicacion": "2026-11-26T15:11:57.557",
+  "cierre": "2026-12-07T15:00:00",
+  "monto": 70091000.0,
+  "moneda": "CLP",
+  "organismo": "I MUNICIPALIDAD DE PUERTO MONTT",
+  "unidad": "Oficina de Adquisiciones del Departamento de Salud",
+  "region": "Región de los Lagos ",
+  "comuna": "",
+  "categorias": [
+   "Artículos eléctricos y de iluminación / Equipamiento y artículos eléctricos / Equipamiento para distribución y transformación eléctrica",
+   "Equipamiento y suministros médicos / Equipos y suministros odontológicos / Equipo y suministros para imágenes dentales",
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Equipos informáticos y accesorios / Computadores"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Unidades de Rayos X dentales",
+     "categoria": "Equipamiento y suministros médicos / Equipos y suministros odontológicos / Equipo y suministros para imágenes dentales",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "ORTOPANTOMÓGRAFO DIGITAL Y CBCT 3D, INCLUYE ACCESORIOS. SEGÚN BASES TÉCNICAS ADJUNTAS."
+    },
+    {
+     "producto": "Computadores de escritorio",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Equipos informáticos y accesorios / Computadores",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "PC. SEGÚN BASES TÉCNICAS ADJUNTAS."
+    },
+    {
+     "producto": "Fuentes de alimentación continua",
+     "categoria": "Artículos eléctricos y de iluminación / Equipamiento y artículos eléctricos / Equipamiento para distribución y transformación eléctrica",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "UPS. SEGÚN BASES TÉCNICAS ADJUNTAS."
+    }
+   ],
+   "items_total": 3,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-07T15:00:00",
+   "apertura_economica": "2026-12-07T15:00:00",
+   "respuestas": "2026-12-02T18:00:00",
+   "estimada_adjudicacion": "2027-01-15T18:00:00",
+   "duracion": null,
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "precio referencial",
+   "monto_nota": "",
+   "financiamiento": "215-29-05",
+   "obras": false,
+   "reclamos_comprador": 2563,
+   "contacto": "Mauro Oyarzun",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-11-26",
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=mGwCJZUMcH2OvmKTr3jItSx0fD3WuZmEHa%2fL9qdTlPLb%2baKPj%2fjx20%2boO3u%2foCPW0%2b3XYHd6bkzuAxGEK6UtK3l%2fbfshPFZcFsYR8fwc6Cb%2fq8sOMITngRuGnv3MY%2bG8AGp1Z2Rqo1RK7VvLmX2ZOeujSTCNMlFa%2ftgQAmIpPIp86ZQ859vKn37tVAAhw04z6v6CvhWv4zXnwVvq%2btkubSHQDOoH1YYCWeXGElxNOPtudVqWy1ZQME2bEHb%2fApeEcUQ63BObrdTI9PZokuFh86X7AkFRdozVmaIOZ7wkEJhKwqpKBht25hsHLs6QOrB4"
  },
  {
   "codigo": "1082957-40-LE26",
@@ -833,199 +833,6 @@
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=uSFfdW%2bF2caAPlcAiBha0QoQAKlvxMoh1YbpXr%2bMBgy7wRolZmwDPxBZCyjU5AINXVvHkIezBmNGBvoJVzY73n54VXOt3WfYEirNfzJytEfcUMMjPaEKgvXGqDFdmo71fQWKwLqnBgDDoMU2MtJ9Hr1wiYqhT6tREIyoZmj1VJrfRq9%2f%2fSYpajrW6nmqhIssnn3NGWv%2bX6C7w2DSCWrE9jFGspY1KsMUtqCbezwj%2fRdrEPz7bQaNOPjAllc9kMdzNW8sO7NFr8XIjOmmb%2fx8QoSb39nAZEhm9EO7udw9p7RwUWD0%2fqCB8Pn61rtK8XrM"
  },
  {
-  "codigo": "2445-155-LE26",
-  "nombre": "TOTEMS METALICOS AUTOSOPORTADOS CONVENIO MAIS",
-  "descripcion": "ADQUISICION DE TOTEMS METALICOS AUTOSOPORTADOS PARA CONVENIO MAIS 2026",
-  "estado": "Publicada",
-  "codigo_estado": "5",
-  "tipo": "LE",
-  "publicacion": "2026-11-27T09:29:38.527",
-  "cierre": "2026-12-07T15:30:00",
-  "monto": 24500000.0,
-  "moneda": "CLP",
-  "organismo": "I MUNICIPALIDAD DE CURICO",
-  "unidad": "Salud - Adquisiciones",
-  "region": "Región del Maule ",
-  "comuna": "Curicó",
-  "categorias": [
-   "Artículos de fabricación y producción / Artículos de ferretería / Soportes y puntales"
-  ],
-  "requerimientos": {
-   "items": [
-    {
-     "producto": "Soporte de pared",
-     "categoria": "Artículos de fabricación y producción / Artículos de ferretería / Soportes y puntales",
-     "cantidad": 10.0,
-     "unidad": "Unidad",
-     "detalle": "TOTEMS VERTICAL TIPO PEDESTAL, DE USO PUBLICO, CON PANTALLA TACTIL FRONTAL, GABINETE METALICO CERRADO, ESPACIO PARA EQUIPO COMPUTACIONAL, CABLEADO INTERNO E IMPRESORA INTEGRADA O ALOJADA EN EL CUERPO DEL EQUIPO, Y DEBE CONSIDERAR COMO MINIMO LO QUE SE DET"
-    }
-   ],
-   "items_total": 1,
-   "etapas": 1,
-   "toma_razon": false,
-   "visita_terreno": null,
-   "direccion_visita": "",
-   "entrega_antecedentes": null,
-   "soporte_fisico": null,
-   "direccion_entrega": "",
-   "apertura_tecnica": "2026-12-07T15:31:00",
-   "apertura_economica": "2026-12-07T15:31:00",
-   "respuestas": "2026-12-04T17:01:00",
-   "estimada_adjudicacion": "2026-12-24T15:03:00",
-   "duracion": null,
-   "renovable": false,
-   "prohibiciones": "el adjudicatario no podra ceder ni transferir a terceros, total o parcialmente, los derechos y obligaciones derivados  de la presente contratacion, salvo en aquellos casos expresamente permitidos por la normativa vigente.",
-   "extension_plazo": false,
-   "modalidad_pago": "pago a 30 días",
-   "estimacion": "precio referencial",
-   "monto_nota": "LEY 19.886 COMPRAS Y CONTRATACIONES PUBLICAS",
-   "financiamiento": "215.29.05.999.000",
-   "obras": false,
-   "reclamos_comprador": 1128,
-   "contacto": "JOSE MIGUEL LILLO MUÑOZ",
-   "contacto_email": "",
-   "contacto_fono": ""
-  },
-  "visto": "2026-11-27",
-  "actualizado": "2026-11-27",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=YRiyRaD%2fI7pL6jXd9y6tlb3GPFaWfpxbuZb90VhuV2t2FDwAl%2bwLrZ5EZFUvTpKKPp9%2boQ0NZvhRSou8CAtOlimBQUo4oOdmu2lOcb6alqDBJ5adCxdRUhTBV09c09u%2foz62TIQlnzd0xOzV8aqdoqtm0PkLAC1J4aXmbCpxXfsOH2qzrBNVu9PR9JMg1sSTXWH6ULIqVH4G7aW0Qs9Ch1uVwf9rMNc9qDH0PT5CKNINvM%2bXRYhQONsneGOFs%2fbQ7QQA1UHZSvdWt%2bcO8NxatDmXusesAFO%2fBFYWQ0twGCVbN3Fe%2fQJ%2fPGVa3N5wP2Bb"
- },
- {
-  "codigo": "5420-28-LP26",
-  "nombre": "Adquisición de software y equipos informáticos",
-  "descripcion": "Adquisición de software, equipos, periféricos y accesorios informáticos destinados a fortalecer las capacidades tecnológicas y operativas del Gobierno Regional de Arica y Parinacota, conforme a las especificaciones técnicas establecidas en las bases de licitación, considerando 11 líneas de productos de adjudicación independiente.",
-  "estado": "Publicada",
-  "codigo_estado": "5",
-  "tipo": "LP",
-  "publicacion": "2026-11-25T19:00:23.52",
-  "cierre": "2026-12-07T15:30:00",
-  "monto": 77982000.0,
-  "moneda": "CLP",
-  "organismo": "GOBIERNO REGIONAL DE ARICA-PARINACOTA",
-  "unidad": "Gobierno Regional de Arica y Parinacota",
-  "region": "Región de Arica y Parinacota",
-  "comuna": "Arica",
-  "categorias": [
-   "Artículos eléctricos y de iluminación / Equipamiento y artículos eléctricos / Equipamiento para distribución y transformación eléctrica",
-   "Artículos eléctricos y de iluminación / Equipamiento y artículos eléctricos / Interruptores, controles y releés",
-   "Equipos y suministros de imprenta, fotográficos y audiovisuales / Equipos de composición y presentación audiovisual / Equipos, hardware y controladores para sistemas de teleconferencia y videoconferencia",
-   "Tecnologías de la información, telecomunicaciones y radiodifusión / Componentes para tecnología de la información, difusión o telecomunicaciones / Dispositivos de soporte de almacenamiento",
-   "Tecnologías de la información, telecomunicaciones y radiodifusión / Equipos informáticos y accesorios / Computadores",
-   "Tecnologías de la información, telecomunicaciones y radiodifusión / Equipos informáticos y accesorios / Impresoras",
-   "Tecnologías de la información, telecomunicaciones y radiodifusión / Equipos informáticos y accesorios / Pantallas o monitores de computador",
-   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión"
-  ],
-  "requerimientos": {
-   "items": [
-    {
-     "producto": "Computadores personales",
-     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Equipos informáticos y accesorios / Computadores",
-     "cantidad": 3.0,
-     "unidad": "Unidad",
-     "detalle": "Estación de trabajo"
-    },
-    {
-     "producto": "Monitores o pantallas de visualización en cristal líquido (LCD)",
-     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Equipos informáticos y accesorios / Pantallas o monitores de computador",
-     "cantidad": 2.0,
-     "unidad": "Unidad",
-     "detalle": "Monitor profesional 4K"
-    },
-    {
-     "producto": "Impresoras multifunción o multifuncionales",
-     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Equipos informáticos y accesorios / Impresoras",
-     "cantidad": 12.0,
-     "unidad": "Unidad",
-     "detalle": "Multifuncionales y tóner"
-    },
-    {
-     "producto": "Sistemas de aprendizaje a distancia",
-     "categoria": "Equipos y suministros de imprenta, fotográficos y audiovisuales / Equipos de composición y presentación audiovisual / Equipos, hardware y controladores para sistemas de teleconferencia y videoconferencia",
-     "cantidad": 3.0,
-     "unidad": "Unidad",
-     "detalle": "Pizarra interactiva y sistema audiovisual"
-    },
-    {
-     "producto": "Controles o conmutadores de palanca de control",
-     "categoria": "Artículos eléctricos y de iluminación / Equipamiento y artículos eléctricos / Interruptores, controles y releés",
-     "cantidad": 4.0,
-     "unidad": "Unidad",
-     "detalle": "Presentador láser"
-    },
-    {
-     "producto": "Computadores portátiles tipo Tablet PC",
-     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Equipos informáticos y accesorios / Computadores",
-     "cantidad": 6.0,
-     "unidad": "Unidad",
-     "detalle": "Tablet y accesorios"
-    },
-    {
-     "producto": "Unidades de suministro de energía",
-     "categoria": "Artículos eléctricos y de iluminación / Equipamiento y artículos eléctricos / Equipamiento para distribución y transformación eléctrica",
-     "cantidad": 1.0,
-     "unidad": "Unidad",
-     "detalle": "Estación de energía portátil"
-    },
-    {
-     "producto": "Discos duros",
-     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Componentes para tecnología de la información, difusión o telecomunicaciones / Dispositivos de soporte de almacenamiento",
-     "cantidad": 4.0,
-     "unidad": "Unidad",
-     "detalle": "SSD externo 1 TB"
-    },
-    {
-     "producto": "Software de gestión de licencias",
-     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
-     "cantidad": 8.0,
-     "unidad": "Unidad",
-     "detalle": "Power BI pro"
-    },
-    {
-     "producto": "Software médico",
-     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software específico para la industria",
-     "cantidad": 20.0,
-     "unidad": "Unidad",
-     "detalle": "Chat GPT Business"
-    },
-    {
-     "producto": "Programas de gestión de proyectos",
-     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
-     "cantidad": 10.0,
-     "unidad": "Unidad",
-     "detalle": "Software de gestión de proyectos."
-    }
-   ],
-   "items_total": 11,
-   "etapas": 1,
-   "toma_razon": false,
-   "visita_terreno": null,
-   "direccion_visita": "",
-   "entrega_antecedentes": null,
-   "soporte_fisico": null,
-   "direccion_entrega": "",
-   "apertura_tecnica": "2026-12-07T15:31:00",
-   "apertura_economica": "2026-12-07T15:31:00",
-   "respuestas": "2026-11-30T21:00:00",
-   "estimada_adjudicacion": "2026-12-28T19:00:00",
-   "duracion": null,
-   "renovable": false,
-   "prohibiciones": "",
-   "extension_plazo": false,
-   "modalidad_pago": "pago a 30 días",
-   "estimacion": "presupuesto disponible",
-   "monto_nota": "Monto correspondiente al presupuesto disponible para la adquisición de software, equipos, periféricos y accesorios informáticos, distribuido en 11 líneas de productos, conforme a las bases de licitación.",
-   "financiamiento": "",
-   "obras": false,
-   "reclamos_comprador": 19,
-   "contacto": "Pamela Guillén Montecino",
-   "contacto_email": "",
-   "contacto_fono": ""
-  },
-  "visto": "2026-11-26",
-  "actualizado": "2026-11-26",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=m%2fIwGjlHA3YhpYwe%2fWfemM8wjANXuyeHjhSfqI47drVaEAomlaUvA58nX00hyUCciDELsO7LM103dW7pIWvAbKttKFDIV%2bZdF5iR5CmnvB36oV4qpvGATSxVTrA7U8lXxSgIOVXhfFZ%2fYmj67Taf2uCOD31QBzo7%2fM4dOzGw0cp6OH2lknTtXHLgUpw%2fkXtlIl38xaV869lmCrvWMzDPrBqwuTuz3tsXlmAC11U9Yk0j4NCPRubwsfCDlRh24ql%2fWZ%2b0M%2fQ%2fl20AWFLE%2bQz6mIhjg4uW8J3Y1SBQCkSZH6o%2fJ77IRhrsTOdKx61xaXWx"
- },
- {
   "codigo": "1386073-25-LE26",
   "nombre": "SERVICIO DE RENOVACIÓN INTEGRAL DEL SITIO WEB INSTITUCIONAL DE LA CORPORACIÓN CULTURAL DE LAS CONDES INCLUYENDO DESARROLLO IMPLEMENTACIÓN HOSTING Y MANTENCIÓN",
   "descripcion": "Desarrollar una adecuada arquitectura de la página web, para que sea una plataforma web única e integrada para la Corporación Cultural de Las Condes que refleje su identidad y actividad, incluyendo todas sus sedes y eventos, mejorando la experiencia del usuario y facilitando la compra de entradas, con un diseño moderno, responsivo y accesible. La contratación comprende dos componentes: (1) el desarrollo e implementación del sitio web, y (2) el servicio de mantención, configuración y operación del sitio por 24 meses posteriores a su puesta en producción.",
@@ -1140,6 +947,199 @@
   "visto": "2026-11-25",
   "actualizado": "2026-12-02",
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=4ARbI3NDR23TJgSteba%2fUXt3aHL%2byQf1RmWnzV9ahJ%2b33QX39PA21dGJTmXWnnn4dFxAICUgdjYsRF4O1KJGN%2fLhl36DdcJ8%2fMzrxJ16heTlag7otXcmEzNjDpsdZhquOs%2f7UuZ9Tw4NSWapGoDwUKu%2bj9h2DshaTu0X51sRbcs0%2bIN%2bB57Q%2bKaeNqrQwm5Wd%2fvU3rRgOElQ%2fudEI2vtYZgS6N%2flYUJ7m%2bdOIeM1HnBDVccJBbGecDTsfXhZwjQGtS5I45VvTdPE2xLgkAYUEu7ml6MghabCk93QLvvgq2hRWC3Rm6BKjaKBvPZwdppw"
+ },
+ {
+  "codigo": "2445-155-LE26",
+  "nombre": "TOTEMS METALICOS AUTOSOPORTADOS CONVENIO MAIS",
+  "descripcion": "ADQUISICION DE TOTEMS METALICOS AUTOSOPORTADOS PARA CONVENIO MAIS 2026",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LE",
+  "publicacion": "2026-11-27T09:29:38.527",
+  "cierre": "2026-12-07T15:30:00",
+  "monto": 24500000.0,
+  "moneda": "CLP",
+  "organismo": "I MUNICIPALIDAD DE CURICO",
+  "unidad": "Salud - Adquisiciones",
+  "region": "Región del Maule ",
+  "comuna": "Curicó",
+  "categorias": [
+   "Artículos de fabricación y producción / Artículos de ferretería / Soportes y puntales"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Soporte de pared",
+     "categoria": "Artículos de fabricación y producción / Artículos de ferretería / Soportes y puntales",
+     "cantidad": 10.0,
+     "unidad": "Unidad",
+     "detalle": "TOTEMS VERTICAL TIPO PEDESTAL, DE USO PUBLICO, CON PANTALLA TACTIL FRONTAL, GABINETE METALICO CERRADO, ESPACIO PARA EQUIPO COMPUTACIONAL, CABLEADO INTERNO E IMPRESORA INTEGRADA O ALOJADA EN EL CUERPO DEL EQUIPO, Y DEBE CONSIDERAR COMO MINIMO LO QUE SE DET"
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-07T15:31:00",
+   "apertura_economica": "2026-12-07T15:31:00",
+   "respuestas": "2026-12-04T17:01:00",
+   "estimada_adjudicacion": "2026-12-24T15:03:00",
+   "duracion": null,
+   "renovable": false,
+   "prohibiciones": "el adjudicatario no podra ceder ni transferir a terceros, total o parcialmente, los derechos y obligaciones derivados  de la presente contratacion, salvo en aquellos casos expresamente permitidos por la normativa vigente.",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "precio referencial",
+   "monto_nota": "LEY 19.886 COMPRAS Y CONTRATACIONES PUBLICAS",
+   "financiamiento": "215.29.05.999.000",
+   "obras": false,
+   "reclamos_comprador": 1128,
+   "contacto": "JOSE MIGUEL LILLO MUÑOZ",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-11-27",
+  "actualizado": "2026-11-27",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=YRiyRaD%2fI7pL6jXd9y6tlb3GPFaWfpxbuZb90VhuV2t2FDwAl%2bwLrZ5EZFUvTpKKPp9%2boQ0NZvhRSou8CAtOlimBQUo4oOdmu2lOcb6alqDBJ5adCxdRUhTBV09c09u%2foz62TIQlnzd0xOzV8aqdoqtm0PkLAC1J4aXmbCpxXfsOH2qzrBNVu9PR9JMg1sSTXWH6ULIqVH4G7aW0Qs9Ch1uVwf9rMNc9qDH0PT5CKNINvM%2bXRYhQONsneGOFs%2fbQ7QQA1UHZSvdWt%2bcO8NxatDmXusesAFO%2fBFYWQ0twGCVbN3Fe%2fQJ%2fPGVa3N5wP2Bb"
+ },
+ {
+  "codigo": "5420-28-LP26",
+  "nombre": "Adquisición de software y equipos informáticos",
+  "descripcion": "Adquisición de software, equipos, periféricos y accesorios informáticos destinados a fortalecer las capacidades tecnológicas y operativas del Gobierno Regional de Arica y Parinacota, conforme a las especificaciones técnicas establecidas en las bases de licitación, considerando 11 líneas de productos de adjudicación independiente.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LP",
+  "publicacion": "2026-11-25T19:00:00",
+  "cierre": "2026-12-07T15:30:00",
+  "monto": 77982000.0,
+  "moneda": "CLP",
+  "organismo": "GOBIERNO REGIONAL DE ARICA-PARINACOTA",
+  "unidad": "Gobierno Regional de Arica y Parinacota",
+  "region": "Región de Arica y Parinacota",
+  "comuna": "Arica",
+  "categorias": [
+   "Artículos eléctricos y de iluminación / Equipamiento y artículos eléctricos / Equipamiento para distribución y transformación eléctrica",
+   "Artículos eléctricos y de iluminación / Equipamiento y artículos eléctricos / Interruptores, controles y releés",
+   "Equipos y suministros de imprenta, fotográficos y audiovisuales / Equipos de composición y presentación audiovisual / Equipos, hardware y controladores para sistemas de teleconferencia y videoconferencia",
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Componentes para tecnología de la información, difusión o telecomunicaciones / Dispositivos de soporte de almacenamiento",
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Equipos informáticos y accesorios / Computadores",
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Equipos informáticos y accesorios / Impresoras",
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Equipos informáticos y accesorios / Pantallas o monitores de computador",
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Computadores personales",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Equipos informáticos y accesorios / Computadores",
+     "cantidad": 3.0,
+     "unidad": "Unidad",
+     "detalle": "Estación de trabajo"
+    },
+    {
+     "producto": "Monitores o pantallas de visualización en cristal líquido (LCD)",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Equipos informáticos y accesorios / Pantallas o monitores de computador",
+     "cantidad": 2.0,
+     "unidad": "Unidad",
+     "detalle": "Monitor profesional 4K"
+    },
+    {
+     "producto": "Impresoras multifunción o multifuncionales",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Equipos informáticos y accesorios / Impresoras",
+     "cantidad": 12.0,
+     "unidad": "Unidad",
+     "detalle": "Multifuncionales y tóner"
+    },
+    {
+     "producto": "Sistemas de aprendizaje a distancia",
+     "categoria": "Equipos y suministros de imprenta, fotográficos y audiovisuales / Equipos de composición y presentación audiovisual / Equipos, hardware y controladores para sistemas de teleconferencia y videoconferencia",
+     "cantidad": 3.0,
+     "unidad": "Unidad",
+     "detalle": "Pizarra interactiva y sistema audiovisual"
+    },
+    {
+     "producto": "Controles o conmutadores de palanca de control",
+     "categoria": "Artículos eléctricos y de iluminación / Equipamiento y artículos eléctricos / Interruptores, controles y releés",
+     "cantidad": 4.0,
+     "unidad": "Unidad",
+     "detalle": "Presentador láser"
+    },
+    {
+     "producto": "Computadores portátiles tipo Tablet PC",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Equipos informáticos y accesorios / Computadores",
+     "cantidad": 6.0,
+     "unidad": "Unidad",
+     "detalle": "Tablet y accesorios"
+    },
+    {
+     "producto": "Unidades de suministro de energía",
+     "categoria": "Artículos eléctricos y de iluminación / Equipamiento y artículos eléctricos / Equipamiento para distribución y transformación eléctrica",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "Estación de energía portátil"
+    },
+    {
+     "producto": "Discos duros",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Componentes para tecnología de la información, difusión o telecomunicaciones / Dispositivos de soporte de almacenamiento",
+     "cantidad": 4.0,
+     "unidad": "Unidad",
+     "detalle": "SSD externo 1 TB"
+    },
+    {
+     "producto": "Software de gestión de licencias",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "cantidad": 8.0,
+     "unidad": "Unidad",
+     "detalle": "Power BI pro"
+    },
+    {
+     "producto": "Software médico",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software específico para la industria",
+     "cantidad": 20.0,
+     "unidad": "Unidad",
+     "detalle": "Chat GPT Business"
+    },
+    {
+     "producto": "Programas de gestión de proyectos",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "cantidad": 10.0,
+     "unidad": "Unidad",
+     "detalle": "Software de gestión de proyectos."
+    }
+   ],
+   "items_total": 11,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-07T15:31:00",
+   "apertura_economica": "2026-12-07T15:31:00",
+   "respuestas": "2026-12-02T09:00:00",
+   "estimada_adjudicacion": "2026-12-28T19:00:00",
+   "duracion": null,
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "presupuesto disponible",
+   "monto_nota": "Monto correspondiente al presupuesto disponible para la adquisición de software, equipos, periféricos y accesorios informáticos, distribuido en 11 líneas de productos, conforme a las bases de licitación.",
+   "financiamiento": "",
+   "obras": false,
+   "reclamos_comprador": 19,
+   "contacto": "Pamela Guillén Montecino",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-11-26",
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=M7KrP2oYRvqeXrOHiUhW%2bUmqkwZ1WdmpAtu2lCd1aM%2brKOzAbZFYFNuZtXfjIZH0qFD6Pm9ZE8%2fQRYxBydf7I8i7ZkTDfOtDDUd8NikWcoiJXhZo03UXcdI29HeaP7ShTjrz5c8oFR%2fLRLcKCzwe8mZDg9gY5gdDDQs3POxKMQdxSLBBMTjyBD5gp6Kp4mzoIp2qyjufsupIysXWc6kvk%2f7TSFPkLhzXouWGgiB108%2bSg%2b5GP6EaRgSHP1jZgM7tnycFar5PgkHwCt29ivRtSZjZM9LUSyi21m6kb5psw%2bUjNpv7nkCIk3Mng3HNFWC9"
  },
  {
   "codigo": "2713-221-LE26",
@@ -1490,64 +1490,6 @@
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=kKjIHiFRcxqPIVIx14WyI%2f%2fjYjf6sdxOGx%2bd81%2b2JstKkFUSoTFb4CTeuRUX0AVwK%2bHguxXWTH4rpEpdrtukEOfWo%2fiCghzTis0Q7q9vnvgicTIx32eoCUJ8JMWnrD0Nj9tAsd9u6erXQOacyukKh9XXmHNsQvWHlqia2Eb%2bJ3bUN7Ex8uAJzI3CnkDlOxIHdyoJtaYb1C6NbwtZRqVFE8%2bBFVN9v%2bem3TWg00zyR5fZHmqhfHB0m6PbD1RAkl4CBHP%2bsCJihalYUDcOxvuNCwYQqJ8T8NRW8GaCnieVFRk%2bqw7%2b8phFsHOB3KN5JNiW"
  },
  {
-  "codigo": "5190-31-LE26",
-  "nombre": "ÁREA PERSONAL - SOFTWARE DE GESTION DEL PERSONAL",
-  "descripcion": "Procurar la contratación del servicio de software financiero de emisión de documentos tributarios electrónicos para el Departamento de Contabilidad y Finanzas, dependiente de la Jefatura Nacional de Bienestar y Calidad de Vida.",
-  "estado": "Publicada",
-  "codigo_estado": "5",
-  "tipo": "LE",
-  "publicacion": "2026-11-26T15:51:55.69",
-  "cierre": "2026-12-07T17:00:00",
-  "monto": 25500000.0,
-  "moneda": "CLP",
-  "organismo": "POLICIA DE INVESTIGACIONES DE CHILE",
-  "unidad": "JENABIEN",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "Santiago Centro",
-  "categorias": [
-   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión"
-  ],
-  "requerimientos": {
-   "items": [
-    {
-     "producto": "Software de gestión de recursos humanos",
-     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
-     "cantidad": 1.0,
-     "unidad": "Unidad no definida",
-     "detalle": "Software de gestión laboral de250 funcionarios de Jefatura Nacional de Bienestar (remuneraciones, asistencia, firma electrónica y desempeño) por 24 meses, según especificaciones en cuadro de postulación adjunto obligatorio"
-    }
-   ],
-   "items_total": 1,
-   "etapas": 1,
-   "toma_razon": false,
-   "visita_terreno": null,
-   "direccion_visita": "",
-   "entrega_antecedentes": null,
-   "soporte_fisico": null,
-   "direccion_entrega": "",
-   "apertura_tecnica": "2026-12-07T17:01:00",
-   "apertura_economica": "2026-12-07T17:01:00",
-   "respuestas": "2026-12-03T17:00:00",
-   "estimada_adjudicacion": "2026-12-21T17:00:00",
-   "duracion": "24 meses",
-   "renovable": false,
-   "prohibiciones": "",
-   "extension_plazo": false,
-   "modalidad_pago": "pago a 30 días",
-   "estimacion": "presupuesto disponible",
-   "monto_nota": "Presupuesto disponible de 25.500.000 IVA incluido en Patrimonio de Afectación Fiscal por 24 meses, según Minuta SIDE OOR-0658684-2026 del 23.NOV.2026 que incide en Minuta SIDE OOR 0649942-2026 del 18.NOV.2026, Certificado de Disponibilidad Presupuesta",
-   "financiamiento": "Patrimonio de Afectación Fiscal, Ley N°18.714",
-   "obras": false,
-   "reclamos_comprador": 468,
-   "contacto": "Profesional AC Evelyn Alejandra Ravanal Millán",
-   "contacto_email": "",
-   "contacto_fono": ""
-  },
-  "visto": "2026-11-26",
-  "actualizado": "2026-11-26",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=FRSM4frNJZyLAL1AhkmYHjv1hrJzT6s3Ee%2fQ%2fhPZrGLyoCqFycN%2baCTTzuyL7gEbE%2fuiJCZukdjSFztsK4WgBlZqYbWSbnboJb1fJXCqC8Oqlsuou6Bx1kyWykY03nMJfEzl3yH3kSR7X9Os6xV1nJjJljvxUqimc5BzFe6rRo16jVl3SW2XtoruLgf9IrGd4pkHbPnSKF2Wl0q7haWiQR3QtcCDg0RW0jGsyoBblK8vt19I4I%2fli%2fSE8H6FteoMlfAHZWO%2fxYnWJcGc1Q%2bnSsvJQPZuZrCm%2bueOCuzllVlNWSicismpMLbQCJzkcvwz"
- },
- {
   "codigo": "1195104-23-LP26",
   "nombre": "Licencias de software por línea de producto",
   "descripcion": "La presente adquisición tiene como objetivo comprar las licencias de uso de software y mantener continuidad operativa del servicio.",
@@ -1653,6 +1595,64 @@
   "visto": "2026-11-25",
   "actualizado": "2026-12-02",
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=A7D5zKf0jQQ4HdDvVEUx0L%2bybnCP5ieJ5qfhvtnzdgkSg255N0Gc0l3Q2s1miE0bHkB0UKOEkMz5T1WsXkydUZsemqrFswFFKLFFnjr0uPa%2bCUuWjn1NCsgWlhRvc9wvGASTtmhP7jmVzwRjXVygxo9au%2bIiRuQLNATWaC0UZbgqawWUXVYsDl4LaZBbdtZosFOObUYr10j%2bnQtBwM3EKqu4oQXJ0KQkUl6J2%2fSnwSTm3miaCgyG17h1i2lDW2RNWxlCvQmWYXvMNo%2bjlfS3ohvs3ZolJmSWUMDz9j%2fwwR7%2ft852FbS1%2bzXjY0Pmpp6E"
+ },
+ {
+  "codigo": "5190-31-LE26",
+  "nombre": "ÁREA PERSONAL - SOFTWARE DE GESTION DEL PERSONAL",
+  "descripcion": "Procurar la contratación del servicio de software financiero de emisión de documentos tributarios electrónicos para el Departamento de Contabilidad y Finanzas, dependiente de la Jefatura Nacional de Bienestar y Calidad de Vida.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LE",
+  "publicacion": "2026-11-26T15:51:55.69",
+  "cierre": "2026-12-07T17:00:00",
+  "monto": 25500000.0,
+  "moneda": "CLP",
+  "organismo": "POLICIA DE INVESTIGACIONES DE CHILE",
+  "unidad": "JENABIEN",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "Santiago Centro",
+  "categorias": [
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Software de gestión de recursos humanos",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "cantidad": 1.0,
+     "unidad": "Unidad no definida",
+     "detalle": "Software de gestión laboral de250 funcionarios de Jefatura Nacional de Bienestar (remuneraciones, asistencia, firma electrónica y desempeño) por 24 meses, según especificaciones en cuadro de postulación adjunto obligatorio"
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-07T17:01:00",
+   "apertura_economica": "2026-12-07T17:01:00",
+   "respuestas": "2026-12-03T17:00:00",
+   "estimada_adjudicacion": "2026-12-21T17:00:00",
+   "duracion": "24 meses",
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "presupuesto disponible",
+   "monto_nota": "Presupuesto disponible de 25.500.000 IVA incluido en Patrimonio de Afectación Fiscal por 24 meses, según Minuta SIDE OOR-0658684-2026 del 23.NOV.2026 que incide en Minuta SIDE OOR 0649942-2026 del 18.NOV.2026, Certificado de Disponibilidad Presupuesta",
+   "financiamiento": "Patrimonio de Afectación Fiscal, Ley N°18.714",
+   "obras": false,
+   "reclamos_comprador": 469,
+   "contacto": "Profesional AC Evelyn Alejandra Ravanal Millán",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-11-26",
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=6ZwMk1430a%2foiK5m3H5fKHJFKB9ZrLM5QsoIIR3KYmRpJWLBzENMDUZFhdeDDyL4o1XVuDH6VJab70voCYfJE2jJAJTxlqsJwWmyu0YzsQ4bUMCQN8BXynBJVsWcMSZmtZeOwWWHjLP4yz%2fI04ddRMzJIK%2b%2bFy81BLlxCHqJx96CFRKrsv%2bSVzkgn9tjRcpjQSvPK4jSsejmwuLIDTYORxbcGC21luvEpscBs9GXpYZauTVMYUYBqvZj1q7%2fdPigt30czzc4xse2dEg6RkmieXIsbnOf8UpztNdtCOMtP7igm0eHVtmcxJZ0mwfVa2uq"
  },
  {
   "codigo": "1658-286-B226",
@@ -1781,8 +1781,183 @@
    "contacto_fono": ""
   },
   "visto": "2026-11-12",
-  "actualizado": "2026-11-26",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=jdf9bwp118Ex93m%2bGR9AWIJwcE3ftRAFxWdMA9LVbuzU9yKbDobNN%2fLojM1AWykOF7zYHzTf36yV9gpQ2Oq5oAz2xxsukscfBhJ%2bkUgcrP2YvazYNDdtKomRoZNKTEzYadR3nNYOklKQjatVv7jFactRSyf6ptau%2fHZoRG7iqahpGJ84ed7U1gM%2b26e%2flV9UJic8PB%2fs7F5GnE6draSuyvcb3yijmGKoZ9E5869I8MD4AdOwQVDIXuBoYmE7UJ6E08mJlU220T601auC7olXgkbbW9DU%2fKTp0gJutbXsbZCpM65xUC86%2b4iB1z5RVH96"
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=QyyLlxBJwz%2bUpBzOL6cCV0ntmtnphlSADU9UnZbFmS8ma9%2bP5blGGI8zdPYb%2bvYgGKZzXIXhDwofnUWwZjkwbGG83OvgsxqT%2b8og6Rmf9JJm5Hvicx7LMD50nn1FFjj%2fyFCMyep7RXeU0aZ0VYbpB1Zco7NxZ0aan1%2bAg%2fWjaDrFTRjtzJ14vDQjlezfAs%2bFx4mKGn8piQ7OYqFId5EUOrI04%2bLebN7%2fiZ4%2bV8NAK5tgeehyTuYTe%2fRQApm9WXb7ZCHjO0FxnNzkWOtyyZB0frXcfsqBVFLMv1lVD%2br4NV%2f843CYUuUHKh21eGH8tZf3"
+ },
+ {
+  "codigo": "4469-267-L126",
+  "nombre": "SC 40878(CS) ADQUISICION DE EQUIPOS PARA LABORATORIOS DEFICITARIOS INGENIERIA INFORMATICA SAN FELIPE",
+  "descripcion": "SC 40878(CS) ADQUISICION DE EQUIPOS PARA LABORATORIOS DEFICITARIOS INGENIERIA INFORMATICA SAN FELIPE",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "L1",
+  "publicacion": "2026-12-02T08:33:52.52",
+  "cierre": "2026-12-09T15:00:00",
+  "monto": 2260587.0,
+  "moneda": "CLP",
+  "organismo": "UNIVERSIDAD DE PLAYA ANCHA DE CIENCIAS DE LA EDUCACION",
+  "unidad": "ADQUISICIONES",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "Maipú",
+  "categorias": [
+   "Equipamiento y suministros médicos / Productos quirúrgicos / Instrumentos de especialidad oftálmica y productos relacionados",
+   "Equipos y suministros de imprenta, fotográficos y audiovisuales / Equipos de composición y presentación audiovisual / Atriles, sistemas de sonido y accesorios",
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Componentes para tecnología de la información, difusión o telecomunicaciones / Tarjetas de sistema",
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Equipos informáticos y accesorios / Impresoras"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Tarjetas de interfaz de red",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Componentes para tecnología de la información, difusión o telecomunicaciones / Tarjetas de sistema",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "TARJETA DE DESARROLLO ESP32 DE 38 PINES CON WIFI\nY BLUETOOTH"
+    },
+    {
+     "producto": "Tarjetas de interfaz de red",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Componentes para tecnología de la información, difusión o telecomunicaciones / Tarjetas de sistema",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "TARJETA DE DESARROLLO ESP32 DE 30 PINES CON\nWIFE Y BLUETOOTH"
+    },
+    {
+     "producto": "Tarjetas de interfaz de red",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Componentes para tecnología de la información, difusión o telecomunicaciones / Tarjetas de sistema",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "TARJETA DE DESARROLLO ESP32 TTGO T-DISPLAY LCD\n1.14 PULGADAS"
+    },
+    {
+     "producto": "Tarjetas de interfaz de red",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Componentes para tecnología de la información, difusión o telecomunicaciones / Tarjetas de sistema",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "TARJETA DE DESARROLLO ESP32-CAM  BASE DE\nPROGRAMACION"
+    },
+    {
+     "producto": "Tarjetas de interfaz de red",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Componentes para tecnología de la información, difusión o telecomunicaciones / Tarjetas de sistema",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "TARJETA DE DESARROLLO ESP32-S3 CON PANTALLA\nTÁCTIL 7\" WIFI Y BLUETOOTH"
+    },
+    {
+     "producto": "Tarjetas de interfaz de red",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Componentes para tecnología de la información, difusión o telecomunicaciones / Tarjetas de sistema",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "TARJETA DE DESARROLLO ESP32-SE CON PANTALLA\nLCD 240 X 280 WIFI Y BLUETOOTH"
+    },
+    {
+     "producto": "Soportes oculares o accesorios",
+     "categoria": "Equipamiento y suministros médicos / Productos quirúrgicos / Instrumentos de especialidad oftálmica y productos relacionados",
+     "cantidad": 2.0,
+     "unidad": "Unidad",
+     "detalle": "OCULUS META QUEST3 S 128 GB  THE WALKING DEAD\nSAINTS  SINNERS O SIMILAR"
+    },
+    {
+     "producto": "Atriles de pie",
+     "categoria": "Equipos y suministros de imprenta, fotográficos y audiovisuales / Equipos de composición y presentación audiovisual / Atriles, sistemas de sonido y accesorios",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "CR-SCAN FERRET SE CREALITY  ESCANER 3 D O SIMILAR"
+    },
+    {
+     "producto": "Impresoras de láser",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Equipos informáticos y accesorios / Impresoras",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "IMPRESORA 3 D  A2L COMBO MULTICOLOR  BAMBU\nLAB o SIMILAR"
+    }
+   ],
+   "items_total": 9,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-09T10:05:00",
+   "apertura_economica": "2026-12-09T10:05:00",
+   "respuestas": "2026-12-08T16:00:00",
+   "estimada_adjudicacion": "2026-12-15T16:00:00",
+   "duracion": null,
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": null,
+   "estimacion": "precio referencial",
+   "monto_nota": "1",
+   "financiamiento": "",
+   "obras": false,
+   "reclamos_comprador": 717,
+   "contacto": "",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-03",
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=FlqdFNNLqvQX2ZUUipQbuF7ENDFIKPDQmlZLFTDOKJJoo7IsEasLK3Geu1wT19LUr0ywfSo4Sf4taSfZGU7%2buObpBt%2b%2bRhvwuGPfqFMzKVFi7IzNQ3UPr4Bol%2fWg1d7meYR4v0lkHShbLbzNcLCAijlxklVzZxP4E3ZNrGrC%2fWyJBgACVEDPgDQfs4WT%2frZ6gClL2oR85wX7Vi91vtgrMbbaAEDuO0MIqfOw%2bR2pcxt50x1qs37N%2bHGJQHRyGrPnP4we26vi80Vpa1vBm0E4hyzNAZKsAIIZOb%2b0v625zsw6HVkFN5qtLO59Wm8OmGSd"
+ },
+ {
+  "codigo": "867990-137-L126",
+  "nombre": "ps 93466 cc 102 - Servicio integral de apoyo técnico en gestión de datos",
+  "descripcion": "El Departamento de Ingeniería Química y Bioprocesos de la Universidad de Santiago de Chile requiere contratar un servicio integral de apoyo técnico especializado para la Etapa 1 del Proyecto Operativo 2026 “Fortalecimiento de la Red de Egresados y Vinculación Estratégica del Departamento de Ingeniería Química y Bioprocesos”.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "L1",
+  "publicacion": "2026-12-02T17:50:42.157",
+  "cierre": "2026-12-09T15:00:00",
+  "monto": 1800000.0,
+  "moneda": "CLP",
+  "organismo": "UNIVERSIDAD DE SANTIAGO DE CHILE",
+  "unidad": "DEPARTAMENTO DE COORDINACIÓN INSTITUCIONAL - DCI",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "Estación Central",
+  "categorias": [
+   "Servicios profesionales, administrativos y consultorías de gestión empresarial / Consultorías o asesorías en gestión empresarial / Servicios de consultoría en gestión de empresas"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Asesorías en planificación estratégica",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Consultorías o asesorías en gestión empresarial / Servicios de consultoría en gestión de empresas",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "Servicio integral de apoyo técnico"
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-09T15:01:00",
+   "apertura_economica": "2026-12-09T15:01:00",
+   "respuestas": "2026-12-04T18:00:00",
+   "estimada_adjudicacion": "2027-01-08T18:00:00",
+   "duracion": null,
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": null,
+   "estimacion": "presupuesto disponible",
+   "monto_nota": "0",
+   "financiamiento": "",
+   "obras": false,
+   "reclamos_comprador": 1544,
+   "contacto": "",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-03",
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=jGZGouHlOuqzefIx7iArrKVK8lufGlGkUzSx%2b4jYwBoShtvHOvMLHJrctKIS83TQZx64Zpqf8YmB4tYKJ3bhO7%2fD66ZO9gEGqPHumSMC9AKqUM1zF2c1j6RPybZydFCrzlSK013eQn7qzLOiwm2iQzEPYnIhUECPu0YB%2bZHPdYIQOcr%2bv6BqBw%2f7L6xC1FBKk09rMyBOcsPwhWAS4TeywBNYFHyE%2fKNqGa0l7Vxshr8L%2f0igocqCbRoBWrVO297jJP108MRl1mmyEOAYbLa3NlbO5CZkIXMMxfFUG9Z6nlLHC1XKK1llUdKWJohYgWxK"
  },
  {
   "codigo": "1314-8-LP26",
@@ -1901,6 +2076,64 @@
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=zRnZpRwpiu1NzO2aKRf3hZC%2f4lbirrYiq22Jn3BCbNaZqrEfN5v38AC2Dx6bjLNWEXo3zs5WmUw20pRvbE8JAyoHDKaB86Eh%2bz%2b4UdBptlDgCO4FlLNygD2Huudc%2bCjWQ3T9yhFslVN8SJO00t7dbVVe%2fwn3S2HndZVbzTBFBZQSYTkV1rnj48ilS%2f6zwPlWy3Yg7W5ujrzNNCa3%2fThk2n6TYes50UjG%2fhoMT7rqZPoidCEPmAP7%2bNPaBYeu%2fJf0YEadEA7eh%2butubiPZ%2fPN3yt6dFZ6Na9u%2fyWWBs9OtW73YsQBeMOCCI%2fOR%2b6M%2fROI"
  },
  {
+  "codigo": "2719-55-L126",
+  "nombre": "SOFTWARE DE CONTROL DE ASISTENCIA",
+  "descripcion": "- Adquisición de Software de Control de Asistencia Marcaje para el Personal Municipal, por un período de 12 meses. El detalle del\r\nrequerimiento completo en el Anexo No. 1 y los informes técnicos de los Departamentos de Personal e Informática.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "L1",
+  "publicacion": "2026-12-02T13:06:43.243",
+  "cierre": "2026-12-09T15:01:00",
+  "monto": null,
+  "moneda": "CLP",
+  "organismo": "I MUNICIPALIDAD DE PIRQUE",
+  "unidad": "MUNICIPALIDAD DE PIRQUE - SECPLA",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "Pirque",
+  "categorias": [
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de administración de redes"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Software de administración",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de administración de redes",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "- Adquisición de un software para control de asistencia destinado a la Municipalidad de Pirque. Detalle del requerimiento completo en el Anexo N°1 y los informes técnicos adjuntos."
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-09T15:02:00",
+   "apertura_economica": "2026-12-09T15:02:00",
+   "respuestas": "2026-12-07T20:30:00",
+   "estimada_adjudicacion": "2026-12-17T19:30:00",
+   "duracion": null,
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "presupuesto disponible",
+   "monto_nota": "",
+   "financiamiento": "",
+   "obras": false,
+   "reclamos_comprador": 129,
+   "contacto": "Daniela González",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-03",
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=n%2bfV2h61339PvaYenD%2bMDZeZJtdMMdExoU7w44NJ6qLkT2dgWBTTJ1i5kYoS7HS7Qh7nD0LZMEFInVm0mVvaii33yV15ctE2iNb653uty%2bIJyonE9TO35%2bCEChj3Hv3TOIDDeN0UmGXq8Apnn8EbbJ0oL9FIl%2fvoORI20eOukc8qrHt3JLw5cGjNeVcuS3QvAVL8jwrnj3raw6PGe5DvQBa3nmbJTdFzYsN%2bbAUKLMMNiBtxelnD5F8ybBIMM1%2f4%2b1gXDVi6KyPk4yKDvWm4w8FwhsV5%2fc590j2vh4ztrz2cmicMvI4paPLhlBSgUtqV"
+ },
+ {
   "codigo": "2464-27-LE26",
   "nombre": "ADQUISICIÓN DE EQUIPOS INFORMÁTICOS MUNICIPALIDAD DE QUILLOTA",
   "descripcion": "ADQUISICIÓN DE EQUIPOS PARA LAS DISTINTAS UNIDADES MUNICIPALES",
@@ -2015,6 +2248,129 @@
   "visto": "2026-11-25",
   "actualizado": "2026-12-02",
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=CrZJVoeuHV%2fIZ41BdoDo02rpo5LJTX8ZC4fN1RncAT3JOmbsIemVyOVmLHIm1WhpV%2bic%2b97PSDmwdR6rZvzUztG441IT19OLts0hqtoq8LqlHWhElGIZj5Q2p6mmEsZrNk67xE%2fTGTrOVr4%2bAvaL5dAMXJK041v85atXmzYIuvRx5gXBzled0%2bCIVrZdin%2byKssz%2bT4jLRlZK3fPTRNMPNKJwQz0GGhDK6gXfBP1TlWmOvfP9I1ZfAg9fgXWC3wnoNrpDwDh8IdxKh89KSbuhse1cd0Jn3YuwmKGPRAzpInYYfB%2bWSYPlCRE906CFp1P"
+ },
+ {
+  "codigo": "752-50-LE26",
+  "nombre": "Adquisición de Suscripciones de Software",
+  "descripcion": "Adquisición de suscripciones de software para el Gobierno Regional de Los Lagos, destinadas a satisfacer las necesidades de funcionamiento y continuidad de las herramientas y plataformas tecnológicas utilizadas por la institución, conforme a las características, cantidades, condiciones de licenciamiento y demás requisitos establecidos en las bases de licitación.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LE",
+  "publicacion": "2026-12-02T13:31:10.24",
+  "cierre": "2026-12-09T15:30:00",
+  "monto": 51056000.0,
+  "moneda": "CLP",
+  "organismo": "GOBIERNO REGIONAL DECIMA REGION LOS LAGOS",
+  "unidad": "Gobierno Regional de Los Lagos",
+  "region": "Región de los Lagos ",
+  "comuna": "Puerto Montt",
+  "categorias": [
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Software de gestión de licencias",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "cantidad": 10.0,
+     "unidad": "Unidad",
+     "detalle": "Línea N°1. Suscripción Veeam Data Platform Advanced, de acuerdo a las bases de licitación."
+    },
+    {
+     "producto": "Software de gestión de licencias",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "cantidad": 40.0,
+     "unidad": "Unidad",
+     "detalle": "Línea N°2. Ampliación suscripción Claude Team, 40 asientos Standard adicionales, de acuerdo a las bases de licitación."
+    }
+   ],
+   "items_total": 2,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-09T15:31:00",
+   "apertura_economica": "2026-12-09T15:31:00",
+   "respuestas": "2026-12-07T18:00:00",
+   "estimada_adjudicacion": "2026-12-31T18:00:00",
+   "duracion": null,
+   "renovable": false,
+   "prohibiciones": "Según el art. 32° de las bases, no procede la subcontratación total ni parcial. El adjudicatario es el único responsable de la entrega, activación y soporte, y puede proveer las licencias vía fabricantes, distribuidores o revendedores autorizados.",
+   "extension_plazo": true,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "presupuesto disponible",
+   "monto_nota": "",
+   "financiamiento": "Programa 01",
+   "obras": false,
+   "reclamos_comprador": 13,
+   "contacto": "Eduardo Madrid Osorio",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-03",
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=rS7zkLGVGBGrW%2btkYk12anFaOlZnnVnykiKDaEfK8l2QCC%2b7ql9jgmU6BJMWk0Ps7uXIWzDfj%2bxsKBAtVLvl4cM2iW97WOWOBxdU7%2bAzEG%2ffmkHBAC7R2Ytkt3xWJiWoFn82tsXlgkyW49kPdE1urwNfsvO%2fM%2faN8YVH35ARFVbMXa3TDyfkRu9jmYeglpXETn1hE8Umh6VILjwe5SShw8FoHnXs3KY6MUEWYdxRiRBzHcC3Ix97454rIR%2fW2WJHDcl90eFrlqDSkN0UxOgnHb8Ww1Tk90p08TBh4fJB%2bcwZptCnW%2bfq6cEkx0zVbGSj"
+ },
+ {
+  "codigo": "1456837-9-LP26",
+  "nombre": "SERVICIO DE PLATAFORMA DE GESTIÓN EDUCATIVA",
+  "descripcion": "Contratar la implementación, puesta en marcha, operación, soporte y mantenimiento de una plataforma de gestión educativa para los establecimientos educacionales, jardines infantiles y el nivel central del Servicio Local de Educación Pública de La Quebrada, que permita gestionar, integrar, monitorear y analizar información institucional y educativa, fortaleciendo la toma de decisiones y la mejora continua durante un período de 36 meses.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LP",
+  "publicacion": "2026-11-17T11:16:45.683",
+  "cierre": "2026-12-09T16:00:00",
+  "monto": null,
+  "moneda": "CLP",
+  "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA LA QUEBRADA",
+  "unidad": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA LA QUEBRADA",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "La Florida",
+  "categorias": [
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Programas de desarrollo"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Software de desarrollo de plataforma Web",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Programas de desarrollo",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": ""
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-09T16:30:00",
+   "apertura_economica": "2026-12-09T16:30:00",
+   "respuestas": "2026-12-01T17:30:00",
+   "estimada_adjudicacion": "2027-03-09T16:20:00",
+   "duracion": "36 meses",
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "precio referencial",
+   "monto_nota": "",
+   "financiamiento": "LEY DE PRESUPUESTO",
+   "obras": false,
+   "reclamos_comprador": 2,
+   "contacto": "Patricio Cossio Castro",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-11-17",
+  "actualizado": "2026-12-02",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=18bddK6HkaOvpzTJ10XElYTyTQmWVOw%2bVB0n88NButNBxUtH5WU6bvdFmXVKpWCeAWEuNUxpf9INzGBMgp5zEut7HZ18ewgKwLCNKUJfmq%2feNZSl%2btAZBxFkq1hz9TxPbIHXXbeDAAIQnZ44U8TpqYHsYt2GzjCL0qV9NrUBkggZp7ChJTDE8HmVDFK7rrp0RjqlrhMUD6ofoLhMzYIGM9ZudoyJ3XZlTdfHWQo24MPB891w4U7GVB7rIatNJAHIvB2TGkuXAM677IaAIV7aGWobIPxkC3QzI2kRk0AQMg7eY%2f03xNGexaSd531NQErH"
  },
  {
   "codigo": "1979-234-LP26",
@@ -2195,72 +2551,14 @@
    "monto_nota": "",
    "financiamiento": "DEMRE",
    "obras": false,
-   "reclamos_comprador": 8299,
+   "reclamos_comprador": 8341,
    "contacto": "Lugardy Acuña Molinet",
    "contacto_email": "",
    "contacto_fono": ""
   },
   "visto": "2026-11-26",
-  "actualizado": "2026-11-26",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=xNdwssbm4u1dPmE0swccdrS9NqHcwZh77hoiKSLwbnYRJM97DOoNVmlu05jVelAB66s8qt0yTnxnb1bSmV0FYI%2ftsWrMenxGGP%2b32IqpFsrRkfZmIUrve3HfNIBF2W4T%2bT3ecBNf7oz%2f6uayVPcEBk%2bOEdLung8qF5Rv%2f%2b9JYe1Y8%2b2%2fwgq0n%2fgGBllU9UqmJi756UzfjrV%2fcibAM0TyhUXXRBUvudUbXKFBMtfaeHUKxIOirh5Mq7NONJTX2cQL0Kpytfateb%2fXMC%2frAcjdnsJJwzAVq9QS2kdFDZTzxCzMdMgIOW1tevwbJiaOsWHS"
- },
- {
-  "codigo": "1456837-9-LP26",
-  "nombre": "SERVICIO DE PLATAFORMA DE GESTIÓN EDUCATIVA",
-  "descripcion": "Contratar la implementación, puesta en marcha, operación, soporte y mantenimiento de una plataforma de gestión educativa para los establecimientos educacionales, jardines infantiles y el nivel central del Servicio Local de Educación Pública de La Quebrada, que permita gestionar, integrar, monitorear y analizar información institucional y educativa, fortaleciendo la toma de decisiones y la mejora continua durante un período de 36 meses.",
-  "estado": "Publicada",
-  "codigo_estado": "5",
-  "tipo": "LP",
-  "publicacion": "2026-11-17T11:16:45.683",
-  "cierre": "2026-12-09T16:00:00",
-  "monto": null,
-  "moneda": "CLP",
-  "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA LA QUEBRADA",
-  "unidad": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA LA QUEBRADA",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "La Florida",
-  "categorias": [
-   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Programas de desarrollo"
-  ],
-  "requerimientos": {
-   "items": [
-    {
-     "producto": "Software de desarrollo de plataforma Web",
-     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Programas de desarrollo",
-     "cantidad": 1.0,
-     "unidad": "Unidad",
-     "detalle": ""
-    }
-   ],
-   "items_total": 1,
-   "etapas": 1,
-   "toma_razon": false,
-   "visita_terreno": null,
-   "direccion_visita": "",
-   "entrega_antecedentes": null,
-   "soporte_fisico": null,
-   "direccion_entrega": "",
-   "apertura_tecnica": "2026-12-09T16:30:00",
-   "apertura_economica": "2026-12-09T16:30:00",
-   "respuestas": "2026-12-01T17:30:00",
-   "estimada_adjudicacion": "2027-03-09T16:20:00",
-   "duracion": "36 meses",
-   "renovable": false,
-   "prohibiciones": "",
-   "extension_plazo": false,
-   "modalidad_pago": "pago a 30 días",
-   "estimacion": "precio referencial",
-   "monto_nota": "",
-   "financiamiento": "LEY DE PRESUPUESTO",
-   "obras": false,
-   "reclamos_comprador": 2,
-   "contacto": "Patricio Cossio Castro",
-   "contacto_email": "",
-   "contacto_fono": ""
-  },
-  "visto": "2026-11-17",
-  "actualizado": "2026-12-02",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=18bddK6HkaOvpzTJ10XElYTyTQmWVOw%2bVB0n88NButNBxUtH5WU6bvdFmXVKpWCeAWEuNUxpf9INzGBMgp5zEut7HZ18ewgKwLCNKUJfmq%2feNZSl%2btAZBxFkq1hz9TxPbIHXXbeDAAIQnZ44U8TpqYHsYt2GzjCL0qV9NrUBkggZp7ChJTDE8HmVDFK7rrp0RjqlrhMUD6ofoLhMzYIGM9ZudoyJ3XZlTdfHWQo24MPB891w4U7GVB7rIatNJAHIvB2TGkuXAM677IaAIV7aGWobIPxkC3QzI2kRk0AQMg7eY%2f03xNGexaSd531NQErH"
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=H7x9cJvnuIMFZfBHMnfUNJcjs8elMFFZ5%2b8PtpOo4IqVp8y1xtbon8ughVkcfK9z6fmt%2bTz8yNfCYZUjjxpvualSLOXBfk5f9MMk8BSNy0tN2m59b%2fp1DjBfm8QHAmBh2ZNVQUsoz0C8aobTOTrlCJE2e%2bvDUQMiODpX59AGIjDz4YQNJL4%2b%2f0Ut1UorqrJPzCVTE0huqDZtwyDXrW21pVn%2fkcQnvG0SJv6BjWDBdp1ZtOfXewh88CA9g0gTqibYvHdJOfdqBye1FpdhVnHLktRwt%2bXHcmmasXnkS6EpjhGATXMQb%2bH2cVr%2fbtp%2f6aVK"
  },
  {
   "codigo": "697-35-LP26",
@@ -2317,8 +2615,8 @@
    "contacto_fono": ""
   },
   "visto": "2026-11-26",
-  "actualizado": "2026-11-26",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=i1cqbpC%2bidtxeeh58aikeFckmyqEg8cC9TwN%2bmGMAYAVydyS1WqR2tJgPwvF2npDahhb%2bZWi7Ks8LsMpnIrbTjdKgh1XomWGTCfGZ9lNlwnVhg8Rn6HwVEsRujMBYGee7ODUqgkmggXXkMj1UuAkyw8SvQYiaQ%2bfNxjk1xfBjq5g9gKmZmMorgGKF9IggJeeW4xJwesbfAQUWjnIl1BSTBuwUrlv9rjqjEKs6M69aK0iIoRcxX3fRffqWXwtZmY%2ft7bCONZpxGZJ8wPl9n4A6hgNbvSEVfOwpt24LliHnjh%2bPFkQ3K2bk%2fAfZmQNW5g1"
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=fXLvTJKKV3xKbMqcaXxNcCWU0X4G1%2b%2faMGmqA1Ms0CLskwYueVejKzrP7NsS3ZpN2XOUmnohE%2fMqISYLzD6qHFXYSVi1WOy5JK0TVh3FqdlnUNP7fZIwKemrs1TO867OyKlHN%2bQA6qUsv3cxFuANA2hnRu3RQxyjBdak%2brOk2ZC2jLP8Gxv7QXVPJchcy370J8Awtxuap6xMy1o1LS01Px7pTlGMQ58fmIU2lWRf0qbhFqKJF%2fTzP5Kw8iBbCTlX0M096EK2U%2bsP7kbR6w%2bfUdnfr4Y7UsiaXwDDhwFVSOI%2fLTHtdKf0H7KTWYehG6Md"
  },
  {
   "codigo": "599-49-LP26",
@@ -2375,8 +2673,8 @@
    "contacto_fono": ""
   },
   "visto": "2026-11-19",
-  "actualizado": "2026-11-26",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=HgVzCumA0G2oT3dwwLjgyYejft4tyYzDtiZoyCZvOuug89YgNy75IFJeEoQ4Ovd1afldxzC9heLe9PRNaW1odZ5gGtDA0j3lTEJooM9KFuSALqtS3R3ieXGq9mSmcEu8soPaEBes8QJsrmtCz87PV8JAglKTFMAuxS%2b5G91JGDY9Onis0pYhAnJZZ1Fms3kJ%2b8iQ%2fF7w1EDUWuXShGINi33Ti%2bgmw9BmMOxD12cJvznXtSUnxyZ3gbkBsXLa4lrlaOzPqEy8XvBSlV8P9ynMmBlHJN4ZAr5fvlWElclDxMS0Hnw2LEBWE%2b05kA4FNJKl"
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=g9KRVgycL9IZ4BV4Hzwb7zFOVQD4Kc4zm62Lwd5vEhNoLJ1LAKMGAJ1kVcRQp5%2b%2fpZDM5wi2MhS8yfWnmImKNCfNDvSwjBB2HJzSslpk3x11SE7louBPQyy%2fyRWIwEdNecjiMPx%2fAwu%2fQV5oeQUAtVthmlVLAOmfu29t1dnl17ARaTijdM%2brG5YGJf2h0L5eIK2g3lYwe8hyb5onmw7p0QzjutKDmpl4dZXtncfkStHAZXBzX%2bAS%2fQvWQ2S7ySfhEjYZL12HdK2YWK2w1S2bG%2f0OOtjG6iNpjEZEwpI%2fGgmkxzlZarIuCLK5%2fDbEAonz"
  },
  {
   "codigo": "976-18-O126",
@@ -2433,8 +2731,8 @@
    "contacto_fono": ""
   },
   "visto": "2026-11-12",
-  "actualizado": "2026-11-26",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=5yE8s18X%2bUUztVTcdjkYNVaBvAsLgAZgbFBrgCcjESeeSLSUu6qxNCg6AHfwky6xC7zmk%2baSnh0tbWTyAI9J4B1OZJ99qYACJkFzemLZ3Is9I5SVBhb5AtcnNQ7mb6S4Hv6gJdrSZM1GlkTLSCdPRssLmdoi%2bI0v%2fNYwYhnHH5NAkrxMmVS0hTZNSgeFaWincdTOgzpPxP0cBFoD6vv6eeRc7p%2b%2f7kdJcbzPa6LBZ4u12QVWKdYUX24RfataO1y8L0EBOBRasQIejg52U3lOpzRL3sUviZzHQfpp2SNzVHZO4hUK9l0Hvtv2rpTm%2fthF"
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=7VhB18NIwDFcgzymfTFFnBGdux7MG0%2fmqVvkW7O7mEAqOLx985tQqrDMAr7oODCheKLMvCMw3mAZ8iOIZ97VAlddlYBn98QalJ2XxCjOQY%2fJICa1aSMPIPEcX3%2f8uU8vzaBPtVkqjL%2f2QeKFgDhm7FK1pyk8Q%2beW6uYZl0wOmw1RNJ0OZxYg%2fWSxjOky32DFAhU31iBJyBt0ffz0W1pY%2bHNiN98K4BTN7%2fA6oRKPWiU7qJJVeYzrsRZRubYPTI9%2fOQONKXrcE%2f0w%2b6WzndP8Shw5mjQuGNycQqYrc3j8vjj5p9%2fgeelPcYBliTOxQZ1r"
  },
  {
   "codigo": "3000-47-LE26",
@@ -2850,20 +3148,20 @@
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=BMzwVbzkWl%2fi8%2f9g6Geyq58GLLPLF0N7B1MlTa3sR3LBraavlGZ55hbEZunDIHJlMr15oytwusQI1hOBC5XpjxUzOt%2bVcuihsn9bsKTaQ9MyWZuD4KMvxgLLeg7F72EuDP0Pw5boCaKBFCO36xoAFLBnzX3z9zOHRWv1Xd%2bg%2bp87MpFftjxWrLCBWh4dTJktm4%2fKMCWJcV6Ctw9VAgeKIMxj8HP1fRRX7GbRx6FMtlpN%2frb8cE%2bim5HtR%2bSNXOK4Yh2BcwQrQo%2bikXcIo0hH1KhXzbfXwzZ6t8orklou6XTOPK017pRYM2A8yfbrqYbj"
  },
  {
-  "codigo": "552578-69-LE26",
-  "nombre": "ARRIENDO DE LICENCIAS DIGITALES",
-  "descripcion": "ARRIENDO DE LICENCIAS DIGITALES",
+  "codigo": "1219102-7-LP26",
+  "nombre": "RENOVACIÓN DE LICENCIAS DE LA PLATAFORMA ZENDESK",
+  "descripcion": "La Defensoría del Contribuyente requiere la renovación de 39 treinta y nueve licencias de software especializado Zendesk Suite Enterprise por un período de doce 12 meses, con el objetivo de asegurar la continuidad operativa de la plataforma utilizada para la atención, administración y seguimiento de las solicitudes de los contribuyentes.",
   "estado": "Publicada",
   "codigo_estado": "5",
-  "tipo": "LE",
-  "publicacion": "2026-11-26T15:54:10.46",
+  "tipo": "LP",
+  "publicacion": "2026-11-17T11:44:12.323",
   "cierre": "2026-12-10T16:00:00",
-  "monto": 10900000.0,
-  "moneda": "CLP",
-  "organismo": "I MUNICIPALIDAD DE SAN RAFAEL",
-  "unidad": "SECPLAN",
-  "region": "Región del Maule ",
-  "comuna": "San Rafael",
+  "monto": null,
+  "moneda": "USD",
+  "organismo": "Defensoría del Contribuyente",
+  "unidad": "Defensoría del Contribuyente",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "Santiago",
   "categorias": [
    "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión"
   ],
@@ -2873,8 +3171,8 @@
      "producto": "Software de gestión de licencias",
      "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
      "cantidad": 1.0,
-     "unidad": "Unidad",
-     "detalle": "ARRIENDO DE LICENCIAS DIGITALES"
+     "unidad": "Unidad no definida",
+     "detalle": "Zendesk Suite Enterprise.*El valor total con impuestos deberá considerar el valor neto de las 39 licencias por los 12 meses de contratación, más la totalidad de los impuestos aplicables"
     }
    ],
    "items_total": 1,
@@ -2887,25 +3185,25 @@
    "direccion_entrega": "",
    "apertura_tecnica": "2026-12-10T16:00:00",
    "apertura_economica": "2026-12-10T16:00:00",
-   "respuestas": "2026-12-03T18:00:00",
-   "estimada_adjudicacion": "2026-12-23T18:00:00",
+   "respuestas": "2026-12-01T20:00:00",
+   "estimada_adjudicacion": "2027-01-25T20:00:00",
    "duracion": "12 meses",
    "renovable": false,
-   "prohibiciones": "",
+   "prohibiciones": "En esta licitación no procede la subcontratación",
    "extension_plazo": false,
    "modalidad_pago": "pago a 30 días",
-   "estimacion": "presupuesto disponible",
-   "monto_nota": "",
-   "financiamiento": "Presupuesto Municipal",
+   "estimacion": "precio referencial",
+   "monto_nota": "Para efectos referenciales, el presupuesto estimado de la presente licitación asciende a USD 87.647,00 ochenta y siete mil seiscientos cuarenta y siete dólares estadounidenses, impuestos incluidos, monto que corresponde a la adquisición de la totalidad",
+   "financiamiento": "Defensoría del Contribuyente",
    "obras": false,
-   "reclamos_comprador": 59,
-   "contacto": "Pablo Del Río Jimenez",
+   "reclamos_comprador": 2,
+   "contacto": "Valentina Lezaeta",
    "contacto_email": "",
    "contacto_fono": ""
   },
-  "visto": "2026-11-26",
-  "actualizado": "2026-11-26",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=xyorlYyXY3s%2bJ%2feeGADx%2fGdHmn1br3m2%2bW%2f6iC9TrkxIp7lq0f9GjNUmPE5VYg%2b8jgnvXdgdJlNB3XutQI%2bsRws%2b4zW3RJGtJMagtaZjwKogk6nk9OMzLrAt1qDuQhwiDODnJ0%2fqGqyF5k5WUJluX34c%2bEFDR1e93dr66mRcJYIehbppjyw3zD9AR9ZTd39KauJtNHj5Or7NbjctGPMT%2bmdHaoO0lDbUDP%2bXg8vvyILh%2fQTYyLuMRyYdnvwOLu%2bwO8ZUwJfk38cFr8Ro3Hwiek8AgJlHzRFuvii0Af3MefOsiMCzLelCDMYUnWbhPoM%2f"
+  "visto": "2026-11-17",
+  "actualizado": "2026-12-02",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=Mrr1MnNHixsRqbv%2fGWH9jmi9y2BT3D9c3m4FB5RV90%2fDJbu%2fwnEOrsHQ1W8zmKnj%2bANql6LwhohuQnEXqdo0j2UHSfIJ3nm999RUzMUGHuhyg6wDJSgmyYuDS5uiPxVqlqgktq%2begYTqstBlM1qD%2bKqY%2fW0M3rENgWZREAMv03v5Eqvf76txGOcHc5yf8IvGfcGEBg45y9ofmwsLTTXSYqU%2f6VSDQ%2bu4nWiu6YG3%2bT7oKS%2bWDIEoWNSyLkJLaQlafNbOzhQXyRx3T%2b81gZbPb3tn0BFA1a38rB1OfuchXheIWKPvNYJH%2bhdOid4BpgyX"
  },
  {
   "codigo": "885-112-LP26",
@@ -2966,20 +3264,20 @@
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=AKiLxMshaunpkoySWHzdiY7ZsRKm0%2bZS2LI%2fq%2b3vIh3AuAZSeByRlzq%2bedoAc5FQkVAZJQHnYs7ycSaxbpfMZi8NwcJPPC45Yh1AR11uoW1p07Z3RBaFEmwvXP77PzwNq3QyfFTG%2bQznYvXXucGT7gPa6opYHQWoQUKSyz5PCkgzoudOLFV2rJ8vxT4mEGJacQbErohhp3y%2bgYbOR6lOUt3Bw9ZtmikfHXTqS7Bmh7eDVg0R0BFm1CtHQLieWXJqg26H%2bbWP6jmRzUqzrvsEEcJHGQ1xYLZfvJxHyn0j4OZIEMx1DGe3g8HbsG3HYAe%2b"
  },
  {
-  "codigo": "1219102-7-LP26",
-  "nombre": "RENOVACIÓN DE LICENCIAS DE LA PLATAFORMA ZENDESK",
-  "descripcion": "La Defensoría del Contribuyente requiere la renovación de 39 treinta y nueve licencias de software especializado Zendesk Suite Enterprise por un período de doce 12 meses, con el objetivo de asegurar la continuidad operativa de la plataforma utilizada para la atención, administración y seguimiento de las solicitudes de los contribuyentes.",
+  "codigo": "552578-69-LE26",
+  "nombre": "ARRIENDO DE LICENCIAS DIGITALES",
+  "descripcion": "ARRIENDO DE LICENCIAS DIGITALES",
   "estado": "Publicada",
   "codigo_estado": "5",
-  "tipo": "LP",
-  "publicacion": "2026-11-17T11:44:12.323",
+  "tipo": "LE",
+  "publicacion": "2026-11-26T15:54:10.46",
   "cierre": "2026-12-10T16:00:00",
-  "monto": null,
-  "moneda": "USD",
-  "organismo": "Defensoría del Contribuyente",
-  "unidad": "Defensoría del Contribuyente",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "Santiago",
+  "monto": 10900000.0,
+  "moneda": "CLP",
+  "organismo": "I MUNICIPALIDAD DE SAN RAFAEL",
+  "unidad": "SECPLAN",
+  "region": "Región del Maule ",
+  "comuna": "San Rafael",
   "categorias": [
    "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión"
   ],
@@ -2989,8 +3287,8 @@
      "producto": "Software de gestión de licencias",
      "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
      "cantidad": 1.0,
-     "unidad": "Unidad no definida",
-     "detalle": "Zendesk Suite Enterprise.*El valor total con impuestos deberá considerar el valor neto de las 39 licencias por los 12 meses de contratación, más la totalidad de los impuestos aplicables"
+     "unidad": "Unidad",
+     "detalle": "ARRIENDO DE LICENCIAS DIGITALES"
     }
    ],
    "items_total": 1,
@@ -3003,25 +3301,83 @@
    "direccion_entrega": "",
    "apertura_tecnica": "2026-12-10T16:00:00",
    "apertura_economica": "2026-12-10T16:00:00",
-   "respuestas": "2026-12-01T20:00:00",
-   "estimada_adjudicacion": "2027-01-25T20:00:00",
+   "respuestas": "2026-12-03T18:00:00",
+   "estimada_adjudicacion": "2026-12-23T18:00:00",
    "duracion": "12 meses",
    "renovable": false,
-   "prohibiciones": "En esta licitación no procede la subcontratación",
+   "prohibiciones": "",
    "extension_plazo": false,
    "modalidad_pago": "pago a 30 días",
-   "estimacion": "precio referencial",
-   "monto_nota": "Para efectos referenciales, el presupuesto estimado de la presente licitación asciende a USD 87.647,00 ochenta y siete mil seiscientos cuarenta y siete dólares estadounidenses, impuestos incluidos, monto que corresponde a la adquisición de la totalidad",
-   "financiamiento": "Defensoría del Contribuyente",
+   "estimacion": "presupuesto disponible",
+   "monto_nota": "",
+   "financiamiento": "Presupuesto Municipal",
    "obras": false,
-   "reclamos_comprador": 2,
-   "contacto": "Valentina Lezaeta",
+   "reclamos_comprador": 59,
+   "contacto": "Pablo Del Río Jimenez",
    "contacto_email": "",
    "contacto_fono": ""
   },
-  "visto": "2026-11-17",
-  "actualizado": "2026-12-02",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=Mrr1MnNHixsRqbv%2fGWH9jmi9y2BT3D9c3m4FB5RV90%2fDJbu%2fwnEOrsHQ1W8zmKnj%2bANql6LwhohuQnEXqdo0j2UHSfIJ3nm999RUzMUGHuhyg6wDJSgmyYuDS5uiPxVqlqgktq%2begYTqstBlM1qD%2bKqY%2fW0M3rENgWZREAMv03v5Eqvf76txGOcHc5yf8IvGfcGEBg45y9ofmwsLTTXSYqU%2f6VSDQ%2bu4nWiu6YG3%2bT7oKS%2bWDIEoWNSyLkJLaQlafNbOzhQXyRx3T%2b81gZbPb3tn0BFA1a38rB1OfuchXheIWKPvNYJH%2bhdOid4BpgyX"
+  "visto": "2026-11-26",
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=GKkbSqToOOWowqhPitEB4ZBoK%2bJpnZqGU%2fRlGmF2qkNoclsqEVKQtA%2fnhPD707FpH4vWdzdz2kATvzAL9Wd843kxQyJMW4iOCj2xEjnsHY%2fH2iT5H09Kxe1upJmlC%2fgW%2fbuqcMMnUmNUnBLR7uAB5S%2fCDKxrvpTwojG5faLFFK9RsHjoQi%2bDNiufuYlOWNwwndllQO9Fw3vnS%2b5Ma%2fSlPB04yaDDGL73QASLmAhlWLOQDEg3%2bwlT%2fQXyHLG5SlL6WSJ53MuKetKRMJGug83osdX77%2fQxqPf0faqShF5Pry5MqijgLKUgEQxewTESqxLw"
+ },
+ {
+  "codigo": "1080094-22-L126",
+  "nombre": "SERVICIO DE ARRIENDO, SOPORTE Y MANTENIMIENTO  DE RADIOS PORTÁTILES DIGITALES VHF PARA SAMU MAGALLANES",
+  "descripcion": "El objetivo de la presente licitación, es contratar la provisión continua de equipos de radiocomunicación VHF profesionales, bajo la modalidad de arriendo por 36 meses, para mantener las comunicaciones operativas entre el Centro Regulador, bases, ambulancias y demás puntos de la red institucional. El servicio deberá incluir disponibilidad de equipos, programación, mantenimiento, asistencia técnica, reparación y reposición ante fallas. El servicio solicitado, busca reducir el riesgo de indisponib",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "L1",
+  "publicacion": "2026-12-02T12:53:56.127",
+  "cierre": "2026-12-10T20:00:00",
+  "monto": 3135996.0,
+  "moneda": "CLP",
+  "organismo": "SERVICIO DE SALUD MAGALLANES",
+  "unidad": "Bienes y servicios - SAMU",
+  "region": "Región de Magallanes y de la Antártica",
+  "comuna": "Punta Arenas",
+  "categorias": [
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Equipos, plataformas y accesorios de redes multimedia, voz y datos / Equipo fijo de red y componentes"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Equipo de comunicación de datos de radiofrecuencia",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Equipos, plataformas y accesorios de redes multimedia, voz y datos / Equipo fijo de red y componentes",
+     "cantidad": 36.0,
+     "unidad": "Mes",
+     "detalle": "SERVICIO DE ARRIENDO DE RADIOS PORTÁTILES DIGITALES VHF PARA SAMU MAGALLANES"
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-11T08:00:00",
+   "apertura_economica": "2026-12-11T08:00:00",
+   "respuestas": "2026-12-05T13:00:00",
+   "estimada_adjudicacion": "2026-12-22T17:00:00",
+   "duracion": null,
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": null,
+   "estimacion": "precio referencial",
+   "monto_nota": "1",
+   "financiamiento": "",
+   "obras": false,
+   "reclamos_comprador": 279,
+   "contacto": "",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-03",
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=u4ekODFKsx0L0aymk5f4ZJyvkWuBKb1tBpDSOynBq7tqWqFJczI15G52d%2bkV%2br1Irg%2fds4%2fLzXvQyUhcExHpn3POQQASE%2fLXin%2fbF7OD9uXI27UOr6dbAfteU2yhJik0hLmI%2f75Qfz11%2fBpCMzbTSPJCKQTGjx3l%2f4N1nSrTSinHWVnGFUH8b7igi6dzMF31h8M23aqJULLpcqDebwQ063YCk4hifLNRKK5qV9xCM4Sijdw5BUiXx%2flGOgEogF6%2bseCC%2b47qU%2bUYoNMJGs7Y0f1MROV5sxZWSfuPVCJFrUdYBP2A01BPU7EbnE%2fBViN6"
  },
  {
   "codigo": "3656-212-LE26",
@@ -3194,182 +3550,8 @@
    "contacto_fono": ""
   },
   "visto": "2026-11-19",
-  "actualizado": "2026-11-26",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=h2Fa%2fV78KJh2UUbvz00VXsbXUQIlsY5xTXQgf5vsUYj8sCci6%2fET%2b%2bo%2fD8y7GZQqHLQg%2fynSyd7v48NpRd6on%2fN%2fl7ehowOM52zeGMOa3mCu2LEBD7hfkGJXFS4UdpeggdISprv29Jf9vdMeKxd84A1531E6gtpYzqKJ%2bzQT7y2QR%2bZ2pfzHnyv07hYZwZav3qEEF57FAjRCZn2PeDBpltEiOSYek%2f2RKcMDMJviflOFhQ7Cf5g%2bEN8F2WfSCVbcCgnJc8Mz6gp19V%2fYSbtNChRgj%2bUZbbB7fAkkeKNokNLJAcEYVYKaKVAEbkYbIhq6"
- },
- {
-  "codigo": "1415862-24-LE26",
-  "nombre": "SUSCRIPCIÓN DE SOFTWARE DE CONTENIDO DE ISL",
-  "descripcion": "El Instituto requiere la suscripción de licenciamiento empresarial, en modalidad de autoalojamiento (self-hosted), en la infraestructura/nube privada por 12 meses.",
-  "estado": "Publicada",
-  "codigo_estado": "5",
-  "tipo": "LE",
-  "publicacion": "2026-11-26T16:07:38.76",
-  "cierre": "2026-12-11T15:00:00",
-  "monto": 44000000.0,
-  "moneda": "CLP",
-  "organismo": "INSTITUTO DE SEGURIDAD LABORAL",
-  "unidad": "ISl Departamento de Tecnologías de la Información",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "Santiago Centro",
-  "categorias": [
-   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión de contenidos"
-  ],
-  "requerimientos": {
-   "items": [
-    {
-     "producto": "Software de flujo de trabajo de contenidos",
-     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión de contenidos",
-     "cantidad": 1.0,
-     "unidad": "Global",
-     "detalle": "Conforme lo dispuesto en las bases técnicas"
-    }
-   ],
-   "items_total": 1,
-   "etapas": 1,
-   "toma_razon": false,
-   "visita_terreno": null,
-   "direccion_visita": "",
-   "entrega_antecedentes": null,
-   "soporte_fisico": null,
-   "direccion_entrega": "",
-   "apertura_tecnica": "2026-12-11T16:00:00",
-   "apertura_economica": "2026-12-11T16:00:00",
-   "respuestas": "2026-12-04T19:00:00",
-   "estimada_adjudicacion": "2027-01-19T19:00:00",
-   "duracion": "12 meses",
-   "renovable": false,
-   "prohibiciones": "Según lo dispuesto en el punto 12.5 de las bases administrativas",
-   "extension_plazo": false,
-   "modalidad_pago": "pago a 30 días",
-   "estimacion": "precio referencial",
-   "monto_nota": "Conforme lo dispuesto en el punto 11.4 de las bases administrativas.",
-   "financiamiento": "",
-   "obras": false,
-   "reclamos_comprador": 94,
-   "contacto": "Marcela Quiroz Maldonado",
-   "contacto_email": "",
-   "contacto_fono": ""
-  },
-  "visto": "2026-11-26",
-  "actualizado": "2026-11-26",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=wZWwKscGv6C3fKwBtQOydLrP%2bRKMfamMW%2f6a944EjUU8b1ufwOSWnrnTl6N5TOvHEjOQfe%2f%2bT9dJD%2fOn%2f%2baenzVhr%2bt%2bsj1OS2Q0ULbSN07575n5AguE0JVRm%2b7pa547q1ZsMbGNCEkBmX6jQ227B6EYWqtVmpSQ%2b5TRMt%2bz2IqOrj7xIcnCtPK5NoDWkiMX7yRNq4UZ5wp0c%2bdfLk5h4oUUZg0VyDbJw61Ohm8O9dk79CKxTQbU%2bERfRpaEjuvSC0dUWuqTrk9SXrlfld4HsmKyBbwDejjFv916gCKfOQStGnFrhGIB73wrAzkVTTEk"
- },
- {
-  "codigo": "1469-425-L126",
-  "nombre": "Servicio suministro de puntos de datos para la Universidad de Talca, Dirección de Tecnologías de Información, Bolsa Punto De Datos",
-  "descripcion": "La Universidad de Talca requiere la contratación del servicio de instalación de puntos de red Categoría 6, incluyendo la totalidad de los accesorios y componentes necesarios para habilitar la conectividad del canal completo.",
-  "estado": "Publicada",
-  "codigo_estado": "5",
-  "tipo": "L1",
-  "publicacion": "2026-11-30T16:42:30.067",
-  "cierre": "2026-12-11T15:00:00",
-  "monto": 5000000.0,
-  "moneda": "CLP",
-  "organismo": "UNIVERSIDAD DE TALCA",
-  "unidad": "Universidad de Talca",
-  "region": "Región del Maule ",
-  "comuna": "Curicó",
-  "categorias": [
-   "Servicios básicos y de información pública / Bibliotecas y otros centros de información pública / Comunicación social y de masas"
-  ],
-  "requerimientos": {
-   "items": [
-    {
-     "producto": "Servicios relacionados con Internet",
-     "categoria": "Servicios básicos y de información pública / Bibliotecas y otros centros de información pública / Comunicación social y de masas",
-     "cantidad": 1.0,
-     "unidad": "Unidad",
-     "detalle": "La Universidad de Talca requiere la contratación del servicio de instalación de puntos de red Categoría 6, incluyendo la totalidad de los accesorios y componentes necesarios para habilitar la conectividad del canal completo."
-    }
-   ],
-   "items_total": 1,
-   "etapas": 1,
-   "toma_razon": false,
-   "visita_terreno": null,
-   "direccion_visita": "",
-   "entrega_antecedentes": null,
-   "soporte_fisico": null,
-   "direccion_entrega": "",
-   "apertura_tecnica": "2026-12-11T15:05:00",
-   "apertura_economica": "2026-12-11T15:05:00",
-   "respuestas": "2026-12-07T17:00:00",
-   "estimada_adjudicacion": "2026-12-15T20:18:00",
-   "duracion": null,
-   "renovable": false,
-   "prohibiciones": "",
-   "extension_plazo": false,
-   "modalidad_pago": null,
-   "estimacion": "precio referencial",
-   "monto_nota": "1",
-   "financiamiento": "",
-   "obras": false,
-   "reclamos_comprador": 216,
-   "contacto": "",
-   "contacto_email": "",
-   "contacto_fono": ""
-  },
-  "visto": "2026-11-30",
-  "actualizado": "2026-11-30",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=D%2fSsjjKkIhISRdQCFrqcj4vhjqXSEsiYzb3KzfDOKT35jFBefUcs8jcQqLIIYhQYvw1hUf3PfyFXh%2bkKVwzDfw4t6yF6TYwf4YemxIZluPayOtd4Mm%2b5D2yYnO%2bUgCEl8WMoMe9VcdkV4Vle0yHNTH%2fHr9JmiaKgUpnSi%2f6gBF83EOV5W10OjOVaTLX9TpVSTHvvQrL0FIi%2bMsgtEssGhBAghPS5HtNdpJiAR%2f86txTxd%2f6kCtEaHSQ9NK%2b7fNk%2bNWs6bZ61aCAU5OtZyrxJyokgZ9Oee2i%2fadV4at0HcvvnbKxWfg4f8UE9iGZ7xrNI"
- },
- {
-  "codigo": "425-84-LE26",
-  "nombre": "SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE TABLEROS ELÉCTRICOS PARA PALACIO DE TRIBUNALES DE JUSTICIA",
-  "descripcion": "UR(1807) SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE TABLEROS ELÉCTRICOS PARA PALACIO DE TRIBUNALES DE JUSTICIA",
-  "estado": "Publicada",
-  "codigo_estado": "5",
-  "tipo": "LE",
-  "publicacion": "2026-11-25T17:39:44.203",
-  "cierre": "2026-12-11T15:00:00",
-  "monto": null,
-  "moneda": "CLF",
-  "organismo": "CORP ADMINISTRATIVA DEL PODER JUDICIAL",
-  "unidad": "Servicios",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "Santiago Centro",
-  "categorias": [
-   "Servicios de construcción y mantenimiento / Servicios de atención, mantenimiento y reparaciones de edificios / Servicios eléctricos"
-  ],
-  "requerimientos": {
-   "items": [
-    {
-     "producto": "Instalación o servicio de sistemas de energía eléctrica",
-     "categoria": "Servicios de construcción y mantenimiento / Servicios de atención, mantenimiento y reparaciones de edificios / Servicios eléctricos",
-     "cantidad": 1.0,
-     "unidad": "Global",
-     "detalle": "Valor neto según Formulario Económico N°1  (en caso de discrepancia entre este valor y el Formulario Económico N° 1 primará este último)"
-    }
-   ],
-   "items_total": 1,
-   "etapas": 1,
-   "toma_razon": false,
-   "visita_terreno": null,
-   "direccion_visita": "",
-   "entrega_antecedentes": null,
-   "soporte_fisico": null,
-   "direccion_entrega": "",
-   "apertura_tecnica": "2026-12-14T15:00:00",
-   "apertura_economica": "2026-12-14T15:00:00",
-   "respuestas": "2026-12-07T15:00:00",
-   "estimada_adjudicacion": "2027-01-20T20:00:00",
-   "duracion": null,
-   "renovable": false,
-   "prohibiciones": "Remítase al numeral 17 de las bases administrativas especiales.",
-   "extension_plazo": true,
-   "modalidad_pago": "pago a 30 días",
-   "estimacion": "precio referencial",
-   "monto_nota": "",
-   "financiamiento": "Presupuesto Corriente",
-   "obras": false,
-   "reclamos_comprador": 283,
-   "contacto": "Lisette Ávila",
-   "contacto_email": "",
-   "contacto_fono": ""
-  },
-  "visto": "2026-11-26",
-  "actualizado": "2026-11-26",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=CwGB93Gg4Rivsvkzyw%2fi8bbp%2f4ZpNB0hvvBr5SFkoC4FBjt%2bH%2bXtqUAfRqUHcsut37Lbrrj6PESp57pHS8sgQPnI9A6ou%2bCQ4WwdiT2ITPhUuCxHk5Fe0P%2f%2b4eLMh4FIyGIm828JFOqfLOqcs8jnufflyzOrRFrCQh32z37NzqAHTYwnsGtDIHj0gLjeJJQ5qwZ0RLkswiwxGH837dp3IuDeNn4UgXpfdKnf8i0Du5ybhx7NNhDDr4vAS8%2ftVnDQnP%2bUbe8zdbHGBC%2f5N%2bAEHQoLn%2fnkk2xIhM3mghRVcheOUSYmDu7eldqtpfhzziMl"
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=6v2HEubiTaMxKoyMoZegI1iwXXyeKhzr67Jmo9VLMBmBLwdYswP2x%2fJa2IwsEF9htgLIq%2bUd4Dkd82KYONkLRvsXzY3%2fwYatUBn5etb%2fvc0HAQqcXeqPCPevTQPwKpl8vl1mXU1GehENLRw9%2fT8QHhQTjImzmnzE1rGYW5ZP3R6EzTQJvb62Vs%2fi7lUfE4RunBOd%2bJNSVfRrWlAxSoFTQRRB4Hi4WS%2fxjuTxKRXTtJzJrqtjLjpTrga20%2fHaHatgN7rgQL%2b35D1pxzkoiPI7RF75GwviJGVHJj%2f5PyUfBt%2bK28yXyHhfNljmlkUfNPjD"
  },
  {
   "codigo": "1213444-29-LE26",
@@ -3428,6 +3610,64 @@
   "visto": "2026-12-02",
   "actualizado": "2026-12-02",
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=s3DzABqxTUS3gyImC7qhgrH%2b3WW%2fUwtj0%2bwB66UdBsgHyeqxrFjvtIz1z9zaXOYo5fTm1QdvSAkmiVO3MLIelHz51O8oPIwbIaU0OuBc3KtQEdVRt5cvW5GrfJA7R1HPZKhDhUkoQJIMSAfzjEPRC351XFtjI9sSXnE6FsfAC1Ru4xAT%2fspUThYLxCipGod%2fkuvuCOyqjbvnq%2bMNma7A4mt4t3QORE9Vrlh3iWsdXx7x%2bHDC4gkLO6YpePfJ32D7j98OZNzBmAMaalANAuQUF18K9CuygcFCZJrCHIxHyEr74eH9xnrKbr3dE8U80Agh"
+ },
+ {
+  "codigo": "1469-425-L126",
+  "nombre": "Servicio suministro de puntos de datos para la Universidad de Talca, Dirección de Tecnologías de Información, Bolsa Punto De Datos",
+  "descripcion": "La Universidad de Talca requiere la contratación del servicio de instalación de puntos de red Categoría 6, incluyendo la totalidad de los accesorios y componentes necesarios para habilitar la conectividad del canal completo.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "L1",
+  "publicacion": "2026-11-30T16:42:30.067",
+  "cierre": "2026-12-11T15:00:00",
+  "monto": 5000000.0,
+  "moneda": "CLP",
+  "organismo": "UNIVERSIDAD DE TALCA",
+  "unidad": "Universidad de Talca",
+  "region": "Región del Maule ",
+  "comuna": "Curicó",
+  "categorias": [
+   "Servicios básicos y de información pública / Bibliotecas y otros centros de información pública / Comunicación social y de masas"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Servicios relacionados con Internet",
+     "categoria": "Servicios básicos y de información pública / Bibliotecas y otros centros de información pública / Comunicación social y de masas",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "La Universidad de Talca requiere la contratación del servicio de instalación de puntos de red Categoría 6, incluyendo la totalidad de los accesorios y componentes necesarios para habilitar la conectividad del canal completo."
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-11T15:05:00",
+   "apertura_economica": "2026-12-11T15:05:00",
+   "respuestas": "2026-12-07T17:00:00",
+   "estimada_adjudicacion": "2026-12-15T20:18:00",
+   "duracion": null,
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": null,
+   "estimacion": "precio referencial",
+   "monto_nota": "1",
+   "financiamiento": "",
+   "obras": false,
+   "reclamos_comprador": 216,
+   "contacto": "",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-11-30",
+  "actualizado": "2026-11-30",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=D%2fSsjjKkIhISRdQCFrqcj4vhjqXSEsiYzb3KzfDOKT35jFBefUcs8jcQqLIIYhQYvw1hUf3PfyFXh%2bkKVwzDfw4t6yF6TYwf4YemxIZluPayOtd4Mm%2b5D2yYnO%2bUgCEl8WMoMe9VcdkV4Vle0yHNTH%2fHr9JmiaKgUpnSi%2f6gBF83EOV5W10OjOVaTLX9TpVSTHvvQrL0FIi%2bMsgtEssGhBAghPS5HtNdpJiAR%2f86txTxd%2f6kCtEaHSQ9NK%2b7fNk%2bNWs6bZ61aCAU5OtZyrxJyokgZ9Oee2i%2fadV4at0HcvvnbKxWfg4f8UE9iGZ7xrNI"
  },
  {
   "codigo": "4728-37-LR26",
@@ -3544,6 +3784,291 @@
   "visto": "2026-12-02",
   "actualizado": "2026-12-02",
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=Vh1vx9z3uQlTtFlz30s4Et356ezrF9wb8Z0rNaPSlOcvf43f%2bmQYCisyicTpamhsh7cE8ECRy9%2fSyz3zaC3%2f7fzP8LYQJ%2bSE9iqWMGdua0tzGbW8CI4gFUqsCIt0xn8xpYbjrYYbQf6bWZSL0ODoqY2i6PkZBBkdIyNIir7gJNXbo8%2fioBdmdBdzSDjNYUYJj6Hw9M7WWNBo2dWnKOq2cL6poqtyrz3%2fGYAAiu62Q%2f2eN67Gx1AmDGWSFImQWmocSXqMShz%2ftlQlBFCcBw5sEtviYh3lr5trrvruNY0an7QaWIKqCJyaJpgBZb0N%2fQsD"
+ },
+ {
+  "codigo": "1121-5-LE26",
+  "nombre": "Adquisición y Renovación de Licencias de Software",
+  "descripcion": "Se requiere contratar la “Adquisición y Renovación de Licencias de Software”, para mantener las plataformas de servicios de red, con los softwares especificados más adelante licenciados y vigentes.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LE",
+  "publicacion": "2026-12-02T18:46:52.983",
+  "cierre": "2026-12-11T15:00:00",
+  "monto": 34360000.0,
+  "moneda": "CLP",
+  "organismo": "Comisión Chilena del Cobre - COCHILCO",
+  "unidad": "Comisión Chilena del Cobre - COCHILCO",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "Santiago",
+  "categorias": [
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de consultas y gestión de datos",
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de controladores de dispositivos y utilidades",
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de intercambio de información",
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de seguridad y protección"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Software de copias de seguridad o archivado",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de controladores de dispositivos y utilidades",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "Renovar Licenciamiento Antivirus. Renovación del licenciamiento actual Sophos antivirus. La solución debe considerar protección Antivirus, anti Ransomware, antispam y mail security."
+    },
+    {
+     "producto": "Software de búsqueda o recuperación de información",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de consultas y gestión de datos",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "Adquirir Veeam Data Cloud para Microsoft 365 (FLEX Bundle) o equivalente: Licenciamiento para respaldar la información que está en la nube, de los usuarios de Cochilco"
+    },
+    {
+     "producto": "Software de búsqueda o recuperación de información",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de consultas y gestión de datos",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "Adquirir VEEAM Backup Foundation o equivalente: Licenciamiento para respaldar máquinas virtuales"
+    },
+    {
+     "producto": "Software de equipos de red privada virtual (VPN) o de seguridad de red",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de seguridad y protección",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "Renovar Sophos Central Firewall Reporting Advanced"
+    },
+    {
+     "producto": "Software de correo electrónico",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de intercambio de información",
+     "cantidad": 6.0,
+     "unidad": "Unidad",
+     "detalle": "Licencias Microsoft Exchange Online Plan 1"
+    },
+    {
+     "producto": "Software de gestión de licencias",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "Renovar una licencia Microsoft Power Automate Premium"
+    },
+    {
+     "producto": "Software de gestión de licencias",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "cantidad": 5.0,
+     "unidad": "Unidad",
+     "detalle": "Licencias Adobe Acrobat Pro"
+    },
+    {
+     "producto": "Software del sistema o de controladores de dispositivos",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de controladores de dispositivos y utilidades",
+     "cantidad": 4.0,
+     "unidad": "Unidad",
+     "detalle": "Suscripciones para Cursor: Suscripción para desarrollo con Inteligencia Artificial (IA)"
+    }
+   ],
+   "items_total": 8,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-11T15:30:00",
+   "apertura_economica": "2026-12-11T15:30:00",
+   "respuestas": "2026-12-09T19:00:00",
+   "estimada_adjudicacion": "2026-12-15T19:00:00",
+   "duracion": null,
+   "renovable": false,
+   "prohibiciones": "El proveedor no podrá subcontratar, ceder ni transferir en forma alguna, total ni parcialmente, los derechos y obligaciones que nacen del desarrollo de esta licitación y de la relación contractual generada con la Comisión Chilena del Cobre.",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "presupuesto disponible",
+   "monto_nota": "El presupuesto máximo por cada licencia de software por cada ítem requerida se detalla en la tabla art. 10",
+   "financiamiento": "29.07.001",
+   "obras": false,
+   "reclamos_comprador": 5,
+   "contacto": "José Pacheco",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-03",
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=iD8zuW4x08IZ5lQ4JS9ny77a01L0jC7%2bq3FEtOsxQ1mkPw3zi5OadRgjoMjvndpvj3o0357gkElmM%2fKuwpSuzTPDatAs8zRrrVenx%2fJsxBQd%2b2ojXab1dkUuDid8uSRv4z5BpO6HbjN5hNjvpTMQ29Dk5XpxAipelFWBAavWUlZ3HVuQeDGKm6YwO8wlHzWEQBZXvk%2bJKkeXBAgm1ZSjA1rRSYXigbeRsn9%2fOxlpohOfprcmUBaMMJs9SPm6%2fAN6yAuHfCsG%2f9QzLJQNjb1OWC2WMlky4ezKkhZ8fPebCxs%2bR%2boHIoE33ShacB8GrPd%2b"
+ },
+ {
+  "codigo": "1415862-24-LE26",
+  "nombre": "SUSCRIPCIÓN DE SOFTWARE DE CONTENIDO DE ISL",
+  "descripcion": "El Instituto requiere la suscripción de licenciamiento empresarial, en modalidad de autoalojamiento (self-hosted), en la infraestructura/nube privada por 12 meses.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LE",
+  "publicacion": "2026-11-26T16:07:38.76",
+  "cierre": "2026-12-11T15:00:00",
+  "monto": 44000000.0,
+  "moneda": "CLP",
+  "organismo": "INSTITUTO DE SEGURIDAD LABORAL",
+  "unidad": "ISl Departamento de Tecnologías de la Información",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "Santiago Centro",
+  "categorias": [
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión de contenidos"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Software de flujo de trabajo de contenidos",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión de contenidos",
+     "cantidad": 1.0,
+     "unidad": "Global",
+     "detalle": "Conforme lo dispuesto en las bases técnicas"
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-11T16:00:00",
+   "apertura_economica": "2026-12-11T16:00:00",
+   "respuestas": "2026-12-04T19:00:00",
+   "estimada_adjudicacion": "2027-01-19T19:00:00",
+   "duracion": "12 meses",
+   "renovable": false,
+   "prohibiciones": "Según lo dispuesto en el punto 12.5 de las bases administrativas",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "precio referencial",
+   "monto_nota": "Conforme lo dispuesto en el punto 11.4 de las bases administrativas.",
+   "financiamiento": "",
+   "obras": false,
+   "reclamos_comprador": 94,
+   "contacto": "Marcela Quiroz Maldonado",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-11-26",
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=p4TxDJY8GpxRYlNSLfASxQs7ftFThqf9IUNCBFwvzVCMIk%2bY%2b1aSwlaxdanYW9F7pCzu4VeGWE%2fhBL083hhXmqVGGvLVcdC1faNruWJF4jN%2byvMQmyyjUMS6XkaoNkmiDNO5pvFGcZu66ka5Sd8Z6X0A2P%2fMENA1fkyfsNI6abBAWy7H1AB%2fhqmUUyYZz69YjfqNT7x72tz6NHdj1WHw%2b5itgRMd5pSRnQi5t93f1ulkoh2lf%2bZJ2jQWm5QNUuSSWCEJ9VWyEmN2Lx0n5Me9sDhBNI6Wxhqj6%2f1zieKv0vNrlFnukFCa29K6pUjHt5Sn"
+ },
+ {
+  "codigo": "2658-377-L126",
+  "nombre": "SUSCRIPCIÓN LICENCIA SOFTWARE",
+  "descripcion": "Servicio que será utilizado para uso Profesional en la elaboración de proyectos.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "L1",
+  "publicacion": "2026-12-02T10:28:03.247",
+  "cierre": "2026-12-11T15:00:00",
+  "monto": 2500000.0,
+  "moneda": "CLP",
+  "organismo": "I MUNICIPALIDAD DE ANCUD",
+  "unidad": "Municipalidad de Ancud",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "Las Condes",
+  "categorias": [
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Software de gestión de licencias",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "Licencia Software de análisis estructural 3D y diseños Bentley RAM ELEMENTS- suscripción por 12 meses."
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-14T14:11:00",
+   "apertura_economica": "2026-12-14T14:11:00",
+   "respuestas": "2026-12-07T14:11:00",
+   "estimada_adjudicacion": "2026-12-15T14:11:00",
+   "duracion": null,
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": null,
+   "estimacion": "presupuesto disponible",
+   "monto_nota": "0",
+   "financiamiento": "",
+   "obras": false,
+   "reclamos_comprador": 135,
+   "contacto": "",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-03",
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=lCtjOFSJ6CHIuAgEIJsFGkNJTVsZSbeYDy29ivoPlPT83OQfh1XzOqgO12%2flws%2bE4NvIk5rANZxAoN7HCw551baIoC2hECC%2fIQ9rgVkefrWAsDS2vMJqZZV4xrqtQJUhDRluq7aMRl6D%2boROT3bAtpwP8E%2f9P4y%2btb%2f0hd%2bVn%2b4CDkoJYoZAGk946FJLPZPgMG1tt6aNw6dj9%2bTZ%2fBGNwk8%2bARahCpuDZTz87r5A%2f89kpDBsxsDrVnB8l6DCky2xvzeiUX2StXd3q8rWca12MUjcarGnIdhPKNkSh2r%2b7WHbDgCEQ2laP4OTPAk6kjuu"
+ },
+ {
+  "codigo": "425-84-LE26",
+  "nombre": "SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE TABLEROS ELÉCTRICOS PARA PALACIO DE TRIBUNALES DE JUSTICIA",
+  "descripcion": "UR(1807) SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE TABLEROS ELÉCTRICOS PARA PALACIO DE TRIBUNALES DE JUSTICIA",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LE",
+  "publicacion": "2026-11-25T17:39:44.203",
+  "cierre": "2026-12-11T15:00:00",
+  "monto": null,
+  "moneda": "CLF",
+  "organismo": "CORP ADMINISTRATIVA DEL PODER JUDICIAL",
+  "unidad": "Servicios",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "Santiago Centro",
+  "categorias": [
+   "Servicios de construcción y mantenimiento / Servicios de atención, mantenimiento y reparaciones de edificios / Servicios eléctricos"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Instalación o servicio de sistemas de energía eléctrica",
+     "categoria": "Servicios de construcción y mantenimiento / Servicios de atención, mantenimiento y reparaciones de edificios / Servicios eléctricos",
+     "cantidad": 1.0,
+     "unidad": "Global",
+     "detalle": "Valor neto según Formulario Económico N°1  (en caso de discrepancia entre este valor y el Formulario Económico N° 1 primará este último)"
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-14T15:00:00",
+   "apertura_economica": "2026-12-14T15:00:00",
+   "respuestas": "2026-12-07T15:00:00",
+   "estimada_adjudicacion": "2027-01-20T20:00:00",
+   "duracion": null,
+   "renovable": false,
+   "prohibiciones": "Remítase al numeral 17 de las bases administrativas especiales.",
+   "extension_plazo": true,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "precio referencial",
+   "monto_nota": "",
+   "financiamiento": "Presupuesto Corriente",
+   "obras": false,
+   "reclamos_comprador": 283,
+   "contacto": "Lisette Ávila",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-11-26",
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=hlCh11BBxk5kfT9oBRiJNYKFegebt6anT6WeKx08%2be0y4W6tHCR%2bEln7ga%2bwuLKp%2bT5RV5QYoS6NayK72v5wO2z7xhcheP70Gp79brC2zCe5dKHPpLWoa6Ie9J%2bDz4zNx5sv629v6F58slZlWh2GLPYkTejjXS27d7xAbyCJqpc4fS0TaUEWFi8%2b9qZOVUmC33Dw8a%2fLJ5pXWeKS62e0pmT%2bt%2fRHV0NH9GIitoL8BF1W2MIJz4zAGeOR%2fRTNZSINO3KJ5o9L8M5SBDPb%2frnOkKY7f1EOWgnvEaXthob%2b8MIXgd2MFhP7d1JHMM4G071n"
  },
  {
   "codigo": "722-10-LE26",
@@ -3718,6 +4243,64 @@
   "visto": "2026-12-02",
   "actualizado": "2026-12-02",
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=h7xPK7m8HKg3nLGy%2bRpL9TVLQYOjiKgJX8TqwkvbPPEyfJnToiT5xZbsxhlQNMzNj6YObZokChrgwLtHS%2f2O5VlZa1bvgw5nMoLlMmCPe10WEBcD9GJDwejBwksCPM00K0Yd9PBJKeSdqbZXHGbYoE5lCFSYFARuoVlgFxLl0DEkxdQejWz4%2f4VzGJYnhM4JIyW7N11Z2VDzl17hpkvGn5gckWXhI58bZ37L3hP0IKZWtpRFVaGtpop57INUnI%2b%2bM9gDiMreCiT1%2fPsFvo3mImZSeXvuGCHm9BlNGRlNrgoWYpDdRTCv84b%2fudibFDZ3"
+ },
+ {
+  "codigo": "1658-313-L126",
+  "nombre": "S32-26/DEPARTAMENTO DE MEDIO AMBIENTE/PROVISIÓN E INSTALACIÓN ADQUISICION DE PLATAFORMA HIDRÁULICA PROGRAMA GESTIÓN SUSTENTABLE DE RESIDUOS",
+  "descripcion": "PROVISIÓN E INSTALACIÓN ADQUISICION DE PLATAFORMA HIDRÁULICA PROGRAMA\nGESTIÓN SUSTENTABLE DE RESIDUOS, SEGÚN ESPECIFICACIONES TÉCNICAS ADJUNTAS",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "L1",
+  "publicacion": "2026-12-02T16:06:20.703",
+  "cierre": "2026-12-11T17:30:00",
+  "monto": 6300000.0,
+  "moneda": "CLP",
+  "organismo": "I MUNICIPALIDAD DE TEMUCO",
+  "unidad": "I MUNICIPALIDAD DE TEMUCO",
+  "region": "Región de la Araucanía ",
+  "comuna": "Temuco",
+  "categorias": [
+   "Maquinaria para construcción y edificación / Maquinaria pesada de construcción / Elevadores"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Plataforma elevadora",
+     "categoria": "Maquinaria para construcción y edificación / Maquinaria pesada de construcción / Elevadores",
+     "cantidad": 1.0,
+     "unidad": "Global",
+     "detalle": "OFERENTE DEBE INGRESAR A PORTAL MERCADO PÚBLICO VALOR TOTAL NETO EXPRESADO EN PESOS CHILENOS."
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-11T17:31:00",
+   "apertura_economica": "2026-12-11T17:31:00",
+   "respuestas": "2026-12-07T17:30:00",
+   "estimada_adjudicacion": "2027-01-04T17:00:00",
+   "duracion": null,
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": null,
+   "estimacion": "presupuesto disponible",
+   "monto_nota": "0",
+   "financiamiento": "",
+   "obras": false,
+   "reclamos_comprador": 645,
+   "contacto": "",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-03",
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=PEGpAjwHxIG4PNITN2Nuye8NDcZ9%2b0s0gXMh%2focl0T2jV6r%2fu41%2bE%2bcCmY5zJnlS9gyO2X9NSX6rXD%2fw%2ftf6u04vbqG4kp1Sm0ntQGxy%2fOlZluEYow2PFheKshwqBdDjL1KTh2L0vtx5QqLDG4ugzCruma0PMoNAyOUL8xftzUVEP4qLjJvVyAlXG6laLyE%2fGy2wj47fLIDyvcGm3ELG4nehwaZPVIFFiZhpefEHQkM3tPihAsegV6uKk5ilRj4UeZsu6MTJ8Kr9%2fZFIVH0glpKufeMtjEkvye2meNUrMw3KHsIazDQT7Qp3FQbjxW3F"
  },
  {
   "codigo": "2360-104-LE26",
@@ -4010,6 +4593,129 @@
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=1Ko9C5XjZShdW%2fjvrbvp0R%2fIpGc17QB6KAZMoNFKRiFAOt7kPl5f0Mbu0JZr6oQfozSA490IjHACcsU4qbd4Ba%2b5ymlGtNPVEYulD8RS4BKOtZA9bsNERDP5Cszey7YR52VXcHq6qWwmgsMrUwRjPrRG9gXX4VGwaI6atkpqDD8rfFwwkZjjEc5Xprad9G7AjUAJ4qNWegi%2f5t%2bKbzlP7UyUfXMdpGezMTFKYhkB079w3O%2fb1bXmrRtWkqTEkzlIBzeQOEiuS28jqvbUmWw7xyi0xlxoxvgjLv%2bwCaLwe%2bvu%2bhrbs54vrWPz8AP%2b4yFZ"
  },
  {
+  "codigo": "1057898-85-LR26",
+  "nombre": "ADQUISICIÓN DE SOFTWARES HIS-ESB-BI Y ERP PARA EL NUEVO HOSPITAL REGIONAL DE ÑUBLE",
+  "descripcion": "El Servicio de Salud Ñuble requiere efectuar la ADQUISICIÓN DE SOFTWARES HIS-ESB-BI Y ERP PARA EL NUEVO HOSPITAL REGIONAL DE ÑUBLE, de acuerdo a las Bases Administrativas adjuntas y sus respectivos Anexos.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LR",
+  "publicacion": "2026-10-09T12:01:00",
+  "cierre": "2026-12-14T15:00:00",
+  "monto": 19373825000.0,
+  "moneda": "CLP",
+  "organismo": "SERVICIO DE SALUD NUBLE",
+  "unidad": "Activos Fijos",
+  "region": "Región del Ñuble",
+  "comuna": "Chillán",
+  "categorias": [
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de administración de redes"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Software de administración",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de administración de redes",
+     "cantidad": 1.0,
+     "unidad": "Global",
+     "detalle": "FAMILIA N°1: SISTEMAS 1 PAQUETIZADO SOFTWARE PRINCIPAL(SOFTWARE COMO SERVICIO)"
+    },
+    {
+     "producto": "Software de administración",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de administración de redes",
+     "cantidad": 1.0,
+     "unidad": "Global",
+     "detalle": "FAMILIA N°2: SISTEMAS 2 SISTEMA ERP (SOFTWARE COMO SERVICIO)"
+    }
+   ],
+   "items_total": 2,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-14T15:01:00",
+   "apertura_economica": "2026-12-14T15:01:00",
+   "respuestas": "2026-11-20T17:00:00",
+   "estimada_adjudicacion": "2027-02-01T17:00:00",
+   "duracion": "96 meses",
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "precio referencial",
+   "monto_nota": "",
+   "financiamiento": "BIP 30107398-0",
+   "obras": false,
+   "reclamos_comprador": 540,
+   "contacto": "RODOLFO JIMENEZ",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-03",
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=xoJrC6Ne6EjZL784iHMcrJXhslDHWSwF%2ffnAurzLq%2fLSLPKkK9mvW0uD7GAlhq4fyxTx2T1hmmM1oxkQT%2fA8JkNBPZaIYBa3fqG0Vw3Xqx%2fXHD113k3l216DnmQyD%2fr99Fyxnf1UdABL9rFK37QtFaWCZvKgX0XwCFCWYBXJ7%2bvAQddUnTqkTdiPIsQJHmR%2fcACpBRUsLdQqgpoip0WNNSJUJnWB1Nj6y%2buX9UIz1ovpGrshtbUQKjcTYX83MKT2E9GfmMIw6qnyHWJrFlecJwwSxDFH%2buyisBDD66ltQFRKt6Q0dGoGjqTRQIcXAN6g"
+ },
+ {
+  "codigo": "2760-141-LE26",
+  "nombre": "RENOVACION LICENCIAMIENTO DEL SOFTWARE KASPERSKY",
+  "descripcion": "RENOVACION DE LICENCIAMIENTO DEL SOFTWARE DEL SISTEMA DE SEGURIDAD ANTIVIRUS KASPERSKY",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LE",
+  "publicacion": "2026-12-02T12:39:00",
+  "cierre": "2026-12-14T15:00:00",
+  "monto": null,
+  "moneda": "CLP",
+  "organismo": "I MUNICIPALIDAD DE CORONEL",
+  "unidad": "SECRETARIA COMUNAL DE PLANIFICACION",
+  "region": "Región del Biobío ",
+  "comuna": "Coronel",
+  "categorias": [
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Software de gestión de licencias",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "cantidad": 1.0,
+     "unidad": "Global",
+     "detalle": "RENOVACION DE LICENCIAMIENTO DEL SOFTWARE DEL SISTEMA DE SEGURIDAD ANTIVIRUS KASPERSKY"
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-14T15:00:00",
+   "apertura_economica": "2026-12-14T15:00:00",
+   "respuestas": "2026-12-09T18:00:00",
+   "estimada_adjudicacion": "2027-01-14T18:00:00",
+   "duracion": null,
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "presupuesto disponible",
+   "monto_nota": "",
+   "financiamiento": "MUNICIPALIDAD DE CORONEL",
+   "obras": false,
+   "reclamos_comprador": 565,
+   "contacto": "RODRIGO HENRIQUEZ ARANEDA",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-03",
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=V%2bPOn7RakxGST4mm9EfkxditnB3eFcodc2kMGaQKQjvXxfmCgLNWeempD%2bamkd06zsNYw5P8ALTCPZ0KjjrozJyXM9EgFUyvXGXLTs%2fPaaCbk5MyQUcE9We5vivpaHRBouf%2bzMsqXg01%2fhkJdeZ2jqXsY84lrseO2w4fuuV7NxgiwqCQutci9kQRIt05WIk5V8JGPBmyLZ%2fMAS2fba6oxo6qQ0sR76RtYfLzZSBRg3Ly53%2fsVSDKzYI8I4nUo7ZqUack%2byPdfWNXwdhjBv7RJpPRUV0yf9NOOeq06E7t3Rw%2faazTbtTvvxduIgcKIrhf"
+ },
+ {
   "codigo": "1415862-23-L126",
   "nombre": "LICENCIA DE SOFTWARE PARA GESTOR DOCUMENTAL",
   "descripcion": "SGP: 00958-2026 / SEGUN RESOLUCIÓN EXENTA N° 107 DA DEL 24 DE NOVIEMBRE DEL 2026, QUE APRUEBA BASES Y LLAMA A LICITACIÓN PÚBLICA, EN ADJUNTO. \n\nEl Instituto de Seguridad Laboral requiere la adquisición de SUSCRIPCIÓN ANUAL DE LICENCIAS DE SOFTWARE PARA EL GESTOR DOCUMENTAL DEL INSTITUTO DE SEGURIDAD LABORAL, con el objetivo de habilitar y asegurar la continuidad operativa y técnica del sistema de Gestor Documental institucional, desarrollado e implementado sobre la base de estas herramientas.",
@@ -4066,6 +4772,138 @@
   "visto": "2026-11-25",
   "actualizado": "2026-12-02",
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=MhzorE6NkIXQJVuU1%2feXQt52BCLhJw%2fkZBEr7mS%2b1ryJfmt1v738KgzX3BUp4RkV2VLtpre7o%2fpIldfhL16HIe%2fVi6UURCdp%2b4fMJBGQVWEwPcUrbv%2bVQ1qL0wWviuKgGXlPIxpH8zsYz6Tu%2f4iIJec8xlRLi8MNq21Bp1eJpl5IV4LSXZrR%2fgMMZRS0Nu3ZsFEHBIS%2broHbD%2b4RV6woLHrXwyjGg5DCQK4jl52DtnV8YuKT7UHwhVvmzmY5sNdzJ3%2bVaNnBGYzdWd6lYTDDSx9pOkhx%2f%2fIOhlEdGAfNxWtMnKQ1e53tDem5kJD5VcNn"
+ },
+ {
+  "codigo": "557639-120-LE26",
+  "nombre": "ESCÁNER DIGITAL PLACAS FÓSFORO RADIOG. INTRAORAL",
+  "descripcion": "Adquirir e instalar un Escáner digital de placas de fósforo para radiografía intraoral Cesfam Nº2. Este recambio tiene como finalidad reemplazar el equipo actual que se encuentra obsoleto, descontinuado en el mercado y sin soporte técnico ni repuestos. La actualización es una necesidad técnica urgente para hacer compatible la infraestructura con las nuevas tecnologías que permiten mejorar tanto cobertura hacia nuestros pacientes como de acceso por parte del equipo odontológico.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LE",
+  "publicacion": "2026-12-02T17:29:28.37",
+  "cierre": "2026-12-14T15:05:00",
+  "monto": null,
+  "moneda": "CLP",
+  "organismo": "CORP MUNICIPAL DE SERVICIOS PUBLICOS TRASPASADOS DE RANCAGUA",
+  "unidad": "CORMUN RANCAGUA - ADMINISTRACIÓN CENTRAL",
+  "region": "Región del Libertador General Bernardo O´Higgins",
+  "comuna": "Rancagua",
+  "categorias": [
+   "Servicios basados en ingeniería, ciencias sociales y tecnología de la información / Servicios informáticos / Administración de sistemas",
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Equipos informáticos y accesorios / Dispositivos informáticos de entrada de datos",
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de edición y creación de contenidos"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Escáner",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Equipos informáticos y accesorios / Dispositivos informáticos de entrada de datos",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "Escáner digital de placas de fósforo para radiografía intraoral"
+    },
+    {
+     "producto": "Software de escáner o lector óptico de caracteres (OCR)",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de edición y creación de contenidos",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "Software de visualización"
+    },
+    {
+     "producto": "Instalación de sistemas",
+     "categoria": "Servicios basados en ingeniería, ciencias sociales y tecnología de la información / Servicios informáticos / Administración de sistemas",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "Instalación, configuración, y capacitación."
+    }
+   ],
+   "items_total": 3,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-14T15:05:00",
+   "apertura_economica": "2026-12-14T15:05:00",
+   "respuestas": "2026-12-07T20:00:00",
+   "estimada_adjudicacion": "2026-12-22T17:00:00",
+   "duracion": null,
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "precio referencial",
+   "monto_nota": "",
+   "financiamiento": "Programa Odontológico",
+   "obras": false,
+   "reclamos_comprador": 1930,
+   "contacto": "María José Manríquez",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-03",
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=WntEcV6yXHjvqCMAR7RoPG%2fXFW6L3OVbJ98vHecOBb99WQETSlaI5KgB%2bSe4K4CvOb%2flpv8zbmwA%2fDUTqNiREK9cIOmEDtm1W2EofvmnW5AGpd06gUchHekt1UGSrt8vG6utDIqQlCik%2beTStuEy9k%2fdLIaIJHo4fOZU6IPZUrSi7E0oHUn0mdcU5oIJGo1OsuCAc2CkRPOpoM4mWsnJXbTzpdjnmUCvQO9uYGw1c2JuSnXFYzQiWcG0TmHO5nB48g58e9CRmRLLfV%2bv1K8eX1JlLBDKmP1JP3WFsUCZeQi1mQFYMTEtSngg%2bBxOPVdz"
+ },
+ {
+  "codigo": "1456841-4-LP26",
+  "nombre": "SERVICIO INTEGRAL CLOUD Y HOSTING SLEP TALAGANTE",
+  "descripcion": "Servicio integral de nube y alojamiento web administrado para el SLEP Talagante, por 36 meses: alojamiento, administración, operación, seguridad, respaldo y continuidad de sitios web, aplicaciones y bases de datos institucionales; Plataforma Web Multisitio para los establecimientos; Plataforma SIMPLE con al menos dos procesos; y ciberseguridad gestionada",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LP",
+  "publicacion": "2026-11-25T13:54:03.357",
+  "cierre": "2026-12-14T15:30:00",
+  "monto": null,
+  "moneda": "CLP",
+  "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA TALAGANTE",
+  "unidad": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA TALAGANTE",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "Talagante",
+  "categorias": [
+   "Servicios basados en ingeniería, ciencias sociales y tecnología de la información / Servicios informáticos / Servicios para internet"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Web Hosting",
+     "categoria": "Servicios basados en ingeniería, ciencias sociales y tecnología de la información / Servicios informáticos / Servicios para internet",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "Servicio integral de cloud computing, hosting, plataforma web multisitio, plataforma SIMPLE, ciberseguridad y servicios gestionados para el SLEP Talagante, por 36 meses."
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-14T15:31:00",
+   "apertura_economica": "2026-12-14T15:31:00",
+   "respuestas": "2026-12-08T23:59:00",
+   "estimada_adjudicacion": "2027-01-14T15:32:00",
+   "duracion": "36 meses",
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "presupuesto disponible",
+   "monto_nota": "",
+   "financiamiento": "Programa 01, Subtítulo 22, Ítem 11, Asignación 003",
+   "obras": false,
+   "reclamos_comprador": 0,
+   "contacto": "Mauricio Fuentes",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-11-25",
+  "actualizado": "2026-12-02",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=8ovM2AY3zCBlyP%2bjnLFVwng3Rm%2fM1LTimbW9RgzZZTFfMsPjKOTxBjkJ9vAYDoberBs8d6onfyjOiDWKqO1q5yWgAwZKk2HA6q048iKlthSXQInpCn0awtmpGZohECVgEb%2b6uwkwg%2fdw8vgj1djIWn1oLKytqI9Kulwysk1u796xFNtT6rV6QqhU6BqqmPiUAfMpHvHzRdVWZuUoe2Pp4KNXnLbDHPHvCN1gYutIkxLikZKGvnRqchBP00QlCSlnOOj92jwcJiJ8m3G4Em3IYk%2bj9yt5k0GkUDDh99mPkzxOFu5TSxt%2b3FrE43mDafls"
  },
  {
   "codigo": "2713-224-LE26",
@@ -4154,64 +4992,6 @@
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=0g9T2S%2fJ%2fQJSpxDsikV5b%2bBdB9DxH%2fnebjh1nBS%2bB%2fSE8bmx2LoZVCknexf1e5eDky6XrY1H%2f1ZFjlCrW65eyWkbJANxISANqH6r3TEUU0nydCsjwVGevnrGAot%2fW7cwPkex3Ncxl8vI0XJOeNdzfCAN1YTRDWEZ2bdElEzV%2fb2nD0NLu5a%2f3KFsxDHjxKXVdfrBEkgaEU8thUezJprVa%2f90JQLZUBADBxWcBToAOUDZLkjq4428HDn5o3SlkGGKSXMSbuE7xz%2bkKgBT0u8km%2fmd%2b7wVi923uR%2bHa7CH4XrpMYZt3nJP7%2bfyeZvFhqDF"
  },
  {
-  "codigo": "1456841-4-LP26",
-  "nombre": "SERVICIO INTEGRAL CLOUD Y HOSTING SLEP TALAGANTE",
-  "descripcion": "Servicio integral de nube y alojamiento web administrado para el SLEP Talagante, por 36 meses: alojamiento, administración, operación, seguridad, respaldo y continuidad de sitios web, aplicaciones y bases de datos institucionales; Plataforma Web Multisitio para los establecimientos; Plataforma SIMPLE con al menos dos procesos; y ciberseguridad gestionada",
-  "estado": "Publicada",
-  "codigo_estado": "5",
-  "tipo": "LP",
-  "publicacion": "2026-11-25T13:54:03.357",
-  "cierre": "2026-12-14T15:30:00",
-  "monto": null,
-  "moneda": "CLP",
-  "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA TALAGANTE",
-  "unidad": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA TALAGANTE",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "Talagante",
-  "categorias": [
-   "Servicios basados en ingeniería, ciencias sociales y tecnología de la información / Servicios informáticos / Servicios para internet"
-  ],
-  "requerimientos": {
-   "items": [
-    {
-     "producto": "Web Hosting",
-     "categoria": "Servicios basados en ingeniería, ciencias sociales y tecnología de la información / Servicios informáticos / Servicios para internet",
-     "cantidad": 1.0,
-     "unidad": "Unidad",
-     "detalle": "Servicio integral de cloud computing, hosting, plataforma web multisitio, plataforma SIMPLE, ciberseguridad y servicios gestionados para el SLEP Talagante, por 36 meses."
-    }
-   ],
-   "items_total": 1,
-   "etapas": 1,
-   "toma_razon": false,
-   "visita_terreno": null,
-   "direccion_visita": "",
-   "entrega_antecedentes": null,
-   "soporte_fisico": null,
-   "direccion_entrega": "",
-   "apertura_tecnica": "2026-12-14T15:31:00",
-   "apertura_economica": "2026-12-14T15:31:00",
-   "respuestas": "2026-12-08T23:59:00",
-   "estimada_adjudicacion": "2027-01-14T15:32:00",
-   "duracion": "36 meses",
-   "renovable": false,
-   "prohibiciones": "",
-   "extension_plazo": false,
-   "modalidad_pago": "pago a 30 días",
-   "estimacion": "presupuesto disponible",
-   "monto_nota": "",
-   "financiamiento": "Programa 01, Subtítulo 22, Ítem 11, Asignación 003",
-   "obras": false,
-   "reclamos_comprador": 0,
-   "contacto": "Mauricio Fuentes",
-   "contacto_email": "",
-   "contacto_fono": ""
-  },
-  "visto": "2026-11-25",
-  "actualizado": "2026-12-02",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=8ovM2AY3zCBlyP%2bjnLFVwng3Rm%2fM1LTimbW9RgzZZTFfMsPjKOTxBjkJ9vAYDoberBs8d6onfyjOiDWKqO1q5yWgAwZKk2HA6q048iKlthSXQInpCn0awtmpGZohECVgEb%2b6uwkwg%2fdw8vgj1djIWn1oLKytqI9Kulwysk1u796xFNtT6rV6QqhU6BqqmPiUAfMpHvHzRdVWZuUoe2Pp4KNXnLbDHPHvCN1gYutIkxLikZKGvnRqchBP00QlCSlnOOj92jwcJiJ8m3G4Em3IYk%2bj9yt5k0GkUDDh99mPkzxOFu5TSxt%2b3FrE43mDafls"
- },
- {
   "codigo": "5413-97-LE26",
   "nombre": "TÓTEM DIGITALES PARA CAMPUS Y SEDES TRANSFORMACIÓ",
   "descripcion": "Adquirir Tótem Digital para Campus Y Sedes, Transformación Digital para la Universidad de Los Lagos",
@@ -4270,6 +5050,64 @@
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=qIHrlLQoTqn1jjVNWQm9y76EMJ9C7tY0sq7oP%2bhY6uGsGWc9QwhB7oxvaE9Vr9zdtbWAMfls%2fwWsQ2S6r7lvnH1txKkmUuTEBWvTYb4t%2foXX5TMpUWEUBfefPfUjyRYHFpYNgWAU4BVmtIj9uQ2BxBmbTxHl5ySA9p8BHJSrGODAFNiGR7rZRMVqVDGlt%2fTYnKMlcab4FtlzpK5TVeSuUgWvLuuO1cPAIn1jwMqIFGf2ZxzWSTzi%2bDxBlQ1mTft3YqtRELr%2fu2n9ha2MlNgFPNUHI0iSH46pPpoXQajxTLhbxAmc7q6Au2gy9%2bS2zls7"
  },
  {
+  "codigo": "1562-97-LE26",
+  "nombre": "LICENCIAS SOFTWARE - DISEÑO DE VENTILACIÓN MINERA",
+  "descripcion": "SERNAGEOMIN, requiere adquirir para Subdirección Nacional de Minería el software para diseño de Ventilación Minera teniendo como referencia el software Ventsim Software TOTAL Ventsim DESIGN PREMIUM",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LE",
+  "publicacion": "2026-12-02T13:12:24.943",
+  "cierre": "2026-12-14T16:00:00",
+  "monto": 13650000.0,
+  "moneda": "CLP",
+  "organismo": "SERVICIO NACIONAL DE GEOLOGIA Y MINERIA",
+  "unidad": "Servicio Nacional de Geología y Minería",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "Providencia",
+  "categorias": [
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Software de gestión de licencias",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "cantidad": 2.0,
+     "unidad": "Unidad",
+     "detalle": "software para diseño de Ventilación Minera"
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-14T16:01:00",
+   "apertura_economica": "2026-12-14T16:01:00",
+   "respuestas": "2026-12-10T12:00:00",
+   "estimada_adjudicacion": "2026-12-22T19:00:00",
+   "duracion": null,
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "presupuesto disponible",
+   "monto_nota": "",
+   "financiamiento": "PRESUPUESTO DEL SERNAGEOMIN",
+   "obras": false,
+   "reclamos_comprador": 110,
+   "contacto": "GONZALO PALET MUÑOZ",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-03",
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=jOeH8ewF%2f%2b7HhlyQlY3Ze%2b4BFOIfCP9ybgjnNzZCVM3PO3Q4zr8SaklJQWp1XZqGRh2JTWxKKoa0X1Zzv7deHrsK1KHg3x8YpSIXPyAlQjKlnL7agmYy7DbaXKyU956lmIB6qc2wPeOVVuNOOuSSqEPWreKMGkYhu3bxFzAnTFsTDgS2keT3540HfcYYQlG%2blY9tP3GZZunoUuuyDHMqpeu%2bpFTUBN7YcQN%2fWgKUAP5BFEW3fJ4GCFBqrgqI6%2f%2fqjucSM1f4bX%2feMSGAWvL6CyPTEhQhHDM8F5eo7%2ffU2xtk%2fu0%2foUmizoik6pG3bmft"
+ },
+ {
   "codigo": "5056-132-LR26",
   "nombre": "Servicio integral de administración de plataforma digital y logística de distribución de productos",
   "descripcion": "El objetivo de la presente licitación, es invitar a través de www.mercadopublico.cl a todos los proveedores del rubro a participar del Servicio integral de administración de plataforma digital y logística de distribución de productos para el Hospital Regional de Talca y bajo las especificaciones técnicas requeridas por la Institución con el fin de seleccionar la oferta más conveniente de acuerdo a los criterios de evaluación, satisfaciendo así la demanda de los usuarios.",
@@ -4326,6 +5164,138 @@
   "visto": "2026-11-14",
   "actualizado": "2026-11-28",
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=pEkmP%2bH7rT2R2H1YDAJaLUwzIYySqQF0pKSdnqpdIhUe4SuXgdPITXLxzMjJdPG4uhWBnfebtuwFan2EUXYK7ZjQZHXqpBle%2b8fqRD8UrTJyVPuoNIvl0a88G5qI4Ov2TP3jwO2dNEd4BVQsdyyXC4crFaGV7n4cLbitxlytkFGHBXMRHDSzvvBRfDsfMCbMQDOgs5hpFT2F80LB1%2fsPB0KlJM90vQkGK5yVNgkjzKuZAXvjUpYeR0sffYBqet9x7hVOfpxi77NjDaQtkWL4hLFM1x1RIiIkNImLdjeSeFuWo%2fn2i0eLjOiCaU17GMGK"
+ },
+ {
+  "codigo": "3285-16-LE26",
+  "nombre": "MEJORAMIENTO Y CAMBIO CABLEADO RED DE DATOS",
+  "descripcion": "INSTALACION Y CAMBIO DE CABLEADO RED LAN INTERNA, SE PRESUPUESTA 100 PUNTOS DE RED EN LAS DEPENDENCIAS MUNICIPALES, FOMENTO PRODUCTIVO Y DIRECCION DE OBRAS; CAMBIO DE PUERTA EN SALA DE SERVIDORES PARA DAR CUMPLIMIENTO A LA NORMATIVA VIGENTE DE SEGURIDAD Y ACCESO A SALA",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LE",
+  "publicacion": "2026-12-02T08:24:37.617",
+  "cierre": "2026-12-14T17:29:00",
+  "monto": 14200000.0,
+  "moneda": "CLP",
+  "organismo": "I MUNICIPALIDAD DE CURACO DE VELEZ",
+  "unidad": "DIRECCIÓN DE ADMINISTRACIÓN Y FINANZAS",
+  "region": "Región de los Lagos ",
+  "comuna": "Curaco de Vélez",
+  "categorias": [
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Equipos, plataformas y accesorios de redes multimedia, voz y datos / Equipos de servicio de red"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Unidades de servicio de datos o canales de red",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Equipos, plataformas y accesorios de redes multimedia, voz y datos / Equipos de servicio de red",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "MEJORAMIENTO Y CAMBIO RED DE DATOS DE LA ILUSTRE MUNICIPALIDAD DE CURACO DE VELEZ"
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-15T17:30:00",
+   "apertura_economica": "2026-12-15T17:30:00",
+   "respuestas": "2026-12-06T12:13:00",
+   "estimada_adjudicacion": "2026-12-17T13:00:00",
+   "duracion": null,
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "presupuesto disponible",
+   "monto_nota": "MAXIMO MONTO DISPONIBLE",
+   "financiamiento": "PROPIOS",
+   "obras": false,
+   "reclamos_comprador": 14,
+   "contacto": "RODRIGO RAMIREZ CAMPOS",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-03",
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=cTCF0i9RyNhpUF%2fMTV04F%2f5qwCLBgy28w9%2fHgWZo34Sa9al43ZOnwUOlv84z8OSyFu3aGH89HlyTWb5Ro5kfYYMaURziGLAC5DQzGeCflaua1raKfttNQL4WRHpVUyTMbOE7dar8OuTQ3%2fb%2beSa0544Pf1sZR0fvlAivdjLxdjtU4uKSnNI8TYqP847g%2fC%2fmA7Kx%2br8dl%2b0%2fhjXSa4s8Dv69u3J3Z3QdMmg%2bTlK0H1AppEe8uPn%2bTaQP2xfJg%2bK1mkI6I8%2bT%2bZ2cRCzpO3YCjoE6cAHw4E3RvlYOqEroSqDnzlRYbCn4AWr3wWA%2fir7b"
+ },
+ {
+  "codigo": "2467-145-LE26",
+  "nombre": "EQUIPAMIENTO PARA PRESERVAR DIGITALMENTE PATRIMONI",
+  "descripcion": "La I. Municipalidad de Chillán requiere la ADQUISICIÓN DE EQUIPAMIENTO PARA PRESERVAR DIGITALMENTE EL PATRIMONIO BIBLIOGRAFICO DE LA BIBLIOTECA MUNICIPAL DE CHILLÁN, según los indicado en bases técnicas adjuntas.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LE",
+  "publicacion": "2026-12-02T17:50:51.443",
+  "cierre": "2026-12-14T18:36:00",
+  "monto": 32619730.0,
+  "moneda": "CLP",
+  "organismo": "I MUNICIPALIDAD DE CHILLAN",
+  "unidad": "IMUNI_CHILLAN ADQUISICIONES",
+  "region": "Región del Ñuble",
+  "comuna": "Chillán",
+  "categorias": [
+   "Artículos de electrónica / Circuitos electrónicos / Circuitos integrados, memorias y microprocesadores",
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Componentes para tecnología de la información, difusión o telecomunicaciones / Dispositivos de soporte de almacenamiento",
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Equipos informáticos y accesorios / Dispositivos informáticos de entrada de datos"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Escáner",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Equipos informáticos y accesorios / Dispositivos informáticos de entrada de datos",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "LÍNEA N°1 - ESCANER PLANETARIO PARA LIBROS"
+    },
+    {
+     "producto": "Procesadores de red",
+     "categoria": "Artículos de electrónica / Circuitos electrónicos / Circuitos integrados, memorias y microprocesadores",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "LÍNEA N°2 - NAS (NETWORK ATTACHED STORAGE O ALMACENAMIENTO\r\nCONECTADO EN RED"
+    },
+    {
+     "producto": "Discos duros",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Componentes para tecnología de la información, difusión o telecomunicaciones / Dispositivos de soporte de almacenamiento",
+     "cantidad": 4.0,
+     "unidad": "Unidad",
+     "detalle": "LÍNEA N°3 - DISCOS DUROS PARA NAS"
+    }
+   ],
+   "items_total": 3,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-14T18:37:00",
+   "apertura_economica": "2026-12-14T18:37:00",
+   "respuestas": "2026-12-08T21:40:00",
+   "estimada_adjudicacion": "2027-02-17T18:37:00",
+   "duracion": null,
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "presupuesto disponible",
+   "monto_nota": "PRESUPUESTO MÁXIMO POR LINEA VER PUNTO 5 DE LAS BASES ADMINISTRATIVAS - El valor ofertado no podrá exceder el presupuesto máximo, si es así su oferta quedará fuera de base.",
+   "financiamiento": "I. Municipalidad de Chillán",
+   "obras": false,
+   "reclamos_comprador": 839,
+   "contacto": "Rodrigo Chamorro Ortiz",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-03",
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=bl8At9rjyZuVPiPQlQp%2bQjAy21AanXrO0lSnFp%2bS0Lo1U%2fPmpI3bZGSOIO%2bMAjPek2on4oo1AOPM2jXDPLEkkTQgYYCm6ZtQQUMlveYhZiPlb3cXBbBlq9p%2fjG97%2fx0ZWgULjeAJb0v6ZjzJ3sqLqblxM0OC6Q4qJGrvS8Iw%2bAPisz6u%2bvRSMR5HafUV%2b%2boKqpLeQKShOW6wGgP3jiPa8BoePmJu2LaGHPUbpv3zthInICeO7XzZxvpK9jJZ3gEBNv0vaW1gFWrNHDcsCH9QKc16LXker0JupfKAlyNAKbkwuAWTFr3jvvUrH0KaBTI5"
  },
  {
   "codigo": "3320-44-LE26",
@@ -4434,14 +5404,14 @@
    "monto_nota": "",
    "financiamiento": "",
    "obras": false,
-   "reclamos_comprador": 2205,
+   "reclamos_comprador": 2206,
    "contacto": "Katherine Straussmann Gonzalez",
    "contacto_email": "",
    "contacto_fono": ""
   },
   "visto": "2026-11-26",
-  "actualizado": "2026-11-26",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=5v4hNsh4YmAkHwdJbIV6%2fnq%2fxc%2bXQiLtSwXw6vv2VO%2bnP%2f1M3Wm70B%2faXB14MkUzm6w68vVTjJVGFn01MARzcQc05J72IRPNH95CNl9hhR0UA0dkRz%2bOKrRUbAQ4bv1Sjbvq2kEqg6VCd2kzuXZvyjVudd3VnDr%2bi2aLG98%2bKVEnGaQmetbj9AwZehDvdn8yMuCGiuI4JGB9%2flJmdqfOadelSPtmGgA%2bPVROa1n5B5MJ5YMiDTvG5Nb1UUifkU27JQ3kp%2fZYQIkYzhR91i8JSongimin2MbwJzgU65EJBNlZXm8Q%2fMSC65QP%2fjrn6Kq%2b"
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=BtqF1DSf%2fQA7aPDl9aLOGRHaBelP1%2faDQWHGXDfnOx9YVAFKxZwsVGov%2bGvG9d0oyBkAb5xmyZParOTJa%2bEhzMDpjB%2fQu5UKbiUqOwiMjJzvqlHsb38%2fv1b6sjvbF%2bvT1UWcFAHy8jdMWzW8UG%2fBPCwbTFldjfWhdzbluZaIwo915u5w6Q0z%2bGsB6eOuECfDOaeWLBST1cQ52Y53Ww%2fOXHB4jdGO13lKXx9h%2b0el9QJm1ipCEVS9au7xeYyqtwjpXJP%2bi4eAvkTdDSg0%2f7vjXOih0PqxF7rQSx%2buLbvmEM%2boqyhmXmAuCrIWIUlWFo5E"
  },
  {
   "codigo": "1057474-44-LP26",
@@ -4498,8 +5468,66 @@
    "contacto_fono": ""
   },
   "visto": "2026-11-26",
-  "actualizado": "2026-11-26",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=jkRlUruUkcGa0Za3bSIJSxWzLSVTKH%2b7zlUAIZuUMOC6QG1NbYD2ZAHdf5%2fC6uzd3ouoy314ofL4SXiIEKxhxWogvDM4lj7rQxYR3mU1DjgJTL3EoIUrqhdKpOg2S%2bYhB7FN2DT0ee3LEyR3aciWpzj%2btnxtRVPK0uY3q2PmNlRZNk3%2fTkMbOOZAmLVGwAU1TpoczWfMesOPtQwldVvmOmdGD3PmKpbyU3OORsVWBWN4YumuSCXfxy1ZG%2ffCw%2ftHZDIv2lBLOXqVLBSljEGDNlO8OBSTm%2fKM755M8cYeZqlXrzGKQGg9Ilemzsvrvwqh"
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=SgdmaYnyGteSUHAfiZOpiAYnyo111lh79a19K3vd8mq2aGLZIW7MSEhD9ORb8S2nyIMGM0XIe9oFEVN%2f3FJQfb3zRCVdAaw8Rs6oyxCFz1%2fN%2bThC7O4DX8VuTzyj8rAASdS4hhWs6UTXYOCzgZG%2b7k0YcOxOXOn0loKTG%2bKrIgbm2agyDNYuFNZz3nCPPnsVZtJ6MNL0JDskUiK2ewWH9iU2xSj8MIkrNuKZHI%2bE%2bxDLSSKPE%2fac19LanZC%2fs7RKfA6c9Ww%2fxjSwLEu5G4Ttim29CCka4LOa96QEvR64Q13mqE%2fTFlPXVYR%2f%2fDlS7391"
+ },
+ {
+  "codigo": "2452-33-LE26",
+  "nombre": "BATERÍA DE EVALUACIÓN ADOS-2 Y SOFTWARE",
+  "descripcion": "La Ilustre Municipalidad de Santiago, a través de su Dirección de Salud y en cumplimiento de las funciones que le confiere la Ley N°18.695, Orgánica Constitucional de Municipalidades, requiere adquirir la “BATERÍA DE EVALUACIÓN ADOS-2 Y SOFTWARE PARA LA RED DE SALUD”, destinado a la atención integral de niñas, niños y adolescentes con sospecha de autismo, dependientes de la Red de Salud comunal",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LE",
+  "publicacion": "2026-12-02T10:49:42.457",
+  "cierre": "2026-12-16T16:00:00",
+  "monto": 9400000.0,
+  "moneda": "CLP",
+  "organismo": "I MUNICIPALIDAD DE SANTIAGO",
+  "unidad": "DIRECCION DE SALUD",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "Santiago",
+  "categorias": [
+   "Equipamiento y suministros médicos / Productos para exámenes y control de pacientes / Productos para examen neurológico"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Sets o kits de pruebas psicodiagnósticas",
+     "categoria": "Equipamiento y suministros médicos / Productos para exámenes y control de pacientes / Productos para examen neurológico",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "BATERIA ADOS-2 (juego completo) + Software de uso ilimitado"
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-16T16:01:00",
+   "apertura_economica": "2026-12-16T16:01:00",
+   "respuestas": "2026-12-11T18:00:00",
+   "estimada_adjudicacion": "2027-01-25T18:00:00",
+   "duracion": null,
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "presupuesto disponible",
+   "monto_nota": "",
+   "financiamiento": "",
+   "obras": false,
+   "reclamos_comprador": 2679,
+   "contacto": "Claudia Garate Robles",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-03",
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=mAYc6wEdfwVzlnQZsMGRZZiUclSkuxAugSW%2f0nqfhrwSRmUzGsOkerfbdB55KkHUzFvAjQtis2Xz17o7ATqYohNQu84l6aGO82QiQitcP3Gr6%2buiLZF6UEZj2oRn4xEgNVaSoCAOC4ZugY%2fSimPyVrYBE9CKjHpqjse46trSALE8x1zDxG9SiiFyb1rqqV3tgNN%2fFEHZisWyNMkjTcbexEtDj9gfMq%2fDmE4fOBg4ll8kLnWR00ITsH6Gf3Zi%2bHMsSVKAVe4fLBQrdGFRNMletlv%2bv3mqznfFaFFxUQzDhiRDyTpApmQtGeUZatzH5auc"
  },
  {
   "codigo": "507428-168-LP26",
@@ -4699,64 +5727,6 @@
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=l52kst9qg2P%2bBUeAJSH1hPI44ktcs0Tu2af9jWCKpUDPCVlHRWMhqwBaIZWw50fZgMJZegtWg2dKC5voCiabpHSbEXQo5PGJ%2bXFCzmeVqFy11Z5AHcHViSDQ1njvKSTj9ugOOe83aNcvg3iFOvafLeRJmxOA3UoaykiqYJb6Q%2b1DTCaQ2iz7Vc8p%2fe%2fUdJ20rONGK9UYy%2bmwAf%2bpNDme3xqWbCiz0YwRBeHB7BrhSKPx5QvwypBIw1T9oIuRvOq0dLbTS4pDhNPY36kX6sAlnDXdDZ85WdTk4kkfmQe7sDhC0%2b7VBpNBUMSD6FuPMhWD"
  },
  {
-  "codigo": "1020-54-LP26",
-  "nombre": "Administración y Mantención de Bases de Datos MOP",
-  "descripcion": "Dado que toda la información generada y recolectada por los servicios y sistemas ministeriales se almacena en algún tipo de base de datos, el objetivo de la contratación solicitada, es disponer de un servicio de administración de bases de datos con dos modalidades de atención, remota y presencial, que permita garantizar la Administración, Mantención, Monitoreo y Continuidad operacional de las bases de datos Oracle, MS SQL Server y PostgreSQL, y MySQL, y cumplir con las Políticas de Seguridad de la Información del Ministerio de Obras Públicas. Además, entregar niveles de servicio SLA acordes a las exigencias del MOP y a las mejores prácticas de la industria.\r\n\r\nEl Adjudicatario deberá  asegurar, mediante la conformación indicada en el punto 4.12 de las presentes BT, un equipo de trabajo que cuente con todas y cada una de las certificaciones técnicas, que permitan tener una plataforma de bases de datos: estable, controlada, disponible y documentada.",
-  "estado": "Publicada",
-  "codigo_estado": "5",
-  "tipo": "LP",
-  "publicacion": "2026-10-08T11:29:00",
-  "cierre": "2026-12-17T15:00:00",
-  "monto": 174000000.0,
-  "moneda": "CLP",
-  "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
-  "unidad": "MOP Subsecretaría ",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "categorias": [
-   "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Contratación de personal"
-  ],
-  "requerimientos": {
-   "items": [
-    {
-     "producto": "Administradores de bases de datos",
-     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Contratación de personal",
-     "cantidad": 24.0,
-     "unidad": "Mes",
-     "detalle": "SERVICIO DE ADMINISTRACIÓN  Y  MANTENCION DE BASES DE DATOS  ORACLE, MS SQL SERVER, POSTGRESQL y MySQL (24 meses)"
-    }
-   ],
-   "items_total": 1,
-   "etapas": 1,
-   "toma_razon": false,
-   "visita_terreno": null,
-   "direccion_visita": "",
-   "entrega_antecedentes": null,
-   "soporte_fisico": null,
-   "direccion_entrega": "",
-   "apertura_tecnica": "2026-12-17T15:01:00",
-   "apertura_economica": "2026-12-17T15:01:00",
-   "respuestas": "2026-12-02T20:00:00",
-   "estimada_adjudicacion": "2027-05-17T19:00:00",
-   "duracion": "25 meses",
-   "renovable": false,
-   "prohibiciones": "Según 10.5 de las BA El oferente adjudicado no podrá subcontratar los servicios derivados de la ejecución del Contrato",
-   "extension_plazo": false,
-   "modalidad_pago": "pago a 30 días",
-   "estimacion": "precio referencial",
-   "monto_nota": "Conforme al punto 5.1 de las Bases Administrativas",
-   "financiamiento": "",
-   "obras": false,
-   "reclamos_comprador": 161,
-   "contacto": "Francisco Borquez",
-   "contacto_email": "",
-   "contacto_fono": ""
-  },
-  "visto": "2026-10-08",
-  "actualizado": "2026-11-26",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=CJ7Ljc3Bb5gagoKHzLzrtRHlWf9x837VcJO6eAYgIi6Ooyc6si%2bsGwLXhv%2bOs58qO%2fQP8iMk10x8I5CNV151cQg%2fFftXK8mcwTTGiIl8mVMdAVZ3C3RlUlDngv9OxZSgnkhMqwj5esoXl2IEkvvA0zLvHp2FB7eTsl9QMYF2ZWAlOoQpyFLn2sDPZ%2bj%2f79DuIJQYZpt%2fI2Iks8t%2fLYaGxEYby9ee8Tq0XL1RdnnMEwlKZLx7yiqFZ9pfvAPraS5hk1DJUmedyFwZjlGwVjW4ClYyGi%2bHzX5OxPzWIlz6SobTWoMXxJchnLiTU2OPDdbT"
- },
- {
   "codigo": "622-83-LP26",
   "nombre": "CLOUD COMPUTING GCP PARA LAS PLATAFORMAS DE TGR",
   "descripcion": "Adquisición de Créditos para la Plataforma Google Cloud Platform, en adelante “GCP”, a ser utilizados como recursos cloud de alta disponibilidad que sean de fácil acceso y de altos estándares respecto del desempeño, niveles de servicio y seguridad.",
@@ -4885,6 +5855,122 @@
   "visto": "2026-11-04",
   "actualizado": "2026-12-02",
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=h8Sgq2%2bwi%2bZf98VMJUQ%2bmuHFUeBrlPjBjHEu8FvbbO3CFyTIzyksZy%2f%2fMu%2fRf4MXTt27ZrSqR%2fL5DTD4BLvnGhpqdJ2IOU8m3gbXb2qh8%2fIfomu0l3nDhpU74%2fR15XDBiRck3hWRFBhrn5IZsFaGMygrjeXE3EdvF0Z7ayg%2fz2RfDisZPXu01ZUT%2bmE1p8%2bkH44%2f%2b8HComNb8%2fNDvZxTXuhJu7hoxWsjxgFhiS2DYJSkL%2fpj6A3AMrnpul6MPJHPyP6%2fRCc5zfvuza6%2bYbU68k1GuQ6cAXhy8PbdTW524wWpkBpE8OP2LiuZW1yRlD3O"
+ },
+ {
+  "codigo": "4956-96-LE26",
+  "nombre": "PLATAFORMA WEB DE MEDIACIÓN CULTURAL – MURALES",
+  "descripcion": "La Municipalidad de Renca requiere contratar el servicio de producción, desarrollo e implementación de una plataforma web de mediación cultural y territorial asociada al patrimonio muralista de la comuna. El servicio comprende 55 fichas georreferenciadas, 55 experiencias de realidad aumentada WebAR, un minidocumental, dos audioguías, fabricación e instalación de 55 placas informativas con códigos QR, capacitación, transferencia tecnológica y soporte posterior, conforme a las Bases Administrativas Especiales y Bases Técnicas aprobadas por Decreto Alcalaldicio N.º 2916, de fecha 1 de diciembre de 2026.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LE",
+  "publicacion": "2026-12-02T16:20:08.67",
+  "cierre": "2026-12-17T15:01:00",
+  "monto": 23000000.0,
+  "moneda": "CLP",
+  "organismo": "I MUNICIPALIDAD DE RENCA",
+  "unidad": "I MUNICIPALIDAD DE RENCA",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "Renca",
+  "categorias": [
+   "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios para la comercialización y distribución / Ventas y marketing"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Producción de eventos",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios para la comercialización y distribución / Ventas y marketing",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "PLATAFORMA WEB DE MEDIACIÓN CULTURAL – MURALES"
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-17T15:01:00",
+   "apertura_economica": "2026-12-17T15:01:00",
+   "respuestas": "2026-12-14T18:00:00",
+   "estimada_adjudicacion": "2027-03-17T15:01:00",
+   "duracion": "4 semanas",
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "presupuesto disponible",
+   "monto_nota": "",
+   "financiamiento": "MUNICIPAL",
+   "obras": false,
+   "reclamos_comprador": 108,
+   "contacto": "DIRECCIÓN DE ASESORÍA JURÍDICA",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-03",
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=uIpqLUso3Yi1UJljKGDDuaqaX%2bVK8iUt5znCfrkl%2fo%2fgsZyC2LVnYQP1rfwCVwGdc3Q3%2foK4n%2bXNkfs%2ff3stxI5asepo6bV5IHORGGE19xgzi6XGNHg6ZdERqeroAo7U0%2foTyoPwiyWybOCuKxZUmUgJASDnRfR9aMonB01BfmjTR0d8pQOEuIiJn6%2bm4C3bmOuwtCkSB9zUeNuu5KjPiyk%2bZjT4CbiI3q7LcVVHHENhzbTFA5VzX%2b76kCI4GctzysrQ1g5tBMsfIp4jfRBO20jUHRWruUPULCqUXIcsgcwQdSWBQyIYpjnn14SrlZjb"
+ },
+ {
+  "codigo": "548874-103-LE26",
+  "nombre": "Licen. Software Lookback y Optimal Workshop",
+  "descripcion": "E1O2RT8 - Licenciamiento Software Lookback y Optimal Workshop o Aplicaciones Similares.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LE",
+  "publicacion": "2026-12-02T13:10:03.287",
+  "cierre": "2026-12-17T15:30:00",
+  "monto": 10000000.0,
+  "moneda": "CLP",
+  "organismo": "INSTITUTO DE PREVISION SOCIAL",
+  "unidad": "IPS Oficina Central de Compras",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "Santiago",
+  "categorias": [
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Software de gestión de licencias",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "cantidad": 1.0,
+     "unidad": "Global",
+     "detalle": "Licenciamiento Software Lookback y Optimal Workshop o Aplicaciones Similares."
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-17T16:00:00",
+   "apertura_economica": "2026-12-17T16:00:00",
+   "respuestas": "2026-12-11T18:00:00",
+   "estimada_adjudicacion": "2027-01-25T17:00:00",
+   "duracion": "12 meses",
+   "renovable": false,
+   "prohibiciones": "Ver bases punto 14.",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "precio referencial",
+   "monto_nota": "Ver bases punto 6.1.2",
+   "financiamiento": "",
+   "obras": false,
+   "reclamos_comprador": 86,
+   "contacto": "Pordefinir",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-03",
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=pyUpEue9pgcHgFDkb%2f02WQnu60gbdQ3uwVEMJIp5DMroZxFuHdQJO38TQ3R%2bW2OlMdh4I8VKxKG9WEAB%2fybQ9Mku92n4By6LUZMbl%2fVTTVYqX60E%2fyUYg0u%2f6Yn25DBOR4JhvpZdU9RwvK60nvQ4KmyE7jUWWkctZDK23LtQtltL0zbwY3Opz231g3Chs89sJtm4pWZE0GISF3LzL2xvnLDt03AQOtlxcEhD0lnlV4737lwpGeiK7CVJofT0sDpI0WzHKqqRjNfTXVTG4aaKNFL7JaiZSTPUx4y9YqGkz9oa%2f9YOGVkP5dBhwQaa33va"
  },
  {
   "codigo": "3833-74-LP26",
@@ -5057,8 +6143,8 @@
    "contacto_fono": ""
   },
   "visto": "2026-11-26",
-  "actualizado": "2026-11-26",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=DtwAlk%2fU6w8kWBkjlg026kbNeYWge42DrM2frMCYzCDMI09zKvoekvox5px7P2X9doXL9%2bWJjW9sTGnNegcBZVZw1ub7a4mB%2bU6pndKM9AeST%2fS9XcdsM2%2fIEvVHlZdOY5232V%2fUHm1B9Z3QY0mH1ELx8ss57H%2bUvfSITrET5BbscZb2rBMTQzipieNckXrWbrRDx7RkRSIwQPDACIw1iHKlfMh34zpyoSzQkZzBH22Du5R86moSv2bgBHmzB5nbl51IDOX%2fGqbhRZ539o8FDBs5WfZwz3q2a%2fPlYWT1%2fSyKppenb%2bjssiF5NaG9S7Oi"
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=lHNVFFlFWGiNo7iZ8j3mHnI4%2b5lzrX%2frXM7%2bTvO94AC4bLRkEqs96%2f6CNLuoLnjw2iXyTipGWwd4s8pQEY8zIcZZjXhSXW70D4E%2bcA6PS2e79HTjc%2f8MfbD1rRn3WX9zaYAgRb1qz0TQzrpxQfHzInAvxh1UkVjYmonrQ1OCbf24GVFsFVPXZ2iOz31TR%2bIGQvLh4ePbXHw%2fVY5CidlyotD4xRF0%2bj1JLVoLfC5EcJA5xupFKLAHQtbfolvZWWPImvaTJgjd0de%2fyzZMx5LSoO7ytoco2wYF9Pcp9XsoyBUKZ8Rs0p4zCqZDGdEvQ9ag"
  },
  {
   "codigo": "1605-63-LR26",
@@ -5297,8 +6383,8 @@
    "contacto_fono": ""
   },
   "visto": "2026-11-19",
-  "actualizado": "2026-11-26",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=w0tuWu0i81ZgMEdl4S5TNJ%2bHV%2bAzgYzcyU0DmDuxEieXkavMTLOq4QzknQoScibweg%2fFhrqpVonpC7dXuYVh6LymNggLnuFJ%2fjsM17qrU0m4TyT1iDTKBr1xEX7kJfvdh3nmfmL1C%2bN9YQfErh7qzodJz0AdZwKfFVRderscrKIczIFKfCJOJSRVkxCQF8OJJevnTwPCTJ6BW5aJiguY2rnK6oVTU7HRWBBuqOqGssVmeJgomG4jKe8QgYQx3o3rCVqCpHevbWYRx%2bGAcPAxG09GGConQ8pQPwegzLVJas7IIDCX86PJ8cXCiGBUsuyr"
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=pSWxfaKgFNw2k3bL1oViaRIGn8ppQYZttBuzl3vCoNpfMNGK7Rc1Pa827sL6QrGj%2flrmHH0%2brfCjWsQENwBlwzlLx1zbkzX22h0rC47zCsueed4WqGgqQVrPkZ3359jczbWGe3W5e%2b4zMC5uXa%2f0DL%2bvMBKIOWjJkFAtsJGPCQbJTY%2bSCzFMoOwj%2fHBjZbTC9jh4f3wYdO%2bpLw%2fIGHftT2MdhizHoenhJ1fHQwWEb59Ei69OeCIFQ0jgoV1BirEtdV6KBO8PJ1deytZVuK6RIeSQai0%2bOMn59MEa7RbHduig%2ffo%2foYhw8ZsTi7H25QtH"
  },
  {
   "codigo": "2345-193-LR26",
@@ -5355,8 +6441,8 @@
    "contacto_fono": ""
   },
   "visto": "2026-11-19",
-  "actualizado": "2026-11-26",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=7H7O8hoceL3%2fk7s%2buUzFfmlpGz6Hka%2bRFUy6zicrORkFWxhbprUrK5BEndcyba1x9qR%2bdb4FxveMG1765UquUOfmqssFostFHiwz2TUMdZBl%2bpJd6bhYuCJ17KLAGo2HYb4XwsQeJr1T3eQa54xXk7FZs%2fbY9f7Kjl0Vomx%2fWs6X238wVdI5pwkkCgVGV%2bUdnTmUNIXhcKwRJeKejV58ysJGKSnSSbJGbXSFQm2Q%2blTHtGfg1DjTYyUL8mD78omgYAaV68qoosWSAI1zNe6EiJqdjNe3n1b7r9Bcq9kVcT6dHmkgRikHO0JhPsl%2fpqum"
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=0tDvMcH%2bxA4%2fVE8n%2bX8V%2baI3fJWFquRPKtEuIpXSiHx%2bZ6n7BCA7sEPDSYNRb4KteOBf854hfCYvv%2bgdfq3MW2JkNGXaE%2fP9OSPVyAnP6BUn3oq4eAjcsbowyVbzBPOguFBApMtVGW58ux%2fRrv9NfiEOIjTPrzjeHrRSQ53IZax1wKBSGkmpxkNZevJqJIIUdm7bU6SL9CgbXLAjsW1Z4odzJg%2fZJaP0poFyk9pw9DJrBM3imHc7ZPBA4%2b%2bM%2bp33Y9h0erhHIrXQ3K4fz3UjYiHMurlPCoQ4MtdxOxSd6oGfNGIpCEc1VJejg1BiYcgx"
  },
  {
   "codigo": "1057500-95-LE26",
@@ -5533,6 +6619,122 @@
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=qqDwnrCDfp9aUcpzhhXXdvpdpcIoyOG9frcQiSnjQRXuP4FFmeFJ%2b5qgpvHyHIuIUjzXx5aqKJ53OjeUM06Qc%2fMYyHeTm%2fPN7tNfbeevavWmqqOvKiBzR26Z9mjx03%2bIOMyJbyDdYE35dDAgKtLgxeC8ymNQAS%2bDUxaqxDI28d9EnAYEMsLnJdIjUykrgt1XlulI9DtcJ9SbxB6oCLkhBixqwdaD9kar3uZytvKfVtCttz0hdsXkwR8tr1dgu3e1ieejjklDnDUBa70OaHwbKNkLOuYiBM9ZmBel%2bq8hxaf4Gp8Vd4tSOH4KiDnqS8Ot"
  },
  {
+  "codigo": "3666-19-LP26",
+  "nombre": "Provisión de Software",
+  "descripcion": "La presente licitación pública tiene por objeto contratar los servicios de provisión, arriendo y mantención de software, soporte computacional y soporte técnico en terreno para la Ilustre Municipalidad de Tiltil, orientados principalmente a la gestión y continuidad operacional de los procesos administrativos, financieros y de recaudación de la Dirección de Administración y Finanzas DAF.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LP",
+  "publicacion": "2026-12-02T19:07:00",
+  "cierre": "2026-12-22T12:00:00",
+  "monto": 80000000.0,
+  "moneda": "CLP",
+  "organismo": "I MUNICIPALIDAD DE TIL TIL",
+  "unidad": "Secretaria Comunal Planificacion",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "Til Til",
+  "categorias": [
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de planificación de recursos empresariales (ERP) y contabilidad financiera"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Software de trámites fiscales",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de planificación de recursos empresariales (ERP) y contabilidad financiera",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "Se requiere la contratación de los servicios de provisión de software, soporte computacional y en terreno para la Municipalidad de Tiltil"
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-22T12:01:00",
+   "apertura_economica": "2026-12-22T12:01:00",
+   "respuestas": "2026-12-14T17:00:00",
+   "estimada_adjudicacion": "2027-01-21T15:00:00",
+   "duracion": "36 meses",
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "presupuesto disponible",
+   "monto_nota": "Monto es con impuesto incluido",
+   "financiamiento": "Municipalidad de Tiltil",
+   "obras": false,
+   "reclamos_comprador": 106,
+   "contacto": "Diego Caballero Tapia",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-03",
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=RJLBctXHbIfa%2bmRUemEbIFn1YrDRp1AsNtV9yG9etK9VNmJlPBroKHU5Fldyn%2bTdV%2fB4BrRml3720BxbJoVWBghwFXKOo%2fsN1ETg3UcjMOR7pnIq6UbOWm5klZjLWeJi6F6L43bFMpfOjBJMqJJX1mclSyFyc396ANpe6e3OrzyM9aHTEjsRT7edJ%2bopPwZ18fKN%2fe0dL2nXc2cBIkM5V1imQMz7EqjHHZIBWmr6BBR8X9UGk%2fI89N6w5H02h%2fyFwUNg%2f6%2biAuWeFCisVW8uH8wcjbjVbfAM9NPakCUybY9B6w9rjxsQkVTPVMz3Fq96"
+ },
+ {
+  "codigo": "1020-54-LP26",
+  "nombre": "Administración y Mantención de Bases de Datos MOP",
+  "descripcion": "Dado que toda la información generada y recolectada por los servicios y sistemas ministeriales se almacena en algún tipo de base de datos, el objetivo de la contratación solicitada, es disponer de un servicio de administración de bases de datos con dos modalidades de atención, remota y presencial, que permita garantizar la Administración, Mantención, Monitoreo y Continuidad operacional de las bases de datos Oracle, MS SQL Server y PostgreSQL, y MySQL, y cumplir con las Políticas de Seguridad de la Información del Ministerio de Obras Públicas. Además, entregar niveles de servicio SLA acordes a las exigencias del MOP y a las mejores prácticas de la industria.\r\n\r\nEl Adjudicatario deberá  asegurar, mediante la conformación indicada en el punto 4.12 de las presentes BT, un equipo de trabajo que cuente con todas y cada una de las certificaciones técnicas, que permitan tener una plataforma de bases de datos: estable, controlada, disponible y documentada.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LP",
+  "publicacion": "2026-10-08T11:29:00",
+  "cierre": "2026-12-22T15:00:00",
+  "monto": 174000000.0,
+  "moneda": "CLP",
+  "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+  "unidad": "MOP Subsecretaría ",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "categorias": [
+   "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Contratación de personal"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Administradores de bases de datos",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Contratación de personal",
+     "cantidad": 24.0,
+     "unidad": "Mes",
+     "detalle": "SERVICIO DE ADMINISTRACIÓN  Y  MANTENCION DE BASES DE DATOS  ORACLE, MS SQL SERVER, POSTGRESQL y MySQL (24 meses)"
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-22T15:01:00",
+   "apertura_economica": "2026-12-22T15:01:00",
+   "respuestas": "2026-12-07T20:00:00",
+   "estimada_adjudicacion": "2027-05-24T19:00:00",
+   "duracion": "25 meses",
+   "renovable": false,
+   "prohibiciones": "Según 10.5 de las BA El oferente adjudicado no podrá subcontratar los servicios derivados de la ejecución del Contrato",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "precio referencial",
+   "monto_nota": "Conforme al punto 5.1 de las Bases Administrativas",
+   "financiamiento": "",
+   "obras": false,
+   "reclamos_comprador": 161,
+   "contacto": "Francisco Borquez",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-10-08",
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=v3SYctndcWgVQAsWGCj%2fzV%2fqOqsYabX2FYuPM6uRRollfJPSvqgOLaTrnf7swoAKmg%2ftmeG00XolSEyivgo1aqZkAwaBw%2f8rLvA%2fGC4PVT%2fWBWbHBi6DK5RRY8dq8nwRnA2AHKzpGTyR8jTVLAqrMzHgV66hDqTeUWp6%2fYYt2fx2uctOwchl4q7B%2fK0Q73pxQlSe9OXpAuqEVoKzdzj8%2fBBhukuMvbzBicmY7IW7coD19TmpIfmQ6iktfs2BQ3jo64ApI3D3wb9E8pnEL62YOYFiYtT%2f%2b%2fsCDLRjb0wxC%2bVen9uwQt7HP8b8xGnDZf9r"
+ },
+ {
   "codigo": "2305-16-LP26",
   "nombre": "PROVISIÓN E INSTALACIÓN DE SERVIDOR IA",
   "descripcion": "La UAF requiere modernizar su plataforma tecnológica, con el fin de dotar a la institución de los elementos tecnológicos de última generación para procesamiento avanzado de la información, necesarios para el cumplimiento de su labor institucional, según se especifica y establece en las presentes Bases Administrativas, Técnicas y Anexos de esta licitación, en lo sucesivo, Bases de Licitación o Bases.",
@@ -5587,8 +6789,66 @@
    "contacto_fono": ""
   },
   "visto": "2026-11-19",
-  "actualizado": "2026-11-26",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=4lXWxwDN7WsEawCy%2bau33N%2fp%2bcD0Bn9M1XpSTfSwsMEg%2bpZaWLxzAwRyNonrvO9uZA55oHEWspmh7WCKh%2b6lcdUH69bgD1mTzD3TthrLXH0GG8561AEiWTo2uIWJ2En5RRm41FgfJYNJ8LXoU1BJAfsNZiXSHuLQnXGLZXTFrjiGm%2bQK4Zs1w%2bsX%2bnueBVe7fRsiKeWpiO2j%2bCR5dYlIVIygB9zhRxVaiCXx0b%2buJg6eY%2fc3SEU%2fLOVWHlmkGihjGD%2fmUoLHuDVhVUjiYm6XyxV8syJ%2fOGkXg2w%2b0cR9MZQHt1d9xkgglOGZdFfHJe5v"
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=KrxW5vbLDpZxfqLEXFChbZjIl03d%2b%2f27rln%2bfQWjRcgRlInGeDVSng95fpvU8fhdGDzxUqZ%2fPxhS8IkxBdMHfZjnq%2b1FYBUOu7AlR8h1oxn2w2a4mhxM2OiKCy8xxdCsDpMzO9hhZMS4MAGGVrfOhbExTKzAOMXi5vHXAQNkA7vNkgXxnp7l64dpAA%2fRA3OQqkAbQMPsL648EIuSv1M%2bfRCqTH6BP0IHsKM374xZs8MnXBnq17Pha62c7%2buJ0PPzTuOWK3eVK99HJ5lR6Ug%2fLqZYOmf3rblxIU3OaAL5Tm%2f4JVHDBJG6W5YrGtt%2f6p5e"
+ },
+ {
+  "codigo": "5178-22-B226",
+  "nombre": "ALMACENAJE ADM Y DIGITALIZACION DE ARCHIVOS",
+  "descripcion": "Que la adecuada custodia, conservación y digitalización de los archivos resulta esencial para\r\ngarantizar la preservación, integridad y trazabilidad de la información institucional, así como el acceso\r\noportuno, seguro y confiable a la documentación de carácter histórico y administrativo, resguardando\r\nsu disponibilidad permanente para fines de gestión institucional, control, fiscalización y continuidad\r\noperativa.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "B2",
+  "publicacion": "2026-12-02T08:31:52.56",
+  "cierre": "2026-12-22T19:59:00",
+  "monto": 159000000.0,
+  "moneda": "CLP",
+  "organismo": "UNIVERSIDAD DE CHILE",
+  "unidad": "UCHILE  Facultad Medicina (5178)",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "categorias": [
+   "Servicios de transporte, almacenaje y correo / Almacenaje / Depósito y almacenaje especializado"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Servicios de almacenaje de documentos",
+     "categoria": "Servicios de transporte, almacenaje y correo / Almacenaje / Depósito y almacenaje especializado",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "CONTRATACIÓN DEL SERVICIO DE CUSTODIA, ALMACENAJE, ADMINISTRACIÓN Y DIGITALIZACIÓN DE ARCHIVOS."
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-22T19:59:00",
+   "apertura_economica": "2026-12-22T19:59:00",
+   "respuestas": "2026-12-14T17:00:00",
+   "estimada_adjudicacion": "2027-03-18T17:00:00",
+   "duracion": "60 meses",
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "presupuesto disponible",
+   "monto_nota": "",
+   "financiamiento": "",
+   "obras": false,
+   "reclamos_comprador": 8341,
+   "contacto": "SELENE JIL PONCE",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-03",
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=LwbP0AYzpKzF97j3S2Po337UO0eEYqMkz7Lp3wOsdwNQRxEcpVkg%2f3EQFLHfAZMiW0QDaaWmyBVPvL602wUFHXERrx2DFQwz2ZrU43nHQbQQCm6g8NTGkvld9rB1wQScV20%2fnnpIhvotonl%2bsXvE1lAkYaJMWNaTzEUQ0BkH4l1M9AB3Zl6CzGdziApJclFhvL1L2PzDGwmG6r%2bW0QBTqBWntxVqWl%2bSiRUWh5odQz30%2f5jUA2DevJu8beBLkdLrXHpAekv%2btZmP0H%2f6P4JBH%2b%2bqsy%2fGqjMmCaVnLTzOSFYd1F3hMrKM0N3AOWGtUE%2bU"
  },
  {
   "codigo": "1247197-115-LR26",
@@ -5763,6 +7023,317 @@
   "visto": "2026-12-02",
   "actualizado": "2026-12-02",
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=8QP6iwLfaTNn2sJrsOdrWJ0tXDRN2lW79ntp8%2f7kn8kZEPdUDbJtY6CdDq1A6QkOROiG64OKCJ%2blaj47g7kRSj%2be48u1%2frVQQMZ6yw17t25Itao3Udp8u0P9gGn8hplKRq1nzVEmO8lq1uyX9E%2btpwGQnc4gQAQrDuHZsd3E5rawfKFCbzBOrIlyXJtGIdAzm34uld%2fdlLJSuFzdy63UAfLPTJqmdfPVGGnjDOpqGp4RA%2bsWaKE3dIEbdTYz7%2bnIUUjH0ZrMKvkFPqEqBIIk2rsdcNKmhLTa1KwSfXL6bWU5HSxx5denS3hfURoC0MWh"
+ },
+ {
+  "codigo": "529229-3-LR26",
+  "nombre": "Serv. Plataforma Tecnológica Portal Transparencia",
+  "descripcion": "Contratar el Servicio de Plataforma Tecnológica, Operación, Soporte y Mantenimiento del Portal de Transparencia del Estado para el CPLT, considerando que el proveedor adjudicado tome el control de la plataforma y se haga cargo de los Servicios de plataforma tecnológica base, los Servicios de operación y de soporte técnico y los Servicios de mantenimiento. Actualización de componentes.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LR",
+  "publicacion": "2026-12-02T17:51:29.823",
+  "cierre": "2027-01-04T16:00:00",
+  "monto": null,
+  "moneda": "CLP",
+  "organismo": "CONSEJO PARA LA TRANSPARENCIA",
+  "unidad": "Consejo para la Transparencia",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "Santiago",
+  "categorias": [
+   "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Contratistas en tecnologías de la información"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Contratistas en tecnología de información",
+     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Contratistas en tecnologías de la información",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "Servicio de la plataforma tecnológica, operación, soporte y mantenimiento para el actual Portal de Transparencia del Estado de Chile del Consejo para la Transparencia."
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2027-01-04T16:01:00",
+   "apertura_economica": "2027-01-04T16:01:00",
+   "respuestas": "2026-12-21T16:00:00",
+   "estimada_adjudicacion": "2027-02-05T16:00:00",
+   "duracion": "60 meses",
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "precio referencial",
+   "monto_nota": "",
+   "financiamiento": "",
+   "obras": false,
+   "reclamos_comprador": 6,
+   "contacto": "Francisco Astudillo",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-03",
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=fJY%2birf5Nxc14NdMkpe5uJ5iHBUOAYRsccQCTWVMomZgQZuoh8Gign9SLo6mHi%2bqRp40asaiGa7WyGd18K86ZRV2SoLA3vvTpbSRlBlu5m1iNMR8r18gCBzd%2f8lKuO74mIwUpKCeQv1xHL4HvasZUvK%2fhRTaDM2%2f59Yg3tv5jG1bIBFBI5j001S21POTHfFpQmVqCLsGOpp5jMyFGMkPKea65Rbc4f6DYMBYuxJIXmqVB%2fWg%2fzwKAnhk1XGUZgOspvEXtOVH8nk0E3N8guyR7oK7S2tYZLqaw1KUTtPKMJVUU8hPW4Vyx%2bpc1dFXPCTu"
+ },
+ {
+  "codigo": "1057417-86-LR26",
+  "nombre": "Convenio suministro Insumos Introductores y Guía Hemodinamia con software QFR en comodato",
+  "descripcion": "Convenio suministro Insumos Introductores y Guía Hemodinamia, con software de Quantitative Flow Ratio (QFR) y computador en comodato, para evaluar la significancia funcional de las estenosis coronarias, por 36 meses",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LR",
+  "publicacion": "2026-12-02T11:28:58.46",
+  "cierre": "2027-01-05T17:00:00",
+  "monto": null,
+  "moneda": "CLP",
+  "organismo": "COMPLEJO ASISTENCIAL DR.VICTOR RIOS RUIZ",
+  "unidad": "Bienes y Servicios",
+  "region": "Región del Biobío ",
+  "comuna": "Providencia",
+  "categorias": [
+   "Equipamiento y suministros médicos / Productos para imágenes y de medicina nuclear / Artículos para imágenes vasculares, cardiología intervencional y laboratorio de cateterización cardiaca",
+   "Equipamiento y suministros médicos / Productos quirúrgicos / Suministros quirúrgicos auxiliares",
+   "Equipamiento y suministros médicos / Vestuario clínico / Vestuario para el personal médico y artículos relacionados"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Dispositivos para la retirada de catéteres o sets vasculares de diagnóstico o intervención",
+     "categoria": "Equipamiento y suministros médicos / Productos para imágenes y de medicina nuclear / Artículos para imágenes vasculares, cardiología intervencional y laboratorio de cateterización cardiaca",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "Contiene 3 insumos asociados a software QFR, los cuales deben ser valorizados indivualmente en formulario 7 (cantidades), y la suma total neto de los 3 insumos, debe ser igual al monto indicado en su ofeta electronica."
+    },
+    {
+     "producto": "Dispositivos para la retirada de catéteres o sets vasculares de diagnóstico o intervención",
+     "categoria": "Equipamiento y suministros médicos / Productos para imágenes y de medicina nuclear / Artículos para imágenes vasculares, cardiología intervencional y laboratorio de cateterización cardiaca",
+     "cantidad": 1236.0,
+     "unidad": "Unidad",
+     "detalle": "303-2916 AGUJA DE PUNCION ARTERIAL 18 G 7 CM X 2 ¾ PARA GUIA 0.032 A 0.038. Libre de látex."
+    },
+    {
+     "producto": "Dispositivos para la retirada de catéteres o sets vasculares de diagnóstico o intervención",
+     "categoria": "Equipamiento y suministros médicos / Productos para imágenes y de medicina nuclear / Artículos para imágenes vasculares, cardiología intervencional y laboratorio de cateterización cardiaca",
+     "cantidad": 3594.0,
+     "unidad": "Unidad",
+     "detalle": "303-2932 GUIA ANGIOGRAFICA DIAGNOSTICA CURVA J 0.035 X 150 CM DE LARGO, CON RECUBRIMIENTO PTFE. Libre de látex."
+    },
+    {
+     "producto": "Dispositivos para la retirada de catéteres o sets vasculares de diagnóstico o intervención",
+     "categoria": "Equipamiento y suministros médicos / Productos para imágenes y de medicina nuclear / Artículos para imágenes vasculares, cardiología intervencional y laboratorio de cateterización cardiaca",
+     "cantidad": 585.0,
+     "unidad": "Unidad",
+     "detalle": "303-2933 GUIA ANGIOGRAFICA DIAGNOSTICA CURVA J 0.035 X 260 CM DE LARGO, CON RECUBRIMIENTO PTFE. Libre de látex."
+    },
+    {
+     "producto": "Dispositivos para la retirada de catéteres o sets vasculares de diagnóstico o intervención",
+     "categoria": "Equipamiento y suministros médicos / Productos para imágenes y de medicina nuclear / Artículos para imágenes vasculares, cardiología intervencional y laboratorio de cateterización cardiaca",
+     "cantidad": 819.0,
+     "unidad": "Unidad",
+     "detalle": "303-2941 SET PARA ANGIOPLASTIA CON VALVULA DOBLE CLICK, INCLUIDO TORQUE, ALARGUE DE 30 CM, Y ENDEREZADOR DE GUIA. Libre de látex."
+    },
+    {
+     "producto": "Dispositivos para la retirada de catéteres o sets vasculares de diagnóstico o intervención",
+     "categoria": "Equipamiento y suministros médicos / Productos para imágenes y de medicina nuclear / Artículos para imágenes vasculares, cardiología intervencional y laboratorio de cateterización cardiaca",
+     "cantidad": 2940.0,
+     "unidad": "Unidad",
+     "detalle": "303-2942 INSUFLADORES PARA ANGIOPLASTIA CORONARIA, DE DESINFLADO RAPIDO, DE 0 A 30 ATMOSFERAS. Libre de látex."
+    },
+    {
+     "producto": "Introductores, pernos guía, alambres guía o alambres deslizantes para operaciones no endoscópicas o a corazón abierto",
+     "categoria": "Equipamiento y suministros médicos / Productos quirúrgicos / Suministros quirúrgicos auxiliares",
+     "cantidad": 195.0,
+     "unidad": "Unidad",
+     "detalle": "303-2969 GUIA ANGIOGRAFICA HIDROFILICA RECTA 0.035   X 260CM. Libre de látex."
+    },
+    {
+     "producto": "Introductores, pernos guía, alambres guía o alambres deslizantes para operaciones no endoscópicas o a corazón abierto",
+     "categoria": "Equipamiento y suministros médicos / Productos quirúrgicos / Suministros quirúrgicos auxiliares",
+     "cantidad": 900.0,
+     "unidad": "Unidad",
+     "detalle": "303-3029 JERINGAS INYECTORA COMPATIBLE CON INYECTORA MARCA MEDRAD MARK 7 ARTERION (propiedad del Complejo Asistencial). Libre de látex."
+    },
+    {
+     "producto": "Batas de aislamiento o cobertura para el personal sanitario",
+     "categoria": "Equipamiento y suministros médicos / Vestuario clínico / Vestuario para el personal médico y artículos relacionados",
+     "cantidad": 885.0,
+     "unidad": "Unidad",
+     "detalle": "303-3136 PULSERA PARA COMPRESION RADIAL. Libre de látex."
+    },
+    {
+     "producto": "Batas de aislamiento o cobertura para el personal sanitario",
+     "categoria": "Equipamiento y suministros médicos / Vestuario clínico / Vestuario para el personal médico y artículos relacionados",
+     "cantidad": 5805.0,
+     "unidad": "Kit",
+     "detalle": "303-2936 PAQUETE DE ROPA PARA ELECTROFISIOLOGIA ESTERIL. Revisar especificaciones en punto 3 de las bases técnicas."
+    },
+    {
+     "producto": "Batas de aislamiento o cobertura para el personal sanitario",
+     "categoria": "Equipamiento y suministros médicos / Vestuario clínico / Vestuario para el personal médico y artículos relacionados",
+     "cantidad": 387.0,
+     "unidad": "Unidad",
+     "detalle": "303-2937 PAQUETES IMPLANTE MARCAPASO ESTERIL. Revisar especificaciones en punto 3 de las bases técnicas."
+    },
+    {
+     "producto": "Kits de preparación quirúrgica",
+     "categoria": "Equipamiento y suministros médicos / Productos quirúrgicos / Suministros quirúrgicos auxiliares",
+     "cantidad": 3237.0,
+     "unidad": "Unidad",
+     "detalle": "303-4058 KIT DE IMSUMOS PARA ELECTROFISIOLOGIA ESTERIL. Revisar especificaciones en punto 3 de las bases técnicas."
+    }
+   ],
+   "items_total": 12,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2027-01-06T08:00:00",
+   "apertura_economica": "2027-01-06T08:00:00",
+   "respuestas": "2026-12-22T19:00:00",
+   "estimada_adjudicacion": "2027-03-17T18:00:00",
+   "duracion": "36 meses",
+   "renovable": false,
+   "prohibiciones": "Se prohíbe la subcontratación",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "precio referencial",
+   "monto_nota": "se consideró el PAC 2026 y se proyectó a 36 meses, tal cantidad se multiplicó por el promedio, entre el último precio adquirido y el promedio del precio obtenido de la consulta al mercado",
+   "financiamiento": "COMPLEJO ASISTENCIAL DR VICTOR RIOS RUIZ",
+   "obras": false,
+   "reclamos_comprador": 1073,
+   "contacto": "FRANCISCA BETANCOURT",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-03",
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=FyNcqYt6sNhLclEPEYwE7evorTT%2f6kW4s7z1KMph2scqAWyWBa6jNFJ%2bCnERLdQj1Y6wNSOlt6phL3iMX%2bTiSDkERpadvkwRy%2b7bXbTxi5RWl2DcjY53Ehd3qO9%2bJqpAh6Iy39rL6XhD4ZHNDyQk0DJxTu%2bG2nXlzl3kwMuMIDPNcVc9EbXP3H%2bt6dY6V4AlU5ST6jnWT%2fg5erX4vtAcyuMcu6EB7IP6C8i%2bfhNeCoI3UsX%2bgLFvORtu93tEeaGZ5aJWKlit4YbUW7lXkz23rnIiUZG56rYEiuqPMYifVPhL9O9kHMvGNH4UUH%2b0fsQy"
+ },
+ {
+  "codigo": "591-45-LR26",
+  "nombre": "Licitación Pública SERVICIO DE INTEROPERABILIDAD",
+  "descripcion": "El Fondo Nacional de Salud requiere evolucionar su plataforma de interoperabilidad hacia un servicio SaaS en infraestructura cloud de alta disponibilidad o esquema híbrido cuando corresponda, con capacidades de gobernanza, seguridad y observabilidad end-to-end, que permitan administrar el ciclo de vida de las APIs y servicios de integración, monitorear su desempeño en tiempo real y resguardar la integridad y confidencialidad de la información.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LR",
+  "publicacion": "2026-12-02T10:22:59.39",
+  "cierre": "2027-01-06T16:00:00",
+  "monto": 41940.0,
+  "moneda": "CLF",
+  "organismo": "FONDO NACIONAL DE SALUD",
+  "unidad": "FONASA, Nivel Central",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "",
+  "categorias": [
+   "Servicios basados en ingeniería, ciencias sociales y tecnología de la información / Servicios informáticos / Servicios para internet"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Proveedores de aplicaciones",
+     "categoria": "Servicios basados en ingeniería, ciencias sociales y tecnología de la información / Servicios informáticos / Servicios para internet",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "Licitación Pública “SERVICIO DE INTEROPERABILIDAD PARA EL FONDO NACIONAL DE SALUD”."
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": true,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2027-01-06T16:05:00",
+   "apertura_economica": "2027-01-06T16:05:00",
+   "respuestas": "2026-12-22T23:59:00",
+   "estimada_adjudicacion": "2027-01-22T23:59:00",
+   "duracion": "38 meses",
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "presupuesto disponible",
+   "monto_nota": "Presupuesto Disponible",
+   "financiamiento": "Presupuesto Disponible",
+   "obras": false,
+   "reclamos_comprador": 87,
+   "contacto": "Marcelo González Inostroza",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-03",
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=naK80dAbEerflwbV5NNopSCRkmXhyTOl1XZkpGtuLvasgD2ajxy%2brtdIOBined5BOYz52D%2bVn2uwtqUj7by679uMu3SEPDu%2bM%2bBpux7InX%2fMoXDN8T6gAcFn2jE1xhuAmyQw5kF0XCTeSslRlAJ%2b7G%2bzCGIXEOrlIFMqqu8q%2f1i6oQPIf7QPByhknfadq5%2fBe48OmSAdd2jlGXBBtwiVfUxjoI2HCZ9KX7VPihoRNlq8nUxDCK4ffj8y5jwxO76LanS6H3rnsFg821c%2fTQFpLqlKWdYxBW2bNotwjbRm6HqPaspVfb4MrrXirdnJv7mJ"
+ },
+ {
+  "codigo": "548874-100-LR26",
+  "nombre": "SERVICIO DE HABILITADORES DIGITALES IPS",
+  "descripcion": "E102RT8 - SERVICIO DE HABILITADORES DIGITALES DISTRIBUIDOS EN LOS DIFERENTES CENTROS DE ATENCIÓN DEL IPSCHILEATIENDE",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LR",
+  "publicacion": "2026-12-02T16:06:36.7",
+  "cierre": "2027-01-12T15:30:00",
+  "monto": 389880000.0,
+  "moneda": "CLP",
+  "organismo": "INSTITUTO DE PREVISION SOCIAL",
+  "unidad": "IPS Oficina Central de Compras",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "Santiago",
+  "categorias": [
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Equipos informáticos y accesorios / Computadores"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Organizadores o asistentes personales digitales (PDA)",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Equipos informáticos y accesorios / Computadores",
+     "cantidad": 1.0,
+     "unidad": "Global",
+     "detalle": "SERVICIO DE HABILITADORES DIGITALES DISTRIBUIDOS EN LOS DIFERENTES CENTROS DE ATENCIÓN DEL IPS/CHILEATIENDE"
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2027-01-12T16:00:00",
+   "apertura_economica": "2027-01-12T16:00:00",
+   "respuestas": "2026-12-17T18:00:00",
+   "estimada_adjudicacion": "2027-02-16T16:00:00",
+   "duracion": "12 meses",
+   "renovable": false,
+   "prohibiciones": "Según punto 16 de las bases",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "presupuesto disponible",
+   "monto_nota": "Según punto 7.3 de las bases",
+   "financiamiento": "",
+   "obras": false,
+   "reclamos_comprador": 86,
+   "contacto": "Por definir",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-03",
+  "actualizado": "2026-12-03",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=LzXfb8P%2fOGZ1Eak%2bEr3M35LZS%2bGgq2LIntjiOZHm7F2Q2ix0W%2f6mRVjtunYJJAcRZwW296zbEVz4OikXikposoqvDREuON4ilJnMDp8BZkHhh5wI0nxqT%2b9lEv63rX%2ffe7zaySPkN4zKFI65YxcX%2fIDccdiG1UXjWZ2qQ66NZAHzNu3K39nh85oeGYSkZU0QDDV5ZLkMa8DFCWGS4nBtfX2KqZS%2bvZiEbN0l3IykfuD%2fXhJET1EK8jXmWOFC0GO8wvkE1Pidk1h9Aj2nTATSswsIo1GJuOHRvOhFrbQEccyTtP%2bFimRnY6KuraBO4Qlc"
  },
  {
   "codigo": "1969-34-LS19",
