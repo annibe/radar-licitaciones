@@ -1,30 +1,130 @@
 [
  {
-  "codigo": "1514-147-LP26",
-  "nombre": "Convenio para la Implementación de un Sistema de Control de Asistencia y Gestión de Turnos SICA provisión e instalación de equipos biométricos integración con la red biométrica existente e interoperabilidad con SIRH",
-  "descripcion": "Que es necesario establecer Convenio para el normal funcionamiento del Hospital de Castro, según bases y requerimientos técnicos adjuntos.",
+  "codigo": "1057486-42-LE26",
+  "nombre": "Adquisición de licencias de software para la DSSMO",
+  "descripcion": "Adquisición de licencias de software para la DSSMO",
   "estado": "Publicada",
   "codigo_estado": "5",
-  "tipo": "LP",
-  "publicacion": "2026-11-26T12:41:00",
-  "cierre": "2026-12-24T11:58:00",
-  "monto": null,
-  "moneda": "CLP",
-  "organismo": "SERVICIO DE SALUD CHILOE",
-  "unidad": "Hospital de Castro",
-  "region": "Región de los Lagos ",
-  "comuna": "Castro",
+  "tipo": "LE",
+  "publicacion": "2026-12-16T12:45:03.583",
+  "cierre": "2026-12-28T15:01:00",
+  "monto": 68082.66,
+  "moneda": "USD",
+  "organismo": "DIRECCION SERVICIO SALUD METROPOLITANO O",
+  "unidad": "Bienes y Servicios",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "Providencia",
   "categorias": [
    "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión"
   ],
   "requerimientos": {
    "items": [
     {
-     "producto": "Software de gestión de recursos humanos",
+     "producto": "Software de gestión de licencias",
      "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
-     "cantidad": 36.0,
-     "unidad": "Mes",
-     "detalle": "Convenio para la Implementación de un Sistema de Control de Asistencia y Gestión de Turnos SICA, provisión e instalación de equipos biométricos, integración con la red biométrica existente e interoperabilidad con SIRH, Según Bases Adjuntas."
+     "cantidad": 3.0,
+     "unidad": "Unidad",
+     "detalle": "Item 1: Licencia Software Autodesk AEC COLLECTION 2027 (o equivalente técnico acreditado) - RENOVACIÓN"
+    },
+    {
+     "producto": "Software de gestión de licencias",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "cantidad": 10.0,
+     "unidad": "Unidad",
+     "detalle": "Item 2:Licencia Software Autodesk AUTOCAD 2027 (o equivalente técnico acreditado) - RENOVACIÓN / NUEVO"
+    },
+    {
+     "producto": "Software de gestión de licencias",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "cantidad": 10.0,
+     "unidad": "Unidad",
+     "detalle": "Item 3: Licencia Software Autodesk REVIT 2027 (o equivalente técnico acreditado) - RENOVACIÓN / NUEVO"
+    },
+    {
+     "producto": "Software de gestión de licencias",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "cantidad": 3.0,
+     "unidad": "Unidad",
+     "detalle": "Item 4: Licencia Software Autodesk AUTOCAD REVIT LT SUITE 2027 (AutoCAD LT + Revit LT) (o equivalente técnico acreditado) - RENOVACIÓN / NUEVO"
+    },
+    {
+     "producto": "Software de gestión de licencias",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "cantidad": 5.0,
+     "unidad": "Unidad",
+     "detalle": "Item 5: Licencia Software Autodesk AUTOCAD LT 2027 (o equivalente técnico acreditado) - RENOVACIÓN / NUEVO"
+    },
+    {
+     "producto": "Software de gestión de licencias",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "cantidad": 5.0,
+     "unidad": "Unidad",
+     "detalle": "Item 6: Autodesk FORMA DESIGN COLLABORATION 2027 (antes BIM Collaborate Pro) (o equivalente técnico acreditado) - suscripción individual"
+    },
+    {
+     "producto": "Software de gestión de licencias",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "cantidad": 12.0,
+     "unidad": "Unidad",
+     "detalle": "Item 7: Autodesk FORMA DATA MANAGEMENT 2027 (antes Autodesk Docs) - 12 USUARIOS (o equivalente técnico acreditado)"
+    }
+   ],
+   "items_total": 7,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-28T15:05:00",
+   "apertura_economica": "2026-12-28T15:05:00",
+   "respuestas": "2026-12-21T18:00:00",
+   "estimada_adjudicacion": "2027-01-29T18:00:00",
+   "duracion": "12 meses",
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "precio referencial",
+   "monto_nota": "",
+   "financiamiento": "Servicio Salud Metropilitano Oriente",
+   "obras": false,
+   "reclamos_comprador": 175,
+   "contacto": "Manuel Godoy",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-16",
+  "actualizado": "2026-12-16",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=9790DPY9FrD0j%2fW7blRyjKh2Hz6MpX%2faqcVBofBuHD4Et%2fMsZAnlsJNtjjU6aqRUxZ9gqT%2fWejWxRmsGYnavfI4mcQcz4%2fWhj1yjI2f%2fTDGGRvATuIaetAXmGFnoZixk5cPWMvm7tSpb%2fdW2i3WaMVvFoqDPBzss8rs4Au1ITCwaje9KPe%2fL144eSMWEuYWryD0V4u0pVa7OriRIYaXGk26T0mUCqSMqjEM1WCZOZIIuZKjqVxczoLx72qGFhn%2bMGL7KNnAmgEkc6vaPrv6G8FOkL7CPiFlI2zazMeHvBN42EpUASTNNyx8uEB0VBDGt"
+ },
+ {
+  "codigo": "1170507-4-LR26",
+  "nombre": "Servicio de Captura de Datos Electorales SCDE del Servicio Electoral para los Actos Electorales de los años 2028 y 2029",
+  "descripcion": "Con el objetivo de dar cumplimiento a la obligación legal para los Procesos Eleccionarios de los años 2028 y 2029, de acuerdo con las fechas definidas en el cronograma electoral y con el fin de efectuar la transmisión de la información electoral de cada mesa receptora de sufragios desde los locales de votación de todo el país, entregando los Resultados Preliminares y, de manera posterior, dar a conocer los Resultados Provisorios generados por los Colegios Escrutadores, el Servicio Electoral convoca a Propuesta Pública para la ejecución del proyecto \"Servicio de Captura de Datos Electorales (SCDE) del Servicio Electoral para los Actos Electorales de los años 2028 y 2029\".",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LR",
+  "publicacion": "2026-12-16T16:18:57.167",
+  "cierre": "2027-01-18T15:00:00",
+  "monto": 18000000000.0,
+  "moneda": "CLP",
+  "organismo": "SERVICIO ELECTORAL",
+  "unidad": "SERVEL",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "Santiago",
+  "categorias": [
+   "Servicios basados en ingeniería, ciencias sociales y tecnología de la información / Servicios informáticos / Servicios de datos"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Centro de servicios de datos",
+     "categoria": "Servicios basados en ingeniería, ciencias sociales y tecnología de la información / Servicios informáticos / Servicios de datos",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "Servicio de Captura de Datos Electorales SCDE del Servicio Electoral para los Actos Electorales de los años 2028 y 2029, según las condiciones establecidas en bases de licitación."
     }
    ],
    "items_total": 1,
@@ -35,10 +135,505 @@
    "entrega_antecedentes": null,
    "soporte_fisico": null,
    "direccion_entrega": "",
-   "apertura_tecnica": "2026-12-24T12:01:00",
-   "apertura_economica": "2026-12-24T12:01:00",
-   "respuestas": "2026-12-22T17:30:00",
-   "estimada_adjudicacion": "2027-01-18T17:00:00",
+   "apertura_tecnica": "2027-01-18T15:00:00",
+   "apertura_economica": "2027-01-18T15:00:00",
+   "respuestas": "2026-12-28T15:00:00",
+   "estimada_adjudicacion": "2027-02-18T17:00:00",
+   "duracion": "38 meses",
+   "renovable": false,
+   "prohibiciones": "Ver PUNTO 21 en bases administrativas.",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "precio referencial",
+   "monto_nota": "",
+   "financiamiento": "",
+   "obras": false,
+   "reclamos_comprador": 10,
+   "contacto": "Jorge Diaz San Martín",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-16",
+  "actualizado": "2026-12-16",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=rDyc8TfgfU35jVmxqys%2bSvlSSQ%2bAP0YruK6pNADz5jr%2f2wJ%2fyBlt3AMx%2bMJ1pvxg1MvoFDHDESX1L5zAKcgEXdmXb4rfx%2fiMlKqOUS8wWkpimlSTvzT2NoNhyklW8ckuxajam5sV4IIm7sL%2bzF2rTANJpi%2fkv0DGKQ3i850HxHsfIgABsUi7CmDKa1xjmWvVY3TWEStArfDsdva%2fP0yBBqLeBtn1nAQ5P4ruHX5CUHq%2bXht2NWolpnIM4IX48H1PkUJj8kt9pWzZ2wE1ylpNiFARe7OR88ExCzlbWX6nqfG6N%2bSDtBruqgMjBFT0ooJK"
+ },
+ {
+  "codigo": "1350296-112-L126",
+  "nombre": "ADQUISICIÓN DE INSUMOS DEL LABORATORIO DENTAL DIGITAL REQUERIDO POR LA UNIDAD DENTAL SGA DEL HOSPITAL DE ALTO HOSPICIO POR 3 MESES",
+  "descripcion": "Se requiere adquirir insumos para el Laboratorio Dental Digital del Hospital de Alto Hospicio, necesarios para desarrollar los procesos de elaboración de trabajos dentales requeridos por la Unidad de Dental SGA. La falta de estos materiales podría afectar la continuidad de dichas labores y retrasar las prestaciones planificadas. Por lo anterior, su adquisición resulta esencial para mantener la disponibilidad de insumos y dar cobertura a la demanda estimada para un período aproximado de tres mese",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "L1",
+  "publicacion": "2026-12-16T16:55:39.75",
+  "cierre": "2026-12-23T15:00:00",
+  "monto": null,
+  "moneda": "CLP",
+  "organismo": "HOSPITAL DE ALTO HOSPICIO",
+  "unidad": "ABASTECIMIENTO HAH",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "Las Condes",
+  "categorias": [
+   "Equipamiento y suministros médicos / Equipos y suministros odontológicos / Equipo y suministros dentales de laboratorio y de esterilización"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Modelos de laboratorio dental",
+     "categoria": "Equipamiento y suministros médicos / Equipos y suministros odontológicos / Equipo y suministros dentales de laboratorio y de esterilización",
+     "cantidad": 2.0,
+     "unidad": "Unidad",
+     "detalle": "L1) Filtro para fresadora dental"
+    },
+    {
+     "producto": "Modelos de laboratorio dental",
+     "categoria": "Equipamiento y suministros médicos / Equipos y suministros odontológicos / Equipo y suministros dentales de laboratorio y de esterilización",
+     "cantidad": 1.0,
+     "unidad": "Caja",
+     "detalle": "L2) Feldespato policromático"
+    },
+    {
+     "producto": "Modelos de laboratorio dental",
+     "categoria": "Equipamiento y suministros médicos / Equipos y suministros odontológicos / Equipo y suministros dentales de laboratorio y de esterilización",
+     "cantidad": 2.0,
+     "unidad": "Caja",
+     "detalle": "L3) Feldespato policromático"
+    },
+    {
+     "producto": "Modelos de laboratorio dental",
+     "categoria": "Equipamiento y suministros médicos / Equipos y suministros odontológicos / Equipo y suministros dentales de laboratorio y de esterilización",
+     "cantidad": 3.0,
+     "unidad": "Caja",
+     "detalle": "L4) Feldespato policromático"
+    },
+    {
+     "producto": "Modelos de laboratorio dental",
+     "categoria": "Equipamiento y suministros médicos / Equipos y suministros odontológicos / Equipo y suministros dentales de laboratorio y de esterilización",
+     "cantidad": 2.0,
+     "unidad": "Caja",
+     "detalle": "L5) Feldespato policromático"
+    },
+    {
+     "producto": "Modelos de laboratorio dental",
+     "categoria": "Equipamiento y suministros médicos / Equipos y suministros odontológicos / Equipo y suministros dentales de laboratorio y de esterilización",
+     "cantidad": 1.0,
+     "unidad": "Caja",
+     "detalle": "L6) Feldespato policromático"
+    },
+    {
+     "producto": "Modelos de laboratorio dental",
+     "categoria": "Equipamiento y suministros médicos / Equipos y suministros odontológicos / Equipo y suministros dentales de laboratorio y de esterilización",
+     "cantidad": 2.0,
+     "unidad": "Caja",
+     "detalle": "L7) Feldespato policromático"
+    },
+    {
+     "producto": "Modelos de laboratorio dental",
+     "categoria": "Equipamiento y suministros médicos / Equipos y suministros odontológicos / Equipo y suministros dentales de laboratorio y de esterilización",
+     "cantidad": 3.0,
+     "unidad": "Caja",
+     "detalle": "L8) Feldespato policromático:"
+    },
+    {
+     "producto": "Modelos de laboratorio dental",
+     "categoria": "Equipamiento y suministros médicos / Equipos y suministros odontológicos / Equipo y suministros dentales de laboratorio y de esterilización",
+     "cantidad": 2.0,
+     "unidad": "Caja",
+     "detalle": "L9) Feldespato policromático:"
+    },
+    {
+     "producto": "Modelos de laboratorio dental",
+     "categoria": "Equipamiento y suministros médicos / Equipos y suministros odontológicos / Equipo y suministros dentales de laboratorio y de esterilización",
+     "cantidad": 3.0,
+     "unidad": "Caja",
+     "detalle": "L10) Feldespato policromático:"
+    },
+    {
+     "producto": "Modelos de laboratorio dental",
+     "categoria": "Equipamiento y suministros médicos / Equipos y suministros odontológicos / Equipo y suministros dentales de laboratorio y de esterilización",
+     "cantidad": 2.0,
+     "unidad": "Caja",
+     "detalle": "L11) Feldespato policromático:"
+    },
+    {
+     "producto": "Modelos de laboratorio dental",
+     "categoria": "Equipamiento y suministros médicos / Equipos y suministros odontológicos / Equipo y suministros dentales de laboratorio y de esterilización",
+     "cantidad": 2.0,
+     "unidad": "Caja",
+     "detalle": "L12) Feldespato policromático:"
+    },
+    {
+     "producto": "Modelos de laboratorio dental",
+     "categoria": "Equipamiento y suministros médicos / Equipos y suministros odontológicos / Equipo y suministros dentales de laboratorio y de esterilización",
+     "cantidad": 1.0,
+     "unidad": "Caja",
+     "detalle": "L13) Feldespato policromático:"
+    },
+    {
+     "producto": "Modelos de laboratorio dental",
+     "categoria": "Equipamiento y suministros médicos / Equipos y suministros odontológicos / Equipo y suministros dentales de laboratorio y de esterilización",
+     "cantidad": 2.0,
+     "unidad": "Caja",
+     "detalle": "L14)  Disilicato de Litio"
+    },
+    {
+     "producto": "Modelos de laboratorio dental",
+     "categoria": "Equipamiento y suministros médicos / Equipos y suministros odontológicos / Equipo y suministros dentales de laboratorio y de esterilización",
+     "cantidad": 3.0,
+     "unidad": "Caja",
+     "detalle": "L15) Disilicato de Litio"
+    }
+   ],
+   "items_total": 21,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-23T15:01:00",
+   "apertura_economica": "2026-12-23T15:01:00",
+   "respuestas": "2026-12-21T17:00:00",
+   "estimada_adjudicacion": "2027-02-22T17:00:00",
+   "duracion": null,
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": null,
+   "estimacion": "precio referencial",
+   "monto_nota": "1",
+   "financiamiento": "",
+   "obras": false,
+   "reclamos_comprador": 11,
+   "contacto": "",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-16",
+  "actualizado": "2026-12-16",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=6M6CuH3szAoLFzeXimCvitg9v2EcQEiuDqOVcgUDyi8CD7PAYzvPLcVTuxJdDDCcgSRrcBi%2bxk6FXoWZzMmfeCM7ORF%2bDsRFfoHCigR%2bkgtl8uxvU8CISZMceQRvTWEiFTwwyQidk4pMl2BJkUt7WqwBJoGLbqYvlVp8K4b4IyFNsyrBsnIINScKD9j3%2bUBhZS%2bdlx0swtmXNwa1R6wGXnTcI8rtCOGrxLjXxoYTvkAedXtfQ%2bqIaeGu9xz3pG7rKWMf4PhsrKmAcyLFGSG3vXK%2fsj6Q5OSHwq2MtJ5Cn99hyxOqkneXQUwteBhe0rHC"
+ },
+ {
+  "codigo": "2281-14-L126",
+  "nombre": "PUBLICIDAD VERANO EN VALDIVIA 2027 EN DIARIO IMPRESO Y DIGITAL",
+  "descripcion": "PUBLICIDAD VERANO EN VALDIVIA 2027 EN DIARIO IMPRESO Y DIGITAL",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "L1",
+  "publicacion": "2026-12-16T13:39:07.107",
+  "cierre": "2026-12-22T12:00:00",
+  "monto": 7243999.0,
+  "moneda": "CLP",
+  "organismo": "I MUNICIPALIDAD VALDIVIA",
+  "unidad": "UNIDAD ADQUISICIONES MUNICIPAL VALDIVIA",
+  "region": "Región de Los Ríos",
+  "comuna": "Valdivia",
+  "categorias": [
+   "Servicios editoriales, de diseño, publicidad, gráficos y artistas / Publicidad / Publicidad impresa"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Publicidad en periódicos",
+     "categoria": "Servicios editoriales, de diseño, publicidad, gráficos y artistas / Publicidad / Publicidad impresa",
+     "cantidad": 10.0,
+     "unidad": "Unidad",
+     "detalle": "Huincha en Portada"
+    },
+    {
+     "producto": "Publicidad en periódicos",
+     "categoria": "Servicios editoriales, de diseño, publicidad, gráficos y artistas / Publicidad / Publicidad impresa",
+     "cantidad": 2.0,
+     "unidad": "Unidad",
+     "detalle": "Huincha interior"
+    },
+    {
+     "producto": "Publicidad en periódicos",
+     "categoria": "Servicios editoriales, de diseño, publicidad, gráficos y artistas / Publicidad / Publicidad impresa",
+     "cantidad": 4.0,
+     "unidad": "Unidad",
+     "detalle": "Media página interior"
+    },
+    {
+     "producto": "Publicidad en periódicos",
+     "categoria": "Servicios editoriales, de diseño, publicidad, gráficos y artistas / Publicidad / Publicidad impresa",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "Página interior"
+    },
+    {
+     "producto": "Publicidad en periódicos",
+     "categoria": "Servicios editoriales, de diseño, publicidad, gráficos y artistas / Publicidad / Publicidad impresa",
+     "cantidad": 3.0,
+     "unidad": "Unidad",
+     "detalle": "Huincha de portada"
+    }
+   ],
+   "items_total": 5,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-22T13:00:00",
+   "apertura_economica": "2026-12-22T13:00:00",
+   "respuestas": "2026-12-21T11:00:00",
+   "estimada_adjudicacion": "2027-01-04T15:40:00",
+   "duracion": null,
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": null,
+   "estimacion": "presupuesto disponible",
+   "monto_nota": "0",
+   "financiamiento": "",
+   "obras": false,
+   "reclamos_comprador": 1374,
+   "contacto": "",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-16",
+  "actualizado": "2026-12-16",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=NU%2bikROSEFI%2frYa%2f4nwhHAmOLUipxfzcCTUGrcv%2ftDiy2tPIteAUc00DRS3cGEc8deihpW6XecZYu4cz5vJeewKTm3ci9oocOYJD10qW%2fLqtFJmKoKDamoAq1%2fzal6aBXwCbXAt%2firzjjype9wEVKIb4TUXFj7Cm2MlVJYVADBaLkYGQ1M32bE0ByNpYZ6KMkHijpJ9hq%2fo%2bK%2b6JmxCcJkRWic6pP6E92r3oRo61IQJfLRVmkT6PX8O0xe0L4ymJTFLZX2%2fWWgq04%2fHemYCI7sPIFKtY%2bw5ELFSh9EwjwZmpsJkc5gV4ivXji63B92K%2f"
+ },
+ {
+  "codigo": "4967-30-LP26",
+  "nombre": "CONVENIO DE SUMINISTRO DE URETERONEFROSCOPIO FLEXIBLE DIGITAL DESECHABLE + KIT COMPLETO + EQUIPO VISUALIZADOR EN COMODATO",
+  "descripcion": "1.\tQue, el Hospital de Quilpué requiere establecer un “CONVENIO DE SUMINISTRO DE URETERONEFROSCOPIO FLEXIBLE DIGITAL DESECHABLE + KIT COMPLETO+ EQUIPO VISUALIZADOR EN COMODATO”, de manera de satisfacer permanente, continua, adecuada, oportuna y eficientemente la labor asistencial encomendada al establecimiento, de conformidad a requerimiento contenido en Solicitud de Compra fecha 21 de julio de 2026, por el Jefe de Urología de nuestra Institución Hospitalaria.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LP",
+  "publicacion": "2026-12-16T15:20:44.3",
+  "cierre": "2027-01-05T16:00:00",
+  "monto": null,
+  "moneda": "CLP",
+  "organismo": "HOSPITAL DE QUILPUE",
+  "unidad": "FARMACIA INSUMOS",
+  "region": "Región de Valparaíso ",
+  "comuna": "",
+  "categorias": [
+   "Equipamiento y suministros médicos / Suministros y productos clínicos / Suministros urológicos"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Equipos o compresas o bandejas para el procedimiento urológico",
+     "categoria": "Equipamiento y suministros médicos / Suministros y productos clínicos / Suministros urológicos",
+     "cantidad": 192.0,
+     "unidad": "Unidad",
+     "detalle": "URETERONEFROSCOPIO FLEXIBLE DIGITAL DESECHABLE + KIT COMPLETO (INCLUYE VAINA DE ACCESO URETERAL CON ASPIRACIÓN Y VÁLVULA HEMOSTÁTICA) + EQUIPO VISUALIZADOR EN COMODATO DURANTE LA DURACIÓN DEL CONVENIO SEGÚN E.E.T.T"
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2027-01-05T16:01:00",
+   "apertura_economica": "2027-01-05T16:01:00",
+   "respuestas": "2026-12-30T18:30:00",
+   "estimada_adjudicacion": "2027-03-09T18:30:00",
+   "duracion": "12 meses",
+   "renovable": false,
+   "prohibiciones": "De acuerdo a lo indicado en el punto 16 de las bases administrativas, llamado Subcontratación, la presente licitación no admite concertar la subcontratación con terceros de las prestaciones que se deriven del contrato.",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "precio referencial",
+   "monto_nota": "",
+   "financiamiento": "",
+   "obras": false,
+   "reclamos_comprador": 1011,
+   "contacto": "HANNS OVIEDO SOTO",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-16",
+  "actualizado": "2026-12-16",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=HX4WGbvGxQa0dW8kEH0kYQ7eYoGu53qoEjVU0%2fWaz8B%2fAJbHv%2fBCv0k1nryeF8SDL1VIs1KgEjpQIP45wGSZlXZmpThdlwQ7Za%2fKYrvYFgjHkcfAVMRiitzrJfakZanDcyq7M7cwgO7lL8RnPLCiFMYY8YDRcck3Jb38tl%2fCgQ8K13HNsX4lDcLfY02zjNvA8FXTG%2f1LSExHfxgWQy102E6aeAu6ZDe%2bp%2f2SxVbCMEf22HNPjRhmW0Lp75dQLiygqvdQ3zX4%2fld4mPHBLdEcBsesWddfvEOcdSJzrbZkrioyllnRBobU1dYnxhiJs11i"
+ },
+ {
+  "codigo": "5155-43-LE26",
+  "nombre": "692 - Derecho de uso de servicios de licencias de la suite de aplicaciones y antivirus Mcafee para la plataforma computacional del Servel",
+  "descripcion": "El objetivo del presente llamado a licitación pública es proveer al Servicio Electoral la contratación del servicio de licencias que están destinadas a diferentes usuarios internos de SERVEL, los cuales las requieren para el normal funcionamiento de sus tareas dentro de la Institución. \r\nLa participación en el proceso de licitación implica la aceptación, por parte de los proponentes, de todos y cada uno de los términos y disposiciones contenidas en las Bases, sin necesidad de declaración expresa del oferente",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LE",
+  "publicacion": "2026-12-16T10:48:15.053",
+  "cierre": "2026-12-28T15:01:00",
+  "monto": null,
+  "moneda": "USD",
+  "organismo": "SERVICIO ELECTORAL",
+  "unidad": "Unidad de Adquisiciones",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "Iquique",
+  "categorias": [
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Software de gestión de licencias",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "cantidad": 750.0,
+     "unidad": "Unidad",
+     "detalle": "RENOVACION DE 750 LICENCIAS  01-01-2027 al 31-12-2027.\r\n(MV6ZKM-AA MVISION EDR & EPP(MVISION Protect Plus EDR), según las condiciones establecidas en bases de licitación."
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-28T15:01:00",
+   "apertura_economica": "2026-12-28T15:01:00",
+   "respuestas": "2026-12-23T15:00:00",
+   "estimada_adjudicacion": "2027-01-08T17:00:00",
+   "duracion": "12 meses",
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "precio referencial",
+   "monto_nota": "",
+   "financiamiento": "",
+   "obras": false,
+   "reclamos_comprador": 10,
+   "contacto": "Jorge Díaz San Martín",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-16",
+  "actualizado": "2026-12-16",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=EnQ%2b%2bpPNzzJrDU2ff25O2j%2bsdrQ0snrouw2Zlpk%2bNUdH6R8zc0ugPD1P9kBlzQEkvKZQH%2bbAGo%2b5gkWwUS%2fn7v%2fXVLc65MY23jipX0RtgJmE2PbDeWrY3Kg0T%2bVLaOsxFeKS7TJWiXU5x%2bRAeZ9gIaRNR%2fXQ3B7qn73%2b1M6FwVmG5LJMFCnD6q5rlVfmBaZtkxkDWEEHZzLkyEWepXgfRTIygUenfOVFQbnFBk4GkPU1DpqTeG0c%2btN5XurEtMxsB0%2f%2bXay%2fgp%2fCphfqJ6aoPLvFMOXA46C6PVfVqE8M%2ftgvxP1yEqGXoAHrGnP2xToD"
+ },
+ {
+  "codigo": "577290-8-LP26",
+  "nombre": "ADQUISICIÓN DE LICENCIAS DE SOFTWARE DTPR",
+  "descripcion": "La Subsecretaría de Transportes llama a participar en esta licitación a personas naturales y jurídicas, chilenas o extranjeras, con el objeto de adquirir las licencias de software Toad o equivalentes, Adobe o equivalentes, Devexpress o equivalentes y PowerDesigner o equivalentes, para la División de Transporte Público Regional.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LP",
+  "publicacion": "2026-12-16T14:14:07.463",
+  "cierre": "2026-12-28T15:01:00",
+  "monto": 87000000.0,
+  "moneda": "CLP",
+  "organismo": "SUBSECRETARIA DE TRANSPORTES",
+  "unidad": "Subsidio Nacional Transporte Publico",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "Santiago Centro",
+  "categorias": [
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Software de gestión de licencias",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "cantidad": 5.0,
+     "unidad": "Unidad",
+     "detalle": "DEVEXPRESS (o equivalente)\r\n-05 DEVEXPRESS UNIVERSAL (o equivalente).\r\nSuscripción 12 meses"
+    },
+    {
+     "producto": "Software de gestión de licencias",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "POWERDESIGNER (o equivalente)\r\n-01 PowerDesigner Enterprise Architect (o\r\nequivalente). Perpetua"
+    },
+    {
+     "producto": "Software de gestión de licencias",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "cantidad": 6.0,
+     "unidad": "Unidad",
+     "detalle": "TOAD (o equivalente)\r\n-05 TOAD FOR ORACLE DBA Edition (o\r\nequivalente). Suscripción 12 meses\r\n-01 TOAD DATA STUDIO (o equivalente).\r\nSuscripción 12 meses."
+    },
+    {
+     "producto": "Software de gestión de licencias",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "cantidad": 63.0,
+     "unidad": "Unidad",
+     "detalle": "ADOBE (o equivalente)\r\n-60 ADOBE ACROBAT PRO DC (o\r\nequivalente). Suscripción 12 meses \r\n-03 ADOBE CREATIVE CLOUD (o\r\nequivalente). Suscripción 12 meses"
+    }
+   ],
+   "items_total": 4,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-28T15:10:00",
+   "apertura_economica": "2026-12-28T15:10:00",
+   "respuestas": "2026-12-22T23:59:00",
+   "estimada_adjudicacion": "2027-01-27T23:59:00",
+   "duracion": "13 meses",
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "presupuesto disponible",
+   "monto_nota": "VER NUMERAL 1.5 PRESUPUESTO MÁXIMO DISPONIBLE\r\nEl presupuesto máximo disponible para la presente adquisición es de 87.000.000,\r\nincluidos los impuestos y costos en que deba incurrir el contratista para prestación del\r\nservicio.",
+   "financiamiento": "",
+   "obras": false,
+   "reclamos_comprador": 548,
+   "contacto": "Mauricio Segovia Briceño",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-16",
+  "actualizado": "2026-12-16",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=07SD7UhGI5cqGDId2vyPKOSn7l5uG0V0%2bpbSDVJxOyxfLaHRH73bikFWhRj4OCDJOcMAPKanmNRtg6rbuAkw1YrSDw1ugwdxbGLBZilJws6PyQyaRX1xLDYW0Thk8Ngw93sLQJDM47vFSXoSxCBmMmoZMerWpHtJPMPrn9W1S8cn9ONdFhMv3tvK5vIyU%2blZxMVwLE5mjPdr5sN2TIN3FJXaJeNO5xV4aNCMhJXdvyONRSPRY%2fmpTym0hx6dJZ6H4oMEWKKVxPj8l8iLnocD06vgDXZwXnzpM4m7VLnZvbiJL8TcapQBJeTakxU5xRub"
+ },
+ {
+  "codigo": "598-40-LP26",
+  "nombre": "Plataforma y Soporte Ciberseguridad para DIPRECA",
+  "descripcion": "Contratación de renovación de la Plataforma y Servicio de Soporte de Ciberseguridad Trend Micro por 36 meses para DIPRECA. Contempla cobertura para 800 dispositivos, 600 equipos y 200 servidores, en una consola única con soluciones Antivirus y Antimalware con IA, XDR y DLP, además de soporte de ciberseguridad 7x24, soporte de plataforma 5x8, mantenciones y capacitación.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LP",
+  "publicacion": "2026-12-16T10:21:04.897",
+  "cierre": "2027-01-08T15:30:00",
+  "monto": 112000000.0,
+  "moneda": "CLP",
+  "organismo": "DIRECCION PREVISION DE CARABINEROS DE CHILE",
+  "unidad": "Unidad de Abastecimiento DIPRECA",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "Santiago",
+  "categorias": [
+   "Servicios basados en ingeniería, ciencias sociales y tecnología de la información / Servicios informáticos / Administración de sistemas"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Seguridad para computadores, redes e Internet",
+     "categoria": "Servicios basados en ingeniería, ciencias sociales y tecnología de la información / Servicios informáticos / Administración de sistemas",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "Renovación Plataforma y Soporte de Ciberseguridad Trend Micro por 36 meses para 800 dispositivos (600 equipos y 200 servidores). Incluye consola única con Antivirus/Antimalware IA, XDR y DLP, soporte 7x24/5x8, mantención y capacitación para DIPRECA."
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2027-01-08T15:31:00",
+   "apertura_economica": "2027-01-08T15:31:00",
+   "respuestas": "2026-12-31T12:00:00",
+   "estimada_adjudicacion": "2027-02-17T18:00:00",
    "duracion": "36 meses",
    "renovable": false,
    "prohibiciones": "",
@@ -46,131 +641,73 @@
    "modalidad_pago": "pago a 30 días",
    "estimacion": "presupuesto disponible",
    "monto_nota": "",
+   "financiamiento": "Según ley de presupuestos",
+   "obras": false,
+   "reclamos_comprador": 55,
+   "contacto": "Andrea Olave Barba",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-16",
+  "actualizado": "2026-12-16",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=yo9qo0BSfJQTPbVBm98quoQRT16Bniy5WaYGigrai0PtC%2bwCTiVWNoRuGVIjPuax%2bALZLqXJU14avcclT%2fczzloyTmjaYwMPgO5oczeYnhORACM0ckTermVmB6DAhO1KmEE4IRn9tdWnoU8mzqe6HmdEaebd5rjaOej54NdUnllMNtTDgs%2baImIQR8G3MqezSLZ9Xvvebs0THsCONSJh5ntN6yVAr%2bkWi14oyxWu09T1ZMUjWkUms1IDSWS1pr%2bZY0NvvsQJsy2rNK3r5vUyObOgcOm5l9xSYKTdBfIv6CwfHrFHshnPOI1zMnSEVjY5"
+ },
+ {
+  "codigo": "812261-95-LP26",
+  "nombre": "SERVICIO SOFTWARE CON EQUIPOS ANATOMÍA PATOLÓGICA",
+  "descripcion": "Las presentes bases de licitación son formuladas para establecer la regulación del proceso de Licitación Pública \r\npara la adquisición del “SERVICIO DE SOFTWARE Y EQUIPOS EN COMODATO ANATOMÍA PATOLÓGICA PARA \r\nEL HOSPITAL DE LA FLORIDA” y reglamentan entre otros aspectos las condiciones que deben cumplir las \r\nofertas, las etapas del proceso licitatorio, su forma de evaluación y adjudicación, las condiciones del contrato \r\ny todos los aspectos necesarios para el correcto proceso de adquisición. \r\nCabe hacer presente que el servicio asociado a esta adquisición debe ajustarse a las especificaciones de estas \r\nbases.  \r\nNo podrá el proveedor ofertar servicio distinto al establecido en estas bases de licitación ni complementos o \r\nextras no contemplados en los requerimientos técnicos. Cualquier extra no requerido no será considerado en \r\nla evaluación.  \r\nCon todo, sin perjuicio de lo anterior, cualquier extra ofertado, no requerido por el Hospital, y que no pueda \r\nser separado técnica o económicamente del servicio a adquirir, se entenderá, que no cumple con lo solicitado \r\ny dará causal para ser declarada inadmisible la oferta.  \r\nTampoco podrá el proveedor presentar dos servicios al",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LP",
+  "publicacion": "2026-12-16T14:59:56.19",
+  "cierre": "2027-01-05T16:00:00",
+  "monto": 228498000.0,
+  "moneda": "CLP",
+  "organismo": "HOSPITAL CLINICO METROPOLITANO DE LA FLORIDA DOCTORA ELOISA DIAZ",
+  "unidad": "convenios , operaciones , informatica",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "La Florida",
+  "categorias": [
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Programas de desarrollo"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Software de desarrollo de plataforma Web",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Programas de desarrollo",
+     "cantidad": 36.0,
+     "unidad": "Mes",
+     "detalle": "SERVICIO DE SOFTWARE Y EQUIPOS EN \r\nCOMODATO ANATOMÍA PATOLÓGICA PARA EL \r\nHOSPITAL DE LA FLORIDA"
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2027-01-05T16:01:00",
+   "apertura_economica": "2027-01-05T16:01:00",
+   "respuestas": "2026-12-28T17:30:00",
+   "estimada_adjudicacion": "2027-02-16T17:30:00",
+   "duracion": "36 meses",
+   "renovable": false,
+   "prohibiciones": "Queda prohibida la subcontratación de los bienes yo servicios contratados. Lo anterior salvo en los casos señalados en el punto 10.11 Subcontratación de BA.",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "presupuesto disponible",
+   "monto_nota": "",
    "financiamiento": "",
    "obras": false,
-   "reclamos_comprador": 2210,
-   "contacto": "Katherine Straussmann Gonzalez",
+   "reclamos_comprador": 1988,
+   "contacto": "Carlos Villanueva Rojas",
    "contacto_email": "",
    "contacto_fono": ""
   },
   "visto": "2026-12-16",
   "actualizado": "2026-12-16",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=WTyAic%2fZIFx2Hrqo8elf7VyTxawIJkSl1TJDyWWaIvesFZzFhLSLVzqJoM5a3krMv6ljhfLm2UTRHoxErBlKyTNsIX5IzB64LiHL6hO44WoVWwkMXDy5jQWSa6DZh%2fZ9iB9fpfGwPdZS9RTQRCRVdpEWDKBzS%2bx%2bAYbmV%2fjoaKiAVRsbqUs3JRjj%2fdyo95YxqTZWsm4G9jRMYTfsbB61vzUzYobNDRU8QLzQ%2bejgUT7xKDqAg23q6xG64O8WE%2fxUrvziVxFueEkDI39Iix3xxKTh8%2fgpM%2bByoI8deulJiJ0usd%2bv6x8ZFHwBW0yQWP5P"
- },
- {
-  "codigo": "2591-228-LE26",
-  "nombre": "ACTUALIZ NORMATIVA Y REPOSITORIO DIGITAL MUNICIPAL",
-  "descripcion": "La Municipalidad regula su funcionamiento interno y su relación con la \r\ncomunidad a través de un conjunto disperso de Ordenanzas, Reglamentos Municipales, Manuales de Procedimientos, Protocolos e Instructivos, dictados en distintas épocas y bajo marco normativos sucesivos. SOL N 1797, CERT DE DISP N 902, CI N 127316",
-  "estado": "Publicada",
-  "codigo_estado": "5",
-  "tipo": "LE",
-  "publicacion": "2026-12-15T12:24:50.253",
-  "cierre": "2026-12-28T15:30:00",
-  "monto": 20000000.0,
-  "moneda": "CLP",
-  "organismo": "ILUSTRE MUNICIPALIDAD DE POZO ALMONTE",
-  "unidad": "IMUNI_POZOALMONTE  ADQUISICIONES",
-  "region": "Región de Tarapacá  ",
-  "comuna": "Pozo Almonte",
-  "categorias": [
-   "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Contratación de personal"
-  ],
-  "requerimientos": {
-   "items": [
-    {
-     "producto": "Profesionales",
-     "categoria": "Servicios profesionales, administrativos y consultorías de gestión empresarial / Servicios de recursos humanos / Contratación de personal",
-     "cantidad": 1.0,
-     "unidad": "Unidad",
-     "detalle": "SS DE ASESORÍA TÉC. PARA LA ACTUALIZACIÓN DEL CUERPO \r\nREGLAMENTARIO MUNICIPAL Y LA IMPLEMENTACIÓN DE UN REPOSITORIO DIGITAL NORMATIVO DE ACCESO INSTITUCIONAL (MAS DETALLES EN EL ANEXO N° 1, BASES ADMINISTRATIVA Y ESPECIFICACIONES TECNICAS)"
-    }
-   ],
-   "items_total": 1,
-   "etapas": 1,
-   "toma_razon": false,
-   "visita_terreno": null,
-   "direccion_visita": "",
-   "entrega_antecedentes": null,
-   "soporte_fisico": null,
-   "direccion_entrega": "",
-   "apertura_tecnica": "2026-12-28T15:35:00",
-   "apertura_economica": "2026-12-28T15:35:00",
-   "respuestas": "2026-12-23T17:41:00",
-   "estimada_adjudicacion": "2027-01-22T16:36:00",
-   "duracion": "150 días",
-   "renovable": false,
-   "prohibiciones": "",
-   "extension_plazo": false,
-   "modalidad_pago": "pago a 30 días",
-   "estimacion": "presupuesto disponible",
-   "monto_nota": "",
-   "financiamiento": "215.22.11.999",
-   "obras": false,
-   "reclamos_comprador": 1262,
-   "contacto": "Directo de Control Interno o quien lo subrogue",
-   "contacto_email": "",
-   "contacto_fono": ""
-  },
-  "visto": "2026-12-16",
-  "actualizado": "2026-12-16",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=QapYxm0%2brsf5NbNBUjaXP2KZ39eBe6HShftncI2hZqwxQ92NfYTp0PxDBLeqU645j8blWHc4rKi7W%2fF0fDlohehQ3O5WGYIfbFikrV5jnqcUx8ihQjspN69d8RQkOA%2bZ2kRyZjzTQHlJgPX9PD4ozRBVZx%2bcCYCibs9jVZb9uBKPvbiRaBnVV%2fA5Huc2%2bEkHizeOG%2bdrewbXV7Y1nezIuAno4mCOTDKAweLQ2lVwfOOYsR0S43DnSosR0gjLNGmCHjsbTm0Ch55NGMI7FKxBKsi9QhxsGgrDroYGnV0UpcRlHcnrDzr9JW1bTwQ%2bkxZL"
- },
- {
-  "codigo": "4160-32-LE26",
-  "nombre": "SITIO WEB MUNICIPAL SOPORTE Y MANTENCION CONTINUA",
-  "descripcion": "La necesidad de contratar los “SITIO WEB MUNICIPAL SOPORTE Y MANTENCION CONTINUA 2026”, para el Desarrollo y Rediseño WEB de la página web municipal , contando con el Soporte y Mantención Integral de la misma por un periodo de 24 meses.",
-  "estado": "Publicada",
-  "codigo_estado": "5",
-  "tipo": "LE",
-  "publicacion": "2026-12-15T09:37:21.923",
-  "cierre": "2027-01-05T14:00:00",
-  "monto": null,
-  "moneda": "CLP",
-  "organismo": "MUNICIPALIDAD DE HUALPEN",
-  "unidad": "Secplan",
-  "region": "Región del Biobío ",
-  "comuna": "Hualpén",
-  "categorias": [
-   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de edición y creación de contenidos"
-  ],
-  "requerimientos": {
-   "items": [
-    {
-     "producto": "Software de edición y creación de páginas Web",
-     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de edición y creación de contenidos",
-     "cantidad": 1.0,
-     "unidad": "Global",
-     "detalle": "contratación del “SITIO WEB MUNICIPAL CON SOPORTE Y MANTENCION CONTINUA, MUNICIPALIDAD DE HUALPÉN”, para lo cual se deberá considerar un plazo de Desarrollo y Rediseño WEB de 30 días corridos y un plazo de Soporte y Mantención Integral de 24 meses."
-    }
-   ],
-   "items_total": 1,
-   "etapas": 1,
-   "toma_razon": false,
-   "visita_terreno": null,
-   "direccion_visita": "",
-   "entrega_antecedentes": null,
-   "soporte_fisico": null,
-   "direccion_entrega": "",
-   "apertura_tecnica": "2027-01-05T15:00:00",
-   "apertura_economica": "2027-01-05T15:00:00",
-   "respuestas": "2026-12-23T18:04:00",
-   "estimada_adjudicacion": "2027-02-18T19:58:00",
-   "duracion": "24 meses",
-   "renovable": false,
-   "prohibiciones": "",
-   "extension_plazo": false,
-   "modalidad_pago": "pago a 30 días",
-   "estimacion": "presupuesto disponible",
-   "monto_nota": "",
-   "financiamiento": "MUNICIPAL",
-   "obras": false,
-   "reclamos_comprador": 282,
-   "contacto": "RENE IBAÑEZ RETAMAL",
-   "contacto_email": "",
-   "contacto_fono": ""
-  },
-  "visto": "2026-12-16",
-  "actualizado": "2026-12-16",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=X84MRsxzdHIEgCrEQ3OC%2fA86kHI%2fKt9aIc6dqgtid5%2bJaIcsnIoEOP1vtWK2O1s8auyb7QkkLMv9Yr4JloMx2djw6U6yE%2b5JCfGUR05s29SsfFckJLFF65y8yzGw4qBXEWQprJDenXY70CSh%2btKYpElfGPYvT3keMt%2f1JJDtzW0Ah3FqR%2fNQHlSjxeRChTsnysgNVb5o8m6hnmrZSd8EuRaH%2bQMAl4SQs2zlOnoFHlX4Rz4e9XcKglV5qaCZOySAgFUNSOR0%2bwfNBRz4u23WNV6hNbb02UO%2fao833pcSW0cpC6DBBas5duVZzDGff8ii"
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=vtvyCmg21k87vAvhNsu%2bHAc7wlKQORMicO3xl8nLEg16hnH2V7lufQ5r%2fIKFo35HATNAv1Ggb4wmWOiD%2bBTRViq3STQU7Oswe1HdljpKFe3LWhRsvYP61jfVZbC4K5EIEJ%2fiP66IzIceQqO9u01jFMXV8Un2Mf%2fG%2fgm381jCq9%2fWq%2f%2fbX9MUbVcc22Op6d5s3tXvrjG3cW9whUBBK4EoOxrrz5N4R2tRopxQjCIVki%2bCPVX5KS9DCA%2fVclhAstLCeWUX8k%2bp8gYlb7OszRIWJ0na3UI2ibxMMM9TGo8Ot5i9xC8wmONwatvUncCqws5v"
  }
 ]
