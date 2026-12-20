@@ -1,500 +1,5 @@
 [
  {
-  "codigo": "2281-14-L126",
-  "nombre": "PUBLICIDAD VERANO EN VALDIVIA 2027 EN DIARIO IMPRESO Y DIGITAL",
-  "descripcion": "PUBLICIDAD VERANO EN VALDIVIA 2027 EN DIARIO IMPRESO Y DIGITAL",
-  "estado": "Publicada",
-  "codigo_estado": "5",
-  "tipo": "L1",
-  "publicacion": "2026-12-16T13:39:07.107",
-  "cierre": "2026-12-22T12:00:00",
-  "monto": 7243999.0,
-  "moneda": "CLP",
-  "organismo": "I MUNICIPALIDAD VALDIVIA",
-  "unidad": "UNIDAD ADQUISICIONES MUNICIPAL VALDIVIA",
-  "region": "Región de Los Ríos",
-  "comuna": "Valdivia",
-  "categorias": [
-   "Servicios editoriales, de diseño, publicidad, gráficos y artistas / Publicidad / Publicidad impresa"
-  ],
-  "requerimientos": {
-   "items": [
-    {
-     "producto": "Publicidad en periódicos",
-     "categoria": "Servicios editoriales, de diseño, publicidad, gráficos y artistas / Publicidad / Publicidad impresa",
-     "cantidad": 10.0,
-     "unidad": "Unidad",
-     "detalle": "Huincha en Portada"
-    },
-    {
-     "producto": "Publicidad en periódicos",
-     "categoria": "Servicios editoriales, de diseño, publicidad, gráficos y artistas / Publicidad / Publicidad impresa",
-     "cantidad": 2.0,
-     "unidad": "Unidad",
-     "detalle": "Huincha interior"
-    },
-    {
-     "producto": "Publicidad en periódicos",
-     "categoria": "Servicios editoriales, de diseño, publicidad, gráficos y artistas / Publicidad / Publicidad impresa",
-     "cantidad": 4.0,
-     "unidad": "Unidad",
-     "detalle": "Media página interior"
-    },
-    {
-     "producto": "Publicidad en periódicos",
-     "categoria": "Servicios editoriales, de diseño, publicidad, gráficos y artistas / Publicidad / Publicidad impresa",
-     "cantidad": 1.0,
-     "unidad": "Unidad",
-     "detalle": "Página interior"
-    },
-    {
-     "producto": "Publicidad en periódicos",
-     "categoria": "Servicios editoriales, de diseño, publicidad, gráficos y artistas / Publicidad / Publicidad impresa",
-     "cantidad": 3.0,
-     "unidad": "Unidad",
-     "detalle": "Huincha de portada"
-    }
-   ],
-   "items_total": 5,
-   "etapas": 1,
-   "toma_razon": false,
-   "visita_terreno": null,
-   "direccion_visita": "",
-   "entrega_antecedentes": null,
-   "soporte_fisico": null,
-   "direccion_entrega": "",
-   "apertura_tecnica": "2026-12-22T13:00:00",
-   "apertura_economica": "2026-12-22T13:00:00",
-   "respuestas": "2026-12-21T11:00:00",
-   "estimada_adjudicacion": "2027-01-04T15:40:00",
-   "duracion": null,
-   "renovable": false,
-   "prohibiciones": "",
-   "extension_plazo": false,
-   "modalidad_pago": null,
-   "estimacion": "presupuesto disponible",
-   "monto_nota": "0",
-   "financiamiento": "",
-   "obras": false,
-   "reclamos_comprador": 1374,
-   "contacto": "",
-   "contacto_email": "",
-   "contacto_fono": ""
-  },
-  "visto": "2026-12-16",
-  "actualizado": "2026-12-16",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=NU%2bikROSEFI%2frYa%2f4nwhHAmOLUipxfzcCTUGrcv%2ftDiy2tPIteAUc00DRS3cGEc8deihpW6XecZYu4cz5vJeewKTm3ci9oocOYJD10qW%2fLqtFJmKoKDamoAq1%2fzal6aBXwCbXAt%2firzjjype9wEVKIb4TUXFj7Cm2MlVJYVADBaLkYGQ1M32bE0ByNpYZ6KMkHijpJ9hq%2fo%2bK%2b6JmxCcJkRWic6pP6E92r3oRo61IQJfLRVmkT6PX8O0xe0L4ymJTFLZX2%2fWWgq04%2fHemYCI7sPIFKtY%2bw5ELFSh9EwjwZmpsJkc5gV4ivXji63B92K%2f"
- },
- {
-  "codigo": "3666-19-LP26",
-  "nombre": "Provisión de Software",
-  "descripcion": "La presente licitación pública tiene por objeto contratar los servicios de provisión, arriendo y mantención de software, soporte computacional y soporte técnico en terreno para la Ilustre Municipalidad de Tiltil, orientados principalmente a la gestión y continuidad operacional de los procesos administrativos, financieros y de recaudación de la Dirección de Administración y Finanzas DAF.",
-  "estado": "Publicada",
-  "codigo_estado": "5",
-  "tipo": "LP",
-  "publicacion": "2026-12-02T19:07:00",
-  "cierre": "2026-12-22T12:00:00",
-  "monto": 80000000.0,
-  "moneda": "CLP",
-  "organismo": "I MUNICIPALIDAD DE TIL TIL",
-  "unidad": "Secretaria Comunal Planificacion",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "Til Til",
-  "categorias": [
-   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de planificación de recursos empresariales (ERP) y contabilidad financiera"
-  ],
-  "requerimientos": {
-   "items": [
-    {
-     "producto": "Software de trámites fiscales",
-     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de planificación de recursos empresariales (ERP) y contabilidad financiera",
-     "cantidad": 1.0,
-     "unidad": "Unidad",
-     "detalle": "Se requiere la contratación de los servicios de provisión de software, soporte computacional y en terreno para la Municipalidad de Tiltil"
-    }
-   ],
-   "items_total": 1,
-   "etapas": 1,
-   "toma_razon": false,
-   "visita_terreno": null,
-   "direccion_visita": "",
-   "entrega_antecedentes": null,
-   "soporte_fisico": null,
-   "direccion_entrega": "",
-   "apertura_tecnica": "2026-12-22T12:01:00",
-   "apertura_economica": "2026-12-22T12:01:00",
-   "respuestas": "2026-12-14T20:00:00",
-   "estimada_adjudicacion": "2027-01-21T15:00:00",
-   "duracion": "36 meses",
-   "renovable": false,
-   "prohibiciones": "",
-   "extension_plazo": false,
-   "modalidad_pago": "pago a 30 días",
-   "estimacion": "presupuesto disponible",
-   "monto_nota": "Monto es con impuesto incluido",
-   "financiamiento": "Municipalidad de Tiltil",
-   "obras": false,
-   "reclamos_comprador": 106,
-   "contacto": "Diego Caballero Tapia",
-   "contacto_email": "",
-   "contacto_fono": ""
-  },
-  "visto": "2026-12-03",
-  "actualizado": "2026-12-17",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=xqiK26wdghPKs5nSzzYLv61yzgPlCH8QCIhrhAfOCTUuDJudayMsB7UoOipwcdCET4COWR4WWau1%2fwqdI29KfEjXWMCLLtzDZsTdX76gTO%2b%2f5teRG4R8qULwu9JIZ6UKyPVMfOd2xRRcEhHqzqqmkadFYBd4ARZz3cDZMjut3d4aYgWz8dKrcNwHhtC%2fCNsFGTppzeWza11T3VY%2bMDlzicvcBOb4G%2bRsgqwZbImPFgS8MD8DHndZT0B%2fkgYg5z62wjZ9UtCjy9nOw%2fuzRcQeqUl7SVyOnHucIEfGMXRWVqrgOkYJP0ggWU6qzLYF49ZA"
- },
- {
-  "codigo": "4406-30-LE26",
-  "nombre": "Serv. Plataforma Intranet Gestion Documental",
-  "descripcion": "Licitacion \"SERVICIO DE PLATAFORMA INTRANET PARA LA GESTIÓN DOCUMENTAL, EXPEDIENTES ADMINISTRATIVOS Y TRÁMITES EN LÍNEA DE LA\r\nMUNICIPALIDAD DE LUMACO Y DE SUS SERVICIOS DE EDUCACIÓN Y SALUD\", segun Bases administrativas, tecnicas y anexos adjuntos, S.C.M. N° 1282.-",
-  "estado": "Publicada",
-  "codigo_estado": "5",
-  "tipo": "LE",
-  "publicacion": "2026-12-07T11:30:35.303",
-  "cierre": "2026-12-22T12:00:00",
-  "monto": null,
-  "moneda": "CLP",
-  "organismo": "Ilustre Municipalidad de Lumaco",
-  "unidad": "Adquisiciones",
-  "region": "Región de la Araucanía ",
-  "comuna": "Lumaco",
-  "categorias": [
-   "Servicios basados en ingeniería, ciencias sociales y tecnología de la información / Servicios informáticos / Ingeniería en computación e informática"
-  ],
-  "requerimientos": {
-   "items": [
-    {
-     "producto": "Desarrollo de aplicaciones para sistemas cliente-servidor",
-     "categoria": "Servicios basados en ingeniería, ciencias sociales y tecnología de la información / Servicios informáticos / Ingeniería en computación e informática",
-     "cantidad": 1.0,
-     "unidad": "Global",
-     "detalle": "Licitacion \"SERVICIO DE PLATAFORMA INTRANET PARA LA GESTIÓN DOCUMENTAL, EXPEDIENTES ADMINISTRATIVOS Y TRÁMITES EN LÍNEA DE LA MUNICIPALIDAD DE LUMACO Y DE SUS SERVICIOS DE EDUCACIÓN Y SALUD\", segun Bases administrativas, tecnicas y anexos adjuntos"
-    }
-   ],
-   "items_total": 1,
-   "etapas": 1,
-   "toma_razon": false,
-   "visita_terreno": null,
-   "direccion_visita": "",
-   "entrega_antecedentes": null,
-   "soporte_fisico": null,
-   "direccion_entrega": "",
-   "apertura_tecnica": "2026-12-22T12:01:00",
-   "apertura_economica": "2026-12-22T12:01:00",
-   "respuestas": "2026-12-16T15:00:00",
-   "estimada_adjudicacion": "2026-12-30T17:00:00",
-   "duracion": "49 meses",
-   "renovable": false,
-   "prohibiciones": "",
-   "extension_plazo": false,
-   "modalidad_pago": null,
-   "estimacion": "precio referencial",
-   "monto_nota": "Presupuesto referencial por 49 meses con IVA incluido, como se indica en Bases administrativas",
-   "financiamiento": "MUNICIPAL",
-   "obras": false,
-   "reclamos_comprador": 716,
-   "contacto": "Gianfranco Montenegro Leonelli",
-   "contacto_email": "",
-   "contacto_fono": ""
-  },
-  "visto": "2026-12-07",
-  "actualizado": "2026-12-15",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=h7z7SiY0a5WMv%2fiAGp3QkFXmR%2bGX532cHqu1ZaeqfsxIF47MDdh8t%2fXy8RgxXIGEXoWx8tIQI9PDaqhhrteZYyOBsEadBBtdX2hg9URd3TRnMUrztZN84yabiBC1gbzXJBT5tbL9AuYT09CzGoA4v04cQ%2f0TeEblco%2btiPGax7fFnOpWcSN%2bYfwy3ZnzfJYgiCQrilTXwzVJR%2fOzi%2bNuqlbIxWFB%2f9GiTVikQm1LHLo9O4sRV2FY7xJ07M4%2bSZQNzi3IbDF7T6vbb83121mpGHMpSLm2ohPNdW0PlG0N1VDW9jrvSIGAEjbJsNgimbFy"
- },
- {
-  "codigo": "2563-43-LP26",
-  "nombre": "Adquisición de cámaras IA y radares de seguridad",
-  "descripcion": "adquisición, modalidad “llave en mano”, de cámaras  de videovigilancia con inteligencia artificial (IA) y radares de seguridad para el aeródromo El Loa de Calama, compuesta por grabador de video en red, servidor de gestión de video, discos duros, videowall, licencia, y demás elementos, componentes, y servicios asociados.",
-  "estado": "Publicada",
-  "codigo_estado": "5",
-  "tipo": "LP",
-  "publicacion": "2026-09-28T12:55:00",
-  "cierre": "2026-12-22T15:00:00",
-  "monto": 192000000.0,
-  "moneda": "CLP",
-  "organismo": "DIRECCION GENERAL DE AERONAUTICA CIVIL",
-  "unidad": "UNIDAD DE COMPRA CONTRATOS NACIONALES",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "Providencia",
-  "categorias": [
-   "Equipos y suministros de defensa, orden público, protección y seguridad / Seguridad, vigilancia y detección / Equipo de vigilancia y detección"
-  ],
-  "requerimientos": {
-   "items": [
-    {
-     "producto": "Cámaras de seguridad",
-     "categoria": "Equipos y suministros de defensa, orden público, protección y seguridad / Seguridad, vigilancia y detección / Equipo de vigilancia y detección",
-     "cantidad": 2.0,
-     "unidad": "Unidad",
-     "detalle": "Ítem 1, A.- Radar de Seguridad: \r\n\r\nRadar de seguridad para la detección, localización y seguimiento de objetivos, conforme a las especificaciones técnicas y funcionales establecidas en las presentes bases técnicas, de referencia STS-BG24X-L3/P o equivale"
-    },
-    {
-     "producto": "Cámaras de seguridad",
-     "categoria": "Equipos y suministros de defensa, orden público, protección y seguridad / Seguridad, vigilancia y detección / Equipo de vigilancia y detección",
-     "cantidad": 2.0,
-     "unidad": "Unidad",
-     "detalle": "Ítem 1, B.- Licencia: Licenciamiento para la integración, administración y operación de los radares de seguridad en el sistema de gestión de video (VMS), teniendo como referencia HikCentral-P-Radar-1Unit o equivalente de otras marcas o fabricantes que per"
-    },
-    {
-     "producto": "Cámaras de seguridad",
-     "categoria": "Equipos y suministros de defensa, orden público, protección y seguridad / Seguridad, vigilancia y detección / Equipo de vigilancia y detección",
-     "cantidad": 1.0,
-     "unidad": "Unidad",
-     "detalle": "ítem 2: Servidor de gestión de video."
-    },
-    {
-     "producto": "Cámaras de seguridad",
-     "categoria": "Equipos y suministros de defensa, orden público, protección y seguridad / Seguridad, vigilancia y detección / Equipo de vigilancia y detección",
-     "cantidad": 2.0,
-     "unidad": "Unidad",
-     "detalle": "Ítem 3, A.- Cámara de videovigilancia: Cámara IP con funcionalidad de reconocimiento automático de placas patentes (ANPR)teniendo como referencia iDS-TCM403-B(G)/POE/2812 o equivalente de otras marcas o fabricantes que cumplan íntegramente las especificac"
-    },
-    {
-     "producto": "Cámaras de seguridad",
-     "categoria": "Equipos y suministros de defensa, orden público, protección y seguridad / Seguridad, vigilancia y detección / Equipo de vigilancia y detección",
-     "cantidad": 2.0,
-     "unidad": "Unidad",
-     "detalle": "Ítem 3, B.- Licencia: Licenciamiento para habilitar la integración, gestión y operación de las cámaras con funcionalidad ANPR en el sistema de gestión de video (VMS), , teniendo como referencia  HikCentral-P-VSS-1Ch/ANPR o equivalente de otras marcas o fa"
-    },
-    {
-     "producto": "Cámaras de seguridad",
-     "categoria": "Equipos y suministros de defensa, orden público, protección y seguridad / Seguridad, vigilancia y detección / Equipo de vigilancia y detección",
-     "cantidad": 6.0,
-     "unidad": "Unidad",
-     "detalle": "Ítem 4, A.- Cámara de videovigilancia: Cámara IP con capacidad de reconocimiento facial, teniendo como referencia iDS-2CD7A46G2-IZHS o equivalente de otras marcas o fabricantes que cumplan íntegramente las especificaciones técnicas y funcionales estableci"
-    },
-    {
-     "producto": "Cámaras de seguridad",
-     "categoria": "Equipos y suministros de defensa, orden público, protección y seguridad / Seguridad, vigilancia y detección / Equipo de vigilancia y detección",
-     "cantidad": 6.0,
-     "unidad": "Unidad",
-     "detalle": "Ítem 4, B.- Licencia: Licenciamiento para habilitar la funcionalidad de reconocimiento facial de las 6 cámaras a instalar en el sistema de gestión de video (VMS),, teniendo como referencia HikCentral P-AcuSeek-1Ch/RealTime&Search o equivalente de otras ma"
-    },
-    {
-     "producto": "Cámaras de seguridad",
-     "categoria": "Equipos y suministros de defensa, orden público, protección y seguridad / Seguridad, vigilancia y detección / Equipo de vigilancia y detección",
-     "cantidad": 1.0,
-     "unidad": "Unidad",
-     "detalle": "Ítem 5, A.-Grabador de video: Grabador de vídeo en red (NVR), destinado a la grabación, almacenamiento, gestión y reproducción de las señales de video de la solución, teniendo como modelo de referencia iDS-9664NXI-M16/X o equivalente de otras marcas o fab"
-    },
-    {
-     "producto": "Cámaras de seguridad",
-     "categoria": "Equipos y suministros de defensa, orden público, protección y seguridad / Seguridad, vigilancia y detección / Equipo de vigilancia y detección",
-     "cantidad": 8.0,
-     "unidad": "Unidad",
-     "detalle": "Ítem 5, B.- Disco duro: B.- De 10 TB, 7200 RPM, 3.5”, SATA, apto para sistemas de videovigilancia y operación continua 24/7, teniendo como modelo de referencia  WUS721010ALE6L4, o equivalente de otras marcas o fabricantes que cumplan íntegramente las espe"
-    },
-    {
-     "producto": "Cámaras de seguridad",
-     "categoria": "Equipos y suministros de defensa, orden público, protección y seguridad / Seguridad, vigilancia y detección / Equipo de vigilancia y detección",
-     "cantidad": 1.0,
-     "unidad": "Unidad",
-     "detalle": "Ítem 6, A.-Videowall Licencia: A.- Licencia necesaria para habilitar la gestión, configuración y operación del módulo de videowall para VMS, teniendo como referencia HikCentral-P-SmartWall/Module o equivalente de otras marcas o fabricantes que permitan cu"
-    },
-    {
-     "producto": "Cámaras de seguridad",
-     "categoria": "Equipos y suministros de defensa, orden público, protección y seguridad / Seguridad, vigilancia y detección / Equipo de vigilancia y detección",
-     "cantidad": 1.0,
-     "unidad": "Unidad",
-     "detalle": "Ítem 6, B.-Videowall Licencia: Licencia para VMS, que permita habilitar y mantener operativo los canales requeridos y demás funcionalidades señaladas en las presentes bases, teniendo como referencia  HikCentral-P-Maintenance-16 Ch/Base /Promo) o equivalen"
-    },
-    {
-     "producto": "Cámaras de seguridad",
-     "categoria": "Equipos y suministros de defensa, orden público, protección y seguridad / Seguridad, vigilancia y detección / Equipo de vigilancia y detección",
-     "cantidad": 2.0,
-     "unidad": "Unidad",
-     "detalle": "Ítem 6, C.- Videowall: C.- Pantalla LCD 46”, teniendo como modelo de referencia DS-D2046TL-2B o equivalente de otras marcas o fabricantes que cumpla íntegramente las especificaciones técnicas y funcionales establecidas en las presentes bases técnicas."
-    },
-    {
-     "producto": "Cámaras de seguridad",
-     "categoria": "Equipos y suministros de defensa, orden público, protección y seguridad / Seguridad, vigilancia y detección / Equipo de vigilancia y detección",
-     "cantidad": 2.0,
-     "unidad": "Unidad",
-     "detalle": "Ítem 6, D.- Videowall: Sistema de soporte y anclaje para monitor 46” compatible con la pantalla ofertada y adecuado a las condiciones del lugar de instalación, teniendo como modelo de referencia  DP-D2X46XXX-1X1 o equivalente de otras marcas o fabricantes"
-    },
-    {
-     "producto": "Cámaras de seguridad",
-     "categoria": "Equipos y suministros de defensa, orden público, protección y seguridad / Seguridad, vigilancia y detección / Equipo de vigilancia y detección",
-     "cantidad": 2.0,
-     "unidad": "Unidad",
-     "detalle": "Ítem 6, E.- Videowall: Decodificador 4K,teniendo como modelo de referencia DS-6908UDI o equivalente de otras marcas o fabricantes que cumpla íntegramente las especificaciones técnicas y funcionales establecidas en las presentes Bases Técnicas."
-    },
-    {
-     "producto": "Cámaras de seguridad",
-     "categoria": "Equipos y suministros de defensa, orden público, protección y seguridad / Seguridad, vigilancia y detección / Equipo de vigilancia y detección",
-     "cantidad": 1.0,
-     "unidad": "Unidad",
-     "detalle": "Ítem 6, F.-Videowall:  F.- Control IP PTZ Joystick  para la gestión y operación de las cámaras de videovigilancia, compatible con el VMS HikCentral de propiedad de la DGAC, teniendo como modelo de referencia  DS-1600KI o equivalente de otras marcas o fabr"
-    }
-   ],
-   "items_total": 16,
-   "etapas": 1,
-   "toma_razon": false,
-   "visita_terreno": null,
-   "direccion_visita": "",
-   "entrega_antecedentes": null,
-   "soporte_fisico": "2026-12-22T00:00:00",
-   "direccion_entrega": "",
-   "apertura_tecnica": "2026-12-23T15:00:00",
-   "apertura_economica": "2026-12-23T15:00:00",
-   "respuestas": "2026-10-27T23:59:00",
-   "estimada_adjudicacion": "2027-01-22T23:59:00",
-   "duracion": null,
-   "renovable": false,
-   "prohibiciones": "",
-   "extension_plazo": false,
-   "modalidad_pago": "pago a 30 días",
-   "estimacion": "precio referencial",
-   "monto_nota": "",
-   "financiamiento": "",
-   "obras": false,
-   "reclamos_comprador": 212,
-   "contacto": "Javier Pacheco",
-   "contacto_email": "",
-   "contacto_fono": ""
-  },
-  "visto": "2026-12-12",
-  "actualizado": "2026-12-19",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=x5Zv8qUmljWjYrbGklHghkLkHv%2fHXD2vYhfor7a%2ffDjJeBBtwfYxFn0%2b6Hh72qzoWHnpguTIXICq7z7NLC3oy6DcPowCaAGEY0oDnrMP2%2fGEkSmrsdOKWLtpKAI4j1Veb%2fhANddJ%2bUZ3fTcJXI%2flDx5BN24yGnd%2fo6g6JvOGsp63mqsDTp74yIz5S%2fHHtRAmEgVoIrppzKIh%2b8751v5m%2fm%2bjn9LfDLF5yMJ2Hv8asBx0oaLnqhq2RBrI0tdGk0ZD4wmMVj8u8Rk%2fdywnoGuviuNpt0z69IinhZGrD6dsgtxs97jhY5ek5dd3ppqe7VRW"
- },
- {
-  "codigo": "634-112-LE26",
-  "nombre": "SUSCRIPCIÓN ANUAL DE SOFTWARE ADOBE AUTODESK",
-  "descripcion": "DISPONE EL LLAMADO A LICITACIÓN PÚBLICA Y APRUEBA LAS BASES ADMINISTRATIVAS Y TÉCNICAS DESTINADAS A LA “RENOVACIÓN DEL SERVICIO DE SUSCRIPCIÓN ANUAL DE SOFTWARE ADOBE, AUTODESK, PARA GENDARMERÍA DE CHILE, POR LÍNEAS”. CÓDIGO E102RT9",
-  "estado": "Publicada",
-  "codigo_estado": "5",
-  "tipo": "LE",
-  "publicacion": "2026-12-09T10:58:03.767",
-  "cierre": "2026-12-22T15:30:00",
-  "monto": 58424026.0,
-  "moneda": "CLP",
-  "organismo": "DIRECCION GENERAL DE GENDARMERIA DE CHIL",
-  "unidad": "Dirección Nacional",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "Santiago",
-  "categorias": [
-   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de entorno operativo"
-  ],
-  "requerimientos": {
-   "items": [
-    {
-     "producto": "Software de sistema operativo",
-     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de entorno operativo",
-     "cantidad": 15.0,
-     "unidad": "Unidad",
-     "detalle": "Renovación de Suscripción Anual Adobe Creative Cloud All Teams, ID CA2A88135C9CEDD329CA"
-    },
-    {
-     "producto": "Software de sistema operativo",
-     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de entorno operativo",
-     "cantidad": 1.0,
-     "unidad": "Unidad",
-     "detalle": "Renovación de Suscripción Anual Adobe Illustrator, ID CA2A88135C9CEDD329CA"
-    },
-    {
-     "producto": "Software de sistema operativo",
-     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de entorno operativo",
-     "cantidad": 80.0,
-     "unidad": "Unidad",
-     "detalle": "Renovación de Suscripción Anual Autodesk AutoCAD LT, ID 110004583484"
-    },
-    {
-     "producto": "Software de sistema operativo",
-     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de entorno operativo",
-     "cantidad": 15.0,
-     "unidad": "Unidad",
-     "detalle": "Renovación de Suscripción Anual Autodesk Revit, ID 110004583484"
-    }
-   ],
-   "items_total": 4,
-   "etapas": 1,
-   "toma_razon": false,
-   "visita_terreno": null,
-   "direccion_visita": "",
-   "entrega_antecedentes": null,
-   "soporte_fisico": null,
-   "direccion_entrega": "",
-   "apertura_tecnica": "2026-12-22T15:35:00",
-   "apertura_economica": "2026-12-22T15:35:00",
-   "respuestas": "2026-12-16T23:59:00",
-   "estimada_adjudicacion": "2027-04-21T18:00:00",
-   "duracion": null,
-   "renovable": false,
-   "prohibiciones": "",
-   "extension_plazo": false,
-   "modalidad_pago": "pago a 30 días",
-   "estimacion": "precio referencial",
-   "monto_nota": "",
-   "financiamiento": "Presupuesto 2027",
-   "obras": false,
-   "reclamos_comprador": 1169,
-   "contacto": "Maximiliano Contreras",
-   "contacto_email": "",
-   "contacto_fono": ""
-  },
-  "visto": "2026-12-09",
-  "actualizado": "2026-12-16",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=GN%2bVldAfkUTrLwbfHFgbHoDVgHlm4kbf%2fUwYO%2b8TnrmGeyPEoajGMaodtHdiLSqO8fyIXz2OR%2bU8r1ZToFI0F%2fk3pOkN8mWRSqq9%2fbZHvdG8kLUOUq5FMq1tN7Fe0c6BmesxEGmlYYry%2fU8X8ANm1Kl1LoQAabwe%2bQVLF0QDaHLrakX1V3PgMveOsl%2btjn%2bzdu53A0BQVYeRIyYDmxSdvwmYP3rDEUSINL3gBqNrVGLAGiNwL1Jnzl6ZBNf7yotGbhP9tEzaUWY4MgGWFdx4SgYrfJa8VpLno40iBmEcF5GwsFVDQ%2bdNE%2bsiD%2fe12VPX"
- },
- {
-  "codigo": "5178-22-B226",
-  "nombre": "ALMACENAJE ADM Y DIGITALIZACION DE ARCHIVOS",
-  "descripcion": "Que la adecuada custodia, conservación y digitalización de los archivos resulta esencial para\r\ngarantizar la preservación, integridad y trazabilidad de la información institucional, así como el acceso\r\noportuno, seguro y confiable a la documentación de carácter histórico y administrativo, resguardando\r\nsu disponibilidad permanente para fines de gestión institucional, control, fiscalización y continuidad\r\noperativa.",
-  "estado": "Publicada",
-  "codigo_estado": "5",
-  "tipo": "B2",
-  "publicacion": "2026-12-02T08:31:52.56",
-  "cierre": "2026-12-22T19:59:00",
-  "monto": 159000000.0,
-  "moneda": "CLP",
-  "organismo": "UNIVERSIDAD DE CHILE",
-  "unidad": "UCHILE  Facultad Medicina (5178)",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "",
-  "categorias": [
-   "Servicios de transporte, almacenaje y correo / Almacenaje / Depósito y almacenaje especializado"
-  ],
-  "requerimientos": {
-   "items": [
-    {
-     "producto": "Servicios de almacenaje de documentos",
-     "categoria": "Servicios de transporte, almacenaje y correo / Almacenaje / Depósito y almacenaje especializado",
-     "cantidad": 1.0,
-     "unidad": "Unidad",
-     "detalle": "CONTRATACIÓN DEL SERVICIO DE CUSTODIA, ALMACENAJE, ADMINISTRACIÓN Y DIGITALIZACIÓN DE ARCHIVOS."
-    }
-   ],
-   "items_total": 1,
-   "etapas": 1,
-   "toma_razon": false,
-   "visita_terreno": null,
-   "direccion_visita": "",
-   "entrega_antecedentes": null,
-   "soporte_fisico": null,
-   "direccion_entrega": "",
-   "apertura_tecnica": "2026-12-22T19:59:00",
-   "apertura_economica": "2026-12-22T19:59:00",
-   "respuestas": "2026-12-14T17:00:00",
-   "estimada_adjudicacion": "2027-03-18T17:00:00",
-   "duracion": "60 meses",
-   "renovable": false,
-   "prohibiciones": "",
-   "extension_plazo": false,
-   "modalidad_pago": "pago a 30 días",
-   "estimacion": "presupuesto disponible",
-   "monto_nota": "",
-   "financiamiento": "",
-   "obras": false,
-   "reclamos_comprador": 8398,
-   "contacto": "SELENE JIL PONCE",
-   "contacto_email": "",
-   "contacto_fono": ""
-  },
-  "visto": "2026-12-03",
-  "actualizado": "2026-12-17",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=qXmtulFXV%2fT37jz06eq92TcTH5%2bL3yQw9rXRv9XkSXggiJBsHhee55IZ7iKdwi7P3U3cjwRTf7leZjZOs200gBwLArWLcfJSFJluzO7ce4hL%2bAZMEG2Fpvrzx9QHWEGSp2D9eJA5ZL1OK6vijhmk4qCKajuJSarJ%2fPYohjfPu2hTIQzABmzbkgkb1tyrUtbMTGDNgjkklF63lw4ICCdKYz5V7W4I0b5fA0S91bX7XAkpfwX09PaF16lyRTsmLs2%2fAeazEdKRZSIjMWwxgfFpIu%2fyyyXMLoUIg%2bw%2bfcQm7I85KQkqpRo09f9q%2fkWYOyfK"
- },
- {
   "codigo": "655-12-LE26",
   "nombre": "Servicio de apoyo técnico informático para el SERVIU Región de La Araucanía",
   "descripcion": "Apoyar la continuidad operacional de la infraestructura tecnológica institucional",
@@ -767,64 +272,6 @@
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=DNSg5B%2bSMghFpANrt7FTOCZBDM%2b1fGl6Lq3JOq2k0UCw1eh%2bcUrUUePv19nrh96MDCEm1UwIlN%2bb518V596RTjKWqPz0UN5BE7E9aE4Va80XdU0ZcqOuNrIsqyU7jXGCENXVlxmMx3ccU6anT8Iiva6JVSL3F1E20nB77g6vzJ3a2FC2ufo27MKrJAzMOHy6BUN1rwkNxcSOxYhRBrW0djGOxrnLE3EYZK%2f49BKowva7jPi05RN%2b3um4O%2fn0wuxvGZukNJWyG%2fNtt4j5HL%2bAr3Xgdd6dWG4SdhkqbYTL0iRZK3fcbosNHGIFv7kiR9pj"
  },
  {
-  "codigo": "867990-169-LP26",
-  "nombre": "95197-102 Servicio Licencias Adobe Creative Cloud",
-  "descripcion": "Contratación de licencias Adobe for Education por un período de 12 meses.",
-  "estado": "Publicada",
-  "codigo_estado": "5",
-  "tipo": "LP",
-  "publicacion": "2026-12-11T16:05:14.433",
-  "cierre": "2026-12-23T15:00:00",
-  "monto": 225000.0,
-  "moneda": "USD",
-  "organismo": "UNIVERSIDAD DE SANTIAGO DE CHILE",
-  "unidad": "DEPARTAMENTO DE COORDINACIÓN INSTITUCIONAL - DCI",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "Estación Central",
-  "categorias": [
-   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de edición y creación de contenidos"
-  ],
-  "requerimientos": {
-   "items": [
-    {
-     "producto": "Programas para edición de oficina",
-     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de edición y creación de contenidos",
-     "cantidad": 1.0,
-     "unidad": "Unidad",
-     "detalle": "Servicio Licencias Adobe Creative Cloud"
-    }
-   ],
-   "items_total": 1,
-   "etapas": 1,
-   "toma_razon": false,
-   "visita_terreno": null,
-   "direccion_visita": "",
-   "entrega_antecedentes": null,
-   "soporte_fisico": null,
-   "direccion_entrega": "",
-   "apertura_tecnica": "2026-12-23T15:01:00",
-   "apertura_economica": "2026-12-23T15:01:00",
-   "respuestas": "2026-12-21T18:00:00",
-   "estimada_adjudicacion": "2026-12-31T18:00:00",
-   "duracion": "12 meses",
-   "renovable": false,
-   "prohibiciones": "",
-   "extension_plazo": false,
-   "modalidad_pago": "pago a 30 días",
-   "estimacion": "presupuesto disponible",
-   "monto_nota": "",
-   "financiamiento": "Universidad de Santiago de Chile",
-   "obras": false,
-   "reclamos_comprador": 1546,
-   "contacto": "Samuel Valladares",
-   "contacto_email": "",
-   "contacto_fono": ""
-  },
-  "visto": "2026-12-11",
-  "actualizado": "2026-12-18",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=gV%2bqevfhfgraIRzLOv2jV1qZftmpGxOYo6aMyvedl4RuID8q4vtfnxajLyg5bE1vZr0I4QfYBvZlctGMBpxkbb3ELoKZ5xDOQkVuKH5FiiihAwpcNcNVphjp%2f%2bsIi0ZS0BtHmO2WZ3HREm4mdqYBXilzC3sgdxxTkgb9mtxtKS5ovdYnOAvIOmSsGSNN58Ol9jhFy5xqSDsbwS3qVR%2bA4unpry9u6dW3cSw1pEQEIOLKQGuKVlMHVWuQB0RgHy7hOSLy0eFkxAayeShadhbCQfFgc0%2f%2f0YtcMUD0vizOxuUSLDmh74N1SVLZfNUGNB7g"
- },
- {
   "codigo": "3559-29-LE26",
   "nombre": "Apoyo informático municipalidad de Pencahue",
   "descripcion": "La Ilustre Municipalidad de Pencahue llama a licitación pública para contratar servicios técnicos profesionales de apoyo informático, destinados a fortalecer la continuidad operativa, el uso adecuado, la mantención funcional y el aprovechamiento de las herramientas y plataformas tecnológicas utilizadas por la Administración Municipal, conforme al objeto, alcance, productos, plazos y condiciones establecidos en las presentes Bases Administrativas y Técnicas.",
@@ -881,6 +328,64 @@
   "visto": "2026-12-19",
   "actualizado": "2026-12-19",
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=khOLJc20WK8mwigbKAjpb4NciHdmniBDEodnOSWGOERIJVfuKtiATtFtuc1KFDsf2eob6QjbRA6xpMw58RpAL5EEvirifxe2OES%2fXM6IYALbXbJDexhol0LvU%2fWNG80zh9GkZxQMjerVAcXJ%2fIszoo8Y%2bxwiLgOisLbBN1BnwxWqJPR8HoQ9MXA8Umq5pSDza5TLv8crAM%2fMWzL%2fAdQkagsDis9qCrjZPsrtO%2fRClXWhx5V28UZ7qaj1g0BoQaXwFQM3nb97H6rZ%2bXEyPT8yNXC0KYmmKd6j0FHosrY3ze3Y7Gl2l5pHVi0N2%2bGm9Oq2"
+ },
+ {
+  "codigo": "867990-169-LP26",
+  "nombre": "95197-102 Servicio Licencias Adobe Creative Cloud",
+  "descripcion": "Contratación de licencias Adobe for Education por un período de 12 meses.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LP",
+  "publicacion": "2026-12-11T16:05:14.433",
+  "cierre": "2026-12-23T15:00:00",
+  "monto": 225000.0,
+  "moneda": "USD",
+  "organismo": "UNIVERSIDAD DE SANTIAGO DE CHILE",
+  "unidad": "DEPARTAMENTO DE COORDINACIÓN INSTITUCIONAL - DCI",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "Estación Central",
+  "categorias": [
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de edición y creación de contenidos"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Programas para edición de oficina",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de edición y creación de contenidos",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "Servicio Licencias Adobe Creative Cloud"
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-23T15:01:00",
+   "apertura_economica": "2026-12-23T15:01:00",
+   "respuestas": "2026-12-21T18:00:00",
+   "estimada_adjudicacion": "2026-12-31T18:00:00",
+   "duracion": "12 meses",
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "presupuesto disponible",
+   "monto_nota": "",
+   "financiamiento": "Universidad de Santiago de Chile",
+   "obras": false,
+   "reclamos_comprador": 1546,
+   "contacto": "Samuel Valladares",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-11",
+  "actualizado": "2026-12-18",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=gV%2bqevfhfgraIRzLOv2jV1qZftmpGxOYo6aMyvedl4RuID8q4vtfnxajLyg5bE1vZr0I4QfYBvZlctGMBpxkbb3ELoKZ5xDOQkVuKH5FiiihAwpcNcNVphjp%2f%2bsIi0ZS0BtHmO2WZ3HREm4mdqYBXilzC3sgdxxTkgb9mtxtKS5ovdYnOAvIOmSsGSNN58Ol9jhFy5xqSDsbwS3qVR%2bA4unpry9u6dW3cSw1pEQEIOLKQGuKVlMHVWuQB0RgHy7hOSLy0eFkxAayeShadhbCQfFgc0%2f%2f0YtcMUD0vizOxuUSLDmh74N1SVLZfNUGNB7g"
  },
  {
   "codigo": "4374-19-LP26",
@@ -1305,6 +810,64 @@
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=WTyAic%2fZIFx2Hrqo8elf7VyTxawIJkSl1TJDyWWaIvesFZzFhLSLVzqJoM5a3krMv6ljhfLm2UTRHoxErBlKyTNsIX5IzB64LiHL6hO44WoVWwkMXDy5jQWSa6DZh%2fZ9iB9fpfGwPdZS9RTQRCRVdpEWDKBzS%2bx%2bAYbmV%2fjoaKiAVRsbqUs3JRjj%2fdyo95YxqTZWsm4G9jRMYTfsbB61vzUzYobNDRU8QLzQ%2bejgUT7xKDqAg23q6xG64O8WE%2fxUrvziVxFueEkDI39Iix3xxKTh8%2fgpM%2bByoI8deulJiJ0usd%2bv6x8ZFHwBW0yQWP5P"
  },
  {
+  "codigo": "701-34-LE26",
+  "nombre": "SERVICIO DE SOPORTE Y MANTENIMIENTO DEL SITIO WEB",
+  "descripcion": "Para el mantenimiento o readecuación de los sistemas informáticos, para mantener su vigencia o utilidad se requiere proporcionar un servicio integral de soporte y mantenimiento del sitio web SERNAPESCA y los Sistemas informáticos desarrollados en lenguaje de código abierto PHP, tanto para las aplicaciones y módulos que actualmente están en operación y también para servicios externos y complementarios dependientes de éste y de apoyo a la gestión de SERNAPESCA.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LE",
+  "publicacion": "2026-12-11T13:42:00",
+  "cierre": "2026-12-24T11:59:00",
+  "monto": null,
+  "moneda": "CLF",
+  "organismo": "SERV NACIONAL DE PESCA",
+  "unidad": "D.N - Servicio Nacional de Pesca y Acuicultura",
+  "region": "Región de Valparaíso ",
+  "comuna": "Valparaíso",
+  "categorias": [
+   "Servicios basados en ingeniería, ciencias sociales y tecnología de la información / Servicios informáticos / Ingeniería en computación e informática"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Servicios de Programación",
+     "categoria": "Servicios basados en ingeniería, ciencias sociales y tecnología de la información / Servicios informáticos / Ingeniería en computación e informática",
+     "cantidad": 36.0,
+     "unidad": "Unidad",
+     "detalle": "SERVICIO DE SOPORTE Y MANTENIMIENTO DEL SITIO\r\nWEB SERNAPESCA Y SISTEMAS INFORMÁTICOS\r\nDESARROLLADOS EN LENGUAJE DE CÓDIGO ABIERTO\r\nPHP PARA EL SERVICIO NACIONAL DE PESCA Y\r\nACUICULTURA"
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-24T16:01:00",
+   "apertura_economica": "2026-12-24T16:01:00",
+   "respuestas": "2026-12-21T18:00:00",
+   "estimada_adjudicacion": "2027-01-25T18:00:00",
+   "duracion": "36 meses",
+   "renovable": false,
+   "prohibiciones": "No se permite la subcontratación.",
+   "extension_plazo": true,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "presupuesto disponible",
+   "monto_nota": "",
+   "financiamiento": "",
+   "obras": false,
+   "reclamos_comprador": 34,
+   "contacto": "Hugo Cabezas",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-20",
+  "actualizado": "2026-12-20",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=RgOAgsMNorzYrhcRpW1A79cSVMdR7p7K4qoGGB5VITvYMj9fEmItmSPMDtTYTn%2f8pz8B9IIeptJIlqFmmrNEIrIidmd9CzYseAEMp6zojTQjXuzoeZkCKu17U277nbn3FbYWtbs%2fEOZwHPz8x6A7yUxns678Sb%2fkn0rksPrZPo0m1G%2ftj6587aO1n3vk71OACMWMH50nPcx2fQlpnNL7nldnuDrxq305o1BAn362b1URfrVCfM2jotUHCQaw7ncPzKgKRJrBELH%2bDLT8lIgbW2Pa826PQ6rkrCYXCrKR9X%2b4Y3GaAzksnXvAfyah7cvc"
+ },
+ {
   "codigo": "1057486-42-LE26",
   "nombre": "Adquisición de licencias de software para la DSSMO",
   "descripcion": "Adquisición de licencias de software para la DSSMO",
@@ -1637,6 +1200,64 @@
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=EnQ%2b%2bpPNzzJrDU2ff25O2j%2bsdrQ0snrouw2Zlpk%2bNUdH6R8zc0ugPD1P9kBlzQEkvKZQH%2bbAGo%2b5gkWwUS%2fn7v%2fXVLc65MY23jipX0RtgJmE2PbDeWrY3Kg0T%2bVLaOsxFeKS7TJWiXU5x%2bRAeZ9gIaRNR%2fXQ3B7qn73%2b1M6FwVmG5LJMFCnD6q5rlVfmBaZtkxkDWEEHZzLkyEWepXgfRTIygUenfOVFQbnFBk4GkPU1DpqTeG0c%2btN5XurEtMxsB0%2f%2bXay%2fgp%2fCphfqJ6aoPLvFMOXA46C6PVfVqE8M%2ftgvxP1yEqGXoAHrGnP2xToD"
  },
  {
+  "codigo": "5155-46-CO26",
+  "nombre": "783 - Renovación licenciamiento y soporte para plataforma de capacitación y concientización en seguridad de la información “smartfense” o equivalente por 24 meses",
+  "descripcion": "El Servicio Electoral requiere renovar la licencia de la plataforma “Smartfense” o equivalente, que debe estar licenciada a nombre de la Institución. Esta plataforma permite ejecutar programas de capacitación y concientización en seguridad de la información y ciberseguridad, con el propósito de fortalecer la cultura de seguridad institucional mediante la difusión de buenas prácticas alineadas con las políticas y procedimientos vigentes.\r\nLa participación en el proceso de licitación implica la aceptación, por parte de los proponentes, de todos y cada uno de los términos y disposiciones contenidas en las Bases, sin necesidad de declaración expresa del oferente.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "CO",
+  "publicacion": "2026-12-18T15:28:25.847",
+  "cierre": "2026-12-28T15:01:00",
+  "monto": 25000000.0,
+  "moneda": "CLP",
+  "organismo": "SERVICIO ELECTORAL",
+  "unidad": "Unidad de Adquisiciones",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "Santiago",
+  "categorias": [
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Programas de desarrollo"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Software de desarrollo de plataforma Web",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Programas de desarrollo",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "Contratación Renovación licenciamiento y soporte para plataforma de capacitación y concientización en seguridad de la información “smartfense” o equivalente por 24 meses, según las condiciones establecidas en bases de licitación."
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-28T15:01:00",
+   "apertura_economica": "2026-12-28T15:01:00",
+   "respuestas": "2026-12-24T15:00:00",
+   "estimada_adjudicacion": "2027-01-12T17:00:00",
+   "duracion": "24 meses",
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "precio referencial",
+   "monto_nota": "",
+   "financiamiento": "",
+   "obras": false,
+   "reclamos_comprador": 10,
+   "contacto": "Gonzalo Cuevas",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-19",
+  "actualizado": "2026-12-19",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=6wyiSZJ1T1MqFNFdOGk%2fKHHOj%2bwQzgfTluQjWhFzGjSNIY2yo9wwlz7mOBHkQx18Q%2bTB5lCYSJctY8lAsFQUXyq3pDcwu5dctfvwgIIO1E3s6YnPACpm2sRqhQ1kRxrDSTLz%2fbZ5hasN0ViT8VQ9RfHTN3ajr%2bB3jsYTgNI7%2fEItogH18aELxIPmKtyUBak1YOuf35x22XQAEp2lBOmnFtKiwW5uTA1AgiAzJgTZOL%2bRjgLmkKFSBZEzKiCdPrRs77SUT9W02sUoJjX1cDkhsW9QkkEwIah8UbafxoIYTTpy3VcUid4fM1VZ0%2bk2aCFx"
+ },
+ {
   "codigo": "577290-8-LP26",
   "nombre": "ADQUISICIÓN DE LICENCIAS DE SOFTWARE DTPR",
   "descripcion": "La Subsecretaría de Transportes llama a participar en esta licitación a personas naturales y jurídicas, chilenas o extranjeras, con el objeto de adquirir las licencias de software Toad o equivalentes, Adobe o equivalentes, Devexpress o equivalentes y PowerDesigner o equivalentes, para la División de Transporte Público Regional.",
@@ -1772,64 +1393,6 @@
   "visto": "2026-12-17",
   "actualizado": "2026-12-17",
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=NbXoK2TxRadx2zUZ9OcczAJvGcGlCYc0SAtuO5rrf45ysiiI05yIpDWMzwXJDU%2bpF%2bGWHxKEzPCwqw1%2bDhcI17G7nw2I9gmxmkx3Zysrxt484L%2bTmK%2fnjrE7slU1D3lgZ%2btoVlN3WhaV9fFnyWbr0OlrU4fqF%2fBLr%2bvstWTfA72zzqvKcrU9BbLDgsVMa3rQR6j9KpK%2fD2sjcbv2q%2b4%2fnynDsZu2PuhoQeOwmSWa1Fw6tpWZ%2fR3Crk77yadSGkmzzPi8NbX5E8wUvhjV4Qx%2bCI6HTNWKJy72NM8NwLExgqQ9DbJy20LGzNA4PMlXUwjP"
- },
- {
-  "codigo": "5155-46-CO26",
-  "nombre": "783 - Renovación licenciamiento y soporte para plataforma de capacitación y concientización en seguridad de la información “smartfense” o equivalente por 24 meses",
-  "descripcion": "El Servicio Electoral requiere renovar la licencia de la plataforma “Smartfense” o equivalente, que debe estar licenciada a nombre de la Institución. Esta plataforma permite ejecutar programas de capacitación y concientización en seguridad de la información y ciberseguridad, con el propósito de fortalecer la cultura de seguridad institucional mediante la difusión de buenas prácticas alineadas con las políticas y procedimientos vigentes.\r\nLa participación en el proceso de licitación implica la aceptación, por parte de los proponentes, de todos y cada uno de los términos y disposiciones contenidas en las Bases, sin necesidad de declaración expresa del oferente.",
-  "estado": "Publicada",
-  "codigo_estado": "5",
-  "tipo": "CO",
-  "publicacion": "2026-12-18T15:28:25.847",
-  "cierre": "2026-12-28T15:01:00",
-  "monto": 25000000.0,
-  "moneda": "CLP",
-  "organismo": "SERVICIO ELECTORAL",
-  "unidad": "Unidad de Adquisiciones",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "Santiago",
-  "categorias": [
-   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Programas de desarrollo"
-  ],
-  "requerimientos": {
-   "items": [
-    {
-     "producto": "Software de desarrollo de plataforma Web",
-     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Programas de desarrollo",
-     "cantidad": 1.0,
-     "unidad": "Unidad",
-     "detalle": "Contratación Renovación licenciamiento y soporte para plataforma de capacitación y concientización en seguridad de la información “smartfense” o equivalente por 24 meses, según las condiciones establecidas en bases de licitación."
-    }
-   ],
-   "items_total": 1,
-   "etapas": 1,
-   "toma_razon": false,
-   "visita_terreno": null,
-   "direccion_visita": "",
-   "entrega_antecedentes": null,
-   "soporte_fisico": null,
-   "direccion_entrega": "",
-   "apertura_tecnica": "2026-12-28T15:01:00",
-   "apertura_economica": "2026-12-28T15:01:00",
-   "respuestas": "2026-12-24T15:00:00",
-   "estimada_adjudicacion": "2027-01-12T17:00:00",
-   "duracion": "24 meses",
-   "renovable": false,
-   "prohibiciones": "",
-   "extension_plazo": false,
-   "modalidad_pago": "pago a 30 días",
-   "estimacion": "precio referencial",
-   "monto_nota": "",
-   "financiamiento": "",
-   "obras": false,
-   "reclamos_comprador": 10,
-   "contacto": "Gonzalo Cuevas",
-   "contacto_email": "",
-   "contacto_fono": ""
-  },
-  "visto": "2026-12-19",
-  "actualizado": "2026-12-19",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=6wyiSZJ1T1MqFNFdOGk%2fKHHOj%2bwQzgfTluQjWhFzGjSNIY2yo9wwlz7mOBHkQx18Q%2bTB5lCYSJctY8lAsFQUXyq3pDcwu5dctfvwgIIO1E3s6YnPACpm2sRqhQ1kRxrDSTLz%2fbZ5hasN0ViT8VQ9RfHTN3ajr%2bB3jsYTgNI7%2fEItogH18aELxIPmKtyUBak1YOuf35x22XQAEp2lBOmnFtKiwW5uTA1AgiAzJgTZOL%2bRjgLmkKFSBZEzKiCdPrRs77SUT9W02sUoJjX1cDkhsW9QkkEwIah8UbafxoIYTTpy3VcUid4fM1VZ0%2bk2aCFx"
  },
  {
   "codigo": "2013-25-LE26",
@@ -2705,64 +2268,6 @@
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=lQv%2b3c%2bYOD6NgYwo4ptzlVlct0azgkrdoIgbP2aX46SWSsch%2fsyGjNaa%2bylXkb1ixHNlKVEZrFp823QNVAhqoQrkbuw%2b%2buS09YOrW0EbL26s7lNeIRattaWzAAPLh1VDlJd%2faDW9n%2f%2b4bGpuIpT%2fxYXET%2bLWMjc0hnf0pa0hqnLu%2fClYi7tAzxbetaxtXpA%2bHhEP%2bp5VFqnic%2fYnSQhqNmDFpgseUz90bKi9KOJHLwrLkZGZtN3QWi9joNclIzbYS7LscY5q8vWdM6F0tvgq44I4%2bJSW4kQFIVRFK6edncNPiqo9PhVU%2f%2bWoOe0UDaUp"
  },
  {
-  "codigo": "4803-31-LP26",
-  "nombre": "ADQUISICIÓN E IMPLEMENTACIÓN SISTEMA UPS TABLEROS",
-  "descripcion": "ADQUISICIÓN E IMPLEMENTACIÓN DE SISTEMAS UPS, TABLEROS ELÉCTRICOS Y SERVICIOS DE MANTENCIÓN PREVENTIVA ASOCIADOS, PARA DATA CENTER DEL SENADO, EN LA COMUNA DE VALPARAÍSO.",
-  "estado": "Publicada",
-  "codigo_estado": "5",
-  "tipo": "LP",
-  "publicacion": "2026-12-14T17:58:25.1",
-  "cierre": "2026-12-29T16:00:00",
-  "monto": 80000000.0,
-  "moneda": "CLP",
-  "organismo": "SENADO DE LA REPUBLICA",
-  "unidad": "Senado de la República de Chile",
-  "region": "Región de Valparaíso ",
-  "comuna": "Santiago Centro",
-  "categorias": [
-   "Artículos eléctricos y de iluminación / Equipamiento y artículos eléctricos / Equipamiento para distribución y transformación eléctrica"
-  ],
-  "requerimientos": {
-   "items": [
-    {
-     "producto": "Fuentes de alimentación continua",
-     "categoria": "Artículos eléctricos y de iluminación / Equipamiento y artículos eléctricos / Equipamiento para distribución y transformación eléctrica",
-     "cantidad": 1.0,
-     "unidad": "Global",
-     "detalle": "ADQUISICIÓN E IMPLEMENTACIÓN DE SISTEMAS UPS, TABLEROS ELÉCTRICOS Y SERVICIOS DE MANTENCIÓN PREVENTIVA ASOCIADOS, PARA DATA CENTER DEL SENADO, EN LA COMUNA DE VALPARAÍSO"
-    }
-   ],
-   "items_total": 1,
-   "etapas": 1,
-   "toma_razon": false,
-   "visita_terreno": null,
-   "direccion_visita": "",
-   "entrega_antecedentes": null,
-   "soporte_fisico": null,
-   "direccion_entrega": "",
-   "apertura_tecnica": "2026-12-29T16:01:00",
-   "apertura_economica": "2026-12-29T16:01:00",
-   "respuestas": "2026-12-22T16:00:00",
-   "estimada_adjudicacion": "2027-01-08T20:00:00",
-   "duracion": null,
-   "renovable": false,
-   "prohibiciones": "",
-   "extension_plazo": false,
-   "modalidad_pago": "pago a 30 días",
-   "estimacion": "precio referencial",
-   "monto_nota": "",
-   "financiamiento": "",
-   "obras": false,
-   "reclamos_comprador": 18,
-   "contacto": "PEDRO VERGARA",
-   "contacto_email": "",
-   "contacto_fono": ""
-  },
-  "visto": "2026-12-15",
-  "actualizado": "2026-12-15",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=oPIuG9f4EosLIvhKhTyFOfmahaLSUiJazois7xJsYrdTZ%2fQ7f08Hai6DzCTVhXW0r8nMD581vpZW0EzXWDSR0ajmbLYNy22xpa2tbJbDFud55sul1sN64K%2bm4uZiCyWx8PuDktKTR52570CrE0qPyhpu5Y8VZTDeP0C58Uvugqf%2ftGWRhA6ZHNUU%2bUww0ngpYEWFGHPkaV7GkGJwiAU7VvrKHfXJ%2fuWqBb9bTb%2f5OkU%2fSh1ekCrNqF2N24d7Edm2JiTuI7z8RHl8VsK6TV7pgi9gCY%2feU%2frEfTciI%2fcTnHxNyOWGEO06trJiHH1Oo6oz"
- },
- {
   "codigo": "4686-47-LP26",
   "nombre": "Adquisición de Servidor de Base de Datos.",
   "descripcion": "Adquisición de Servidor de Base de Datos, según especificaciones técnicas de Bases de Licitación, ingresar oferta Neta en dolar americano al portal de la Licitación.",
@@ -2819,6 +2324,64 @@
   "visto": "2026-12-19",
   "actualizado": "2026-12-19",
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=c%2bdmLLRstT0uVFfUAdK9%2fhTbLiyTWL3OFukZST9H55U0z3I3hXlF8zaI9ERni%2f7qne0hM46FaVrgpC3YBuFp%2fZ2XfYTHZwWDtqc%2f5LTjsFhbWFk9OILrS%2f%2bClffsbB4PDkUoI0gks0GfwZDoYLyzeWnQTrF3PLCWj%2bUzMWXM2vIDQVK1bXgjeziyJZ4ocQxAILp6H2h6IRrbPhqlDv%2byzFjHygK89qeL7CyXuHNq5rQThjaJjtWzZ2As65P3rJM7BasgVHz9HmGaGEUO8XZvxA6eyZ5upPrW86sy0YAW9z3Tas9UJQcI4mu0DLCxSFbj"
+ },
+ {
+  "codigo": "4803-31-LP26",
+  "nombre": "ADQUISICIÓN E IMPLEMENTACIÓN SISTEMA UPS TABLEROS",
+  "descripcion": "ADQUISICIÓN E IMPLEMENTACIÓN DE SISTEMAS UPS, TABLEROS ELÉCTRICOS Y SERVICIOS DE MANTENCIÓN PREVENTIVA ASOCIADOS, PARA DATA CENTER DEL SENADO, EN LA COMUNA DE VALPARAÍSO.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LP",
+  "publicacion": "2026-12-14T17:58:25.1",
+  "cierre": "2026-12-29T16:00:00",
+  "monto": 80000000.0,
+  "moneda": "CLP",
+  "organismo": "SENADO DE LA REPUBLICA",
+  "unidad": "Senado de la República de Chile",
+  "region": "Región de Valparaíso ",
+  "comuna": "Santiago Centro",
+  "categorias": [
+   "Artículos eléctricos y de iluminación / Equipamiento y artículos eléctricos / Equipamiento para distribución y transformación eléctrica"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Fuentes de alimentación continua",
+     "categoria": "Artículos eléctricos y de iluminación / Equipamiento y artículos eléctricos / Equipamiento para distribución y transformación eléctrica",
+     "cantidad": 1.0,
+     "unidad": "Global",
+     "detalle": "ADQUISICIÓN E IMPLEMENTACIÓN DE SISTEMAS UPS, TABLEROS ELÉCTRICOS Y SERVICIOS DE MANTENCIÓN PREVENTIVA ASOCIADOS, PARA DATA CENTER DEL SENADO, EN LA COMUNA DE VALPARAÍSO"
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2026-12-29T16:01:00",
+   "apertura_economica": "2026-12-29T16:01:00",
+   "respuestas": "2026-12-22T16:00:00",
+   "estimada_adjudicacion": "2027-01-08T20:00:00",
+   "duracion": null,
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "precio referencial",
+   "monto_nota": "",
+   "financiamiento": "",
+   "obras": false,
+   "reclamos_comprador": 18,
+   "contacto": "PEDRO VERGARA",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-15",
+  "actualizado": "2026-12-15",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=oPIuG9f4EosLIvhKhTyFOfmahaLSUiJazois7xJsYrdTZ%2fQ7f08Hai6DzCTVhXW0r8nMD581vpZW0EzXWDSR0ajmbLYNy22xpa2tbJbDFud55sul1sN64K%2bm4uZiCyWx8PuDktKTR52570CrE0qPyhpu5Y8VZTDeP0C58Uvugqf%2ftGWRhA6ZHNUU%2bUww0ngpYEWFGHPkaV7GkGJwiAU7VvrKHfXJ%2fuWqBb9bTb%2f5OkU%2fSh1ekCrNqF2N24d7Edm2JiTuI7z8RHl8VsK6TV7pgi9gCY%2feU%2frEfTciI%2fcTnHxNyOWGEO06trJiHH1Oo6oz"
  },
  {
   "codigo": "1057539-181-LP26",
@@ -4921,13 +4484,13 @@
    "monto_nota": "Ley Ppto. 21.125",
    "financiamiento": "ley ppto 2019",
    "obras": false,
-   "reclamos_comprador": 1169,
+   "reclamos_comprador": 1171,
    "contacto": "Héctor Polma Lillo",
    "contacto_email": "",
    "contacto_fono": ""
   },
   "visto": "2026-08-30",
-  "actualizado": "2026-12-13",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=g%2bpVC9LJDhd7idBLHMiHhxNPkeFFuwpD%2bJ87LKKeGb0Bbe%2b0fQUrIdD4wpHDkgLhRjb7%2bXu5io4GVziQht32QdMLO%2fUZoiGOY2%2fYZYD7mZ0RJhPaOFD7U8bkJXnAllFHO7LWvV%2fdCB1%2bBxkcUuR0PDN2ms6XrSygcqKHfYiy4SWtVdckhPu4u9dloaMIUpxmBNf5i9N1ZzKyhdI2GlccEgxRex4b%2bmmHcWjzS4dppX0%2fuCCZvZ%2fjau7vg4qnOD36kmS7wQ26%2fAugEo7VWYzOOEr03nX%2b6j3yP6letEv6DmgiDhCmBVWLUzttWOPuuuUT"
+  "actualizado": "2026-12-20",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=%2bxv3G3oP5yKycay0PXUjvucQz3zQCHdvwLj5t8qH7mpfl4MHEvRnh9kPg%2bJb9lb1nwafDohXu5o6A%2bUdbB3aA3GIrqtWf%2bxBiykWbH1cOxdn%2bm99z4JntQZeXwE%2b3LzF8TSXvFzXrmfuPAJ2S%2bDG0q6hA6PkAdgqKQarRImivIvof3UxmppdGMNrjL5y5Tau%2bOKGvy3qFxbKQeMbsG%2bDHizmlI9wy6vkZfLAS9AJAZE4wSXgN5fToSQAZbt%2bkM7oynH2BqVwdrCERTjr%2b%2f%2bDpeNzsabMg1dy8G%2fhf3d4mp8zdql5GOGSm6Sk13s9p8r9"
  }
 ]
