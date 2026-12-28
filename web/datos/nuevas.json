@@ -1,1 +1,204 @@
-[]
+[
+ {
+  "codigo": "1461054-68-LP26",
+  "nombre": "SOFTWARE GESTION EDUCATIVA 77 E.E. SLEP ELQUI",
+  "descripcion": "el servicio de provisión, implementación, parametrización, puesta en marcha, operación, mantenimiento, actualización, soporte técnico y capacitación de una Plataforma de Gestión Educacional y Libro de Clases Digital, 100% web, bajo la modalidad Software as a Service (SaaS), por un período de treinta y seis (36) meses, destinada a la gestión integral de los procesos académicos, pedagógicos, de convivencia educativa, atención del Programa de Integración Escolar (PIE), matrícula y administrativos de los setenta y siete (77) establecimientos educacionales dependientes del Servicio Local.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LP",
+  "publicacion": "2026-12-28T10:07:56.997",
+  "cierre": "2027-01-18T15:30:00",
+  "monto": 290234736.0,
+  "moneda": "CLP",
+  "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA DEL ELQUI",
+  "unidad": "P02 Establecimientos Educacionales",
+  "region": "Región de Coquimbo ",
+  "comuna": "La Serena",
+  "categorias": [
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de consultas y gestión de datos"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Software de administración de metadatos",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de consultas y gestión de datos",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "PLATAFORMA DE GESTIÓN EDUCACIONAL PARA 77 ESTABLECIMIENTOS EDUCACIONALES DEPENDIENTES DEL SERVICIO LOCAL DE EDUCACIÓN PÚBLICA ELQUI"
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2027-01-18T15:30:00",
+   "apertura_economica": "2027-01-18T15:30:00",
+   "respuestas": "2027-01-07T17:30:00",
+   "estimada_adjudicacion": "2027-02-08T17:30:00",
+   "duracion": "36 meses",
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "precio referencial",
+   "monto_nota": "",
+   "financiamiento": "LEY DE PRESUPUESTO PUBLICO - P02",
+   "obras": false,
+   "reclamos_comprador": 6,
+   "contacto": "Francisca Pérez García",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-28",
+  "actualizado": "2026-12-28",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=WEHuYsoBoEkBYIW0MtyW%2fDXfDdeGM336%2fRTOScscgq05AfdTWPWqo%2fOHz%2bmzHkUKzrMzhI3zSZjizqOT17hfN0SWs4W8OuvHjD0bAdVpXzrC6k80OoUKLryP%2bghAAgoGASQOV9Pw6xZeyJtczjiZnwgPhevELpOfAWP0Efhx%2bbGcVy1JqaCWJEQnOz1K0Cy8VYNSeKddhkg07Jxh4W2cCq50%2fWek1I3S2%2fxTL4NTmVBcWWwNKY%2fIH78N9Ntp5hYfV3%2fBW51HWLC7gpAER8563mWbmPvWsaPEHombvNTpfMdXCddrS%2fXQDPXaDpHIBL93"
+ },
+ {
+  "codigo": "2013-25-LE26",
+  "nombre": "PLATAFORMA SAAS DE FIRMA ELECTRÓNICA AVANZADA UNAP",
+  "descripcion": "Contratar una plataforma SaaS de firma electrónica avanzada FEA, conforme a la Ley N°19.799, integrada por API al sistema de matrícula, para que estudiante y universidad firmen el contrato de prestación de servicios educacionales 100% en línea, con identidad validada mediante ClaveÚnica y con evidencia verificable de cada firma.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LE",
+  "publicacion": "2026-12-17T19:23:00",
+  "cierre": "2027-01-05T15:10:00",
+  "monto": null,
+  "moneda": "CLP",
+  "organismo": "UNIVERSIDAD ARTURO PRAT",
+  "unidad": "UNIVERSIDAD ARTURO PRAT SEDE IQUIQUE",
+  "region": "Región de Tarapacá  ",
+  "comuna": "Iquique",
+  "categorias": [
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de seguridad y protección"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Software de servidor de autenticación",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de seguridad y protección",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "CONTRATACIÓN DE UNA PLATAFORMA SAAS DE FIRMA ELECTRÓNICA AVANZADA PARA LA UNIVERSIDAD ARTURO PRAT"
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2027-01-05T15:30:00",
+   "apertura_economica": "2027-01-05T15:30:00",
+   "respuestas": "2026-12-24T16:00:00",
+   "estimada_adjudicacion": "2027-01-26T17:00:00",
+   "duracion": "24 meses",
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "presupuesto disponible",
+   "monto_nota": "",
+   "financiamiento": "",
+   "obras": false,
+   "reclamos_comprador": 857,
+   "contacto": "FABIOLA NAVEA",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-28",
+  "actualizado": "2026-12-28",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=dyyQS46Vwl2sEU%2bAERK4yUabO9dOWaD7zCvlcWnSZ4M1mI%2bcRwn7XvysBsUmnWEK7xzHHmsoVEGK3oep%2fns78oEtX83wEWLsYpKsh5R%2fdVpXU4JulU6lpndEE1bb%2f4daNnukV1mdVxZz3NX6aBDgJPa1RNYQbm3riDd6Ltdt7pBCBIZd79OQNI3eDQ591emowx4WxrLEsDP6iSMfBq45%2f31qR8AJLkX7ub1xlppzIzzPb8iopoG0tKuEzCB6gzWN%2bfDvniIiO0ejfkzh2nA8lLr8fWghvPMJtMulWf4PkLi3t%2bpNYVMsyzIZqIATjdgu"
+ },
+ {
+  "codigo": "2369-106-LP26",
+  "nombre": "PP 119 RENOVACION Y ADQ. DE LICENCIAS SOFTWARE",
+  "descripcion": "Renovación y adquisición de licencias software, según especificaciones adjuntas",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LP",
+  "publicacion": "2026-12-28T17:39:21.437",
+  "cierre": "2027-01-08T10:00:00",
+  "monto": null,
+  "moneda": "CLP",
+  "organismo": "I MUNICIPALIDAD DE ARICA",
+  "unidad": "SECRETARIA COMUNAL DE PLANIFICACIÓN",
+  "region": "Región de Arica y Parinacota",
+  "comuna": "Arica",
+  "categorias": [
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Programas de desarrollo"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Software de arquitectura del sistema y análisis de requisitos",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Programas de desarrollo",
+     "cantidad": 1.0,
+     "unidad": "Global",
+     "detalle": "Linea 1: Renovacion y ampliacion de licencias de software, segun especificaciones adjuntas"
+    },
+    {
+     "producto": "Software de arquitectura del sistema y análisis de requisitos",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Programas de desarrollo",
+     "cantidad": 1.0,
+     "unidad": "Global",
+     "detalle": "Linea 2: Adquisición de 13 licencias Lumion pro o su equivalente, según especificaciones adjuntas."
+    },
+    {
+     "producto": "Software de arquitectura del sistema y análisis de requisitos",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Programas de desarrollo",
+     "cantidad": 1.0,
+     "unidad": "Global",
+     "detalle": "Linea 3: Adquisición de 6 licencias de Sketchup Pro o su equivalente"
+    },
+    {
+     "producto": "Software de arquitectura del sistema y análisis de requisitos",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Programas de desarrollo",
+     "cantidad": 1.0,
+     "unidad": "Global",
+     "detalle": "Linea 4: Adquisición de 5 licencias DiaLUX EVO o su equivalente, según especificaciones adjuntas"
+    },
+    {
+     "producto": "Software de arquitectura del sistema y análisis de requisitos",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Programas de desarrollo",
+     "cantidad": 1.0,
+     "unidad": "Global",
+     "detalle": "Linea 5: Adquisición de 1 licencia de Agisoft Metashape Professional o su equivalente, según especificaciones adjuntas"
+    }
+   ],
+   "items_total": 5,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2027-01-08T10:30:00",
+   "apertura_economica": "2027-01-08T10:30:00",
+   "respuestas": "2027-01-04T18:00:00",
+   "estimada_adjudicacion": "2027-04-07T17:00:00",
+   "duracion": null,
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "precio referencial",
+   "monto_nota": "",
+   "financiamiento": "Ilustre municipalidad de Arica",
+   "obras": false,
+   "reclamos_comprador": 2743,
+   "contacto": "Javiera Flores K.",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-28",
+  "actualizado": "2026-12-28",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=ZX%2bfNjOTdfNg4FmNrbhW9nPQ4DWzKMh5EafdLIcgCg3j7z3moEbJj1y%2fMpGQHinSx%2bxeSR5tcmwZLVws4OSmUxvE0YuPgKd0mGW8JB%2bI59rCUY0pW6JZB3PIfs6E79FQwvTs%2fz57EUAB4VSK8VjGkfavD7aPTu%2bYAUZ3lm5zF%2bP0crcULAq1bQ7WjyucbHsLvNSls%2bC18mzuTRVoqzcEceL5hTtNxEsOlk9S0Z3ToFt9%2fuRrYhp9HW3SftpgZXLIHPpYLL0Va9fAlzIGo61ORSifQAq7AaZffWfF4tr1d388kBMa3uBPB3L4lrihWBwt"
+ }
+]
