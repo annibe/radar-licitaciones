@@ -116,6 +116,113 @@
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=msbqw%2b2difHx8UaOLIwvDhHKVdiwCocQNVMs5WwpA3eMUw150rxpTexEzsZRZPKMzCvZgMyt9RMSK2l1ZOeAn5Twv0rXVQKwI%2f1Qy9XbhSinewemx8uJkHCJ7yBDyEkxD85i3DjY50qcViGSE2hFxdpcUxMxikKcxd4OgWxul8fFFjt%2bAWueBawTmx6avlcNNNL%2fhyxB2vpFEK5sv7Tm%2bAdQ67Mba65kQlOz9Xl8sFhpnj3aFr9MPNrahpQemsXqDuy610A2bmnNqt6h1CmCtkm8Y%2bwk4zKINx4IW5%2f5GuU9%2bPaji3wVE0jd3yGfsWdj"
  },
  {
+  "codigo": "229-137-LE26",
+  "nombre": "ADQUISICIÓN DE LICENCIAS DE SOFTWARE PARA LOS SISTEMAS QUE USA LA I. MUNICIPALIDAD DE COIHUECO",
+  "descripcion": "ADQUISICIÓN DE LICENCIAS DE SOFTWARE PARA LOS SISTEMAS QUE USA LA I. MUNICIPALIDAD DE COIHUECO, SEGÚN ANTECEDENTES ADJUNTOS.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LE",
+  "publicacion": "2026-12-23T17:10:00",
+  "cierre": "2027-01-04T15:01:00",
+  "monto": null,
+  "moneda": "CLP",
+  "organismo": "I MUNICIPALIDAD DE COIHUECO",
+  "unidad": "Departamento de Administración y Finanzas",
+  "region": "Región del Ñuble",
+  "comuna": "Coihueco",
+  "categorias": [
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Software de gestión de licencias",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "cantidad": 1.0,
+     "unidad": "Global",
+     "detalle": "LINEA 1: Adquisición licencias AUTOCAD o equivalente para unidades de \r\nSECPLAN-DOM-DIDECO-TRANSITO (según referencias técnicas adjuntas)"
+    },
+    {
+     "producto": "Software de gestión de licencias",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "cantidad": 1.0,
+     "unidad": "Global",
+     "detalle": "LINEA 2: Licencia SKETCHUP STUDIO o similar para la unidad de SECPLAN (según referencias técnicas adjuntas)"
+    },
+    {
+     "producto": "Software de gestión de licencias",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "cantidad": 1.0,
+     "unidad": "Global",
+     "detalle": "LINEA 3: Licencia CREATIVE CLOUD FOR TEAMS 1-Y SUSC GOB L1 o Similar para Unidad de Comunicaciones. (según referencias técnicas adjuntas)"
+    },
+    {
+     "producto": "Software de gestión de licencias",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "cantidad": 1.0,
+     "unidad": "Global",
+     "detalle": "LINEA 4:  Licencia SOFTWARE NOTRASNOCHES PRESUPUESTO DE OBRAS de ONDAC o Similar para unidad de SECPLAN. (según referencias técnicas adjuntas)"
+    },
+    {
+     "producto": "Software de gestión de licencias",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "cantidad": 1.0,
+     "unidad": "Global",
+     "detalle": "LINEA 5: Licencias Antivirus Kaspersky Endpoint o Similar para la unidad de Informática. (según referencias técnicas adjuntas)"
+    },
+    {
+     "producto": "Software de gestión de licencias",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "cantidad": 1.0,
+     "unidad": "Global",
+     "detalle": "LINEA 6: Licencia FIREWALL FortiGate-200E o similar para la unidad de Informática. (según referencias técnicas adjuntas)"
+    },
+    {
+     "producto": "Software de gestión de licencias",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "cantidad": 1.0,
+     "unidad": "Global",
+     "detalle": "LINEA 7: Licencia Elementor Pro o similar para \r\nla unidad de Comunicaciones.  (según referencias técnicas adjuntas)"
+    },
+    {
+     "producto": "Software de gestión de licencias",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "cantidad": 1.0,
+     "unidad": "Global",
+     "detalle": "LINEA 8:  Licencia IA Claude o similar para la unidad Informática-Secplan-Control Interno- Jurídico-EGIS. (según referencias técnicas adjuntas)"
+    }
+   ],
+   "items_total": 8,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2027-01-04T15:02:00",
+   "apertura_economica": "2027-01-04T15:02:00",
+   "respuestas": "2026-12-30T17:42:00",
+   "estimada_adjudicacion": "2027-01-19T16:18:00",
+   "duracion": "12 meses",
+   "renovable": false,
+   "prohibiciones": "Según Art. 28 de las Bases Administrativas",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "presupuesto disponible",
+   "monto_nota": "",
+   "financiamiento": "MUNICIPAL",
+   "obras": false,
+   "reclamos_comprador": 46,
+   "contacto": "Elías Castillo Aguilera",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-24",
+  "actualizado": "2026-12-31",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=mxGxoKzuq78sCc5mYYVZqkdvkUgSkIrylxLyqvZYNuXTv5CfhMv3QduvIam15Z78OLPuwzfUI2qpD0BZXr2XW9IzdXNBF%2b3QGa5PwDLcOeOOqmVKl6cWI365obGPJntRd16Abl3zZ8QQd5eGxx6JZHwpxsvOlSWyNm%2bQRUdmMGQHx%2bfCVi9xo1Y%2bcox8FUyELtWXctKDbtr2H1KDeBOo94k7RkHMU64olktik1xsARMR7v%2fglGuydJuYM9Fg30mkdCmng0PJgOAQMVm7BCsJym5DDVsdWejvrrDFkPNyHO86ljrB20nvsSM%2fLP7FpGxj"
+ },
+ {
   "codigo": "2343-42-LE26",
   "nombre": "Servicio Integral de Plataforma Cloud",
   "descripcion": "La Ilustre Municipalidad de Santiago en el cumplimiento de sus funciones establecidas en la Ley N°18.695 Orgánica Constitucional de Municipalidad, requiere contratar la ejecución de la iniciativa denominada “SERVICIO INTEGRAL DE PLATAFORMA CLOUD PARA LA GESTIÓN DE INTERACCIONES VECINALES Y RESPUESTA A INCIDENTES DE SEGURIDAD COMUNAL.”",
@@ -232,171 +339,6 @@
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=rCxH0MGkPJEMXrz8tD%2fBkp8Fde5FU8qdSrGPi%2bsSa5zv2tN02ej95l%2b0mvtdTxyj9B2Z7yYBxe%2bsnPJgSb5QPs8zEvxvXyZoCpBuz%2bRtq0H4J9qwxlVcLeb6c%2f9ledwLuNpF%2beuD6aFaPouPT1Rvt0FW2P%2bb46%2f3H9ZQzbUkyuWF4cnSN%2bjUYczL9S%2bgtIjE754BXbJB5fM%2fw4ASvLd4zwdVNprnDKoLl5rliP0Jvtsn87TCHpx65%2bnxSIakXPOEBElZU3Qdkd3J3KKAk64E2DoLaGAeT6LJJ5P0%2b15P8AhIic%2bfIwLpVAFiGF6VHOaz"
  },
  {
-  "codigo": "3759-69-LR26",
-  "nombre": "ARRIENDO DE PLATAFORMA PARA GESTIÓN Y VENTA PCV.",
-  "descripcion": "ARRIENDO DE PLATAFORMA PARA GESTIÓN Y VENTA PCV.",
-  "estado": "Publicada",
-  "codigo_estado": "5",
-  "tipo": "LR",
-  "publicacion": "2026-12-01T15:05:00",
-  "cierre": "2027-01-04T15:01:00",
-  "monto": null,
-  "moneda": "CLP",
-  "organismo": "Ilustre Municipalidad de Yerbas Buenas",
-  "unidad": "Ilustre Municipalidad de Yerbas Buenas",
-  "region": "Región del Maule ",
-  "comuna": "Yerbas Buenas",
-  "categorias": [
-   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión"
-  ],
-  "requerimientos": {
-   "items": [
-    {
-     "producto": "Software de gestión de adquisiciones",
-     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
-     "cantidad": 1.0,
-     "unidad": "Global",
-     "detalle": "ARRIENDO DE PLATAFORMA PARA GESTIÓN Y VENTA PCV."
-    }
-   ],
-   "items_total": 1,
-   "etapas": 1,
-   "toma_razon": false,
-   "visita_terreno": null,
-   "direccion_visita": "",
-   "entrega_antecedentes": null,
-   "soporte_fisico": null,
-   "direccion_entrega": "",
-   "apertura_tecnica": "2027-01-04T15:02:00",
-   "apertura_economica": "2027-01-04T15:02:00",
-   "respuestas": "2026-12-14T18:00:00",
-   "estimada_adjudicacion": "2027-01-07T15:33:00",
-   "duracion": "24 meses",
-   "renovable": false,
-   "prohibiciones": "",
-   "extension_plazo": false,
-   "modalidad_pago": "pago a 30 días",
-   "estimacion": "presupuesto disponible",
-   "monto_nota": "",
-   "financiamiento": "2209999 PRESUPUESTO MUNICIPAL",
-   "obras": false,
-   "reclamos_comprador": 850,
-   "contacto": "MUNICIPALIDAD DE YERBAS BUENAS",
-   "contacto_email": "",
-   "contacto_fono": ""
-  },
-  "visto": "2026-12-02",
-  "actualizado": "2026-12-30",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=niYoQ2C%2fYm8dHOUBdCtP%2bX5uSqRJHCRn7whL36%2fbPMYJ%2blZM0wGN2HG1GrL9AqkuFsk9gY6ADyHUE%2bv8Rw4OeRU0Rm%2bQMJ3q6BZsKxoG%2fyd7SpADlk6ViK04zvb4qBHckmfjM6H%2fzo7uC9pKmFZ691s23PCH2WmJRTSzakBOabZgEG8NhjxWIHGTds8txWtVlqtupNc%2fb1tIXeWrG4KQpD9DBv%2fWrW4D8m%2f1V6I4Azn8JT2nd0K2599NyKPJLsgZypSwHdfWdxHcLqBECVibnEV7Dc1CBH1YyW4jCi13LJnKDnNOfTxrcLKyWZ5yOfij"
- },
- {
-  "codigo": "229-137-LE26",
-  "nombre": "ADQUISICIÓN DE LICENCIAS DE SOFTWARE PARA LOS SISTEMAS QUE USA LA I. MUNICIPALIDAD DE COIHUECO",
-  "descripcion": "ADQUISICIÓN DE LICENCIAS DE SOFTWARE PARA LOS SISTEMAS QUE USA LA I. MUNICIPALIDAD DE COIHUECO, SEGÚN ANTECEDENTES ADJUNTOS.",
-  "estado": "Publicada",
-  "codigo_estado": "5",
-  "tipo": "LE",
-  "publicacion": "2026-12-23T17:10:00",
-  "cierre": "2027-01-04T15:01:00",
-  "monto": null,
-  "moneda": "CLP",
-  "organismo": "I MUNICIPALIDAD DE COIHUECO",
-  "unidad": "Departamento de Administración y Finanzas",
-  "region": "Región del Ñuble",
-  "comuna": "Coihueco",
-  "categorias": [
-   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión"
-  ],
-  "requerimientos": {
-   "items": [
-    {
-     "producto": "Software de gestión de licencias",
-     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
-     "cantidad": 1.0,
-     "unidad": "Global",
-     "detalle": "LINEA 1: Adquisición licencias AUTOCAD o equivalente para unidades de \r\nSECPLAN-DOM-DIDECO-TRANSITO (según referencias técnicas adjuntas)"
-    },
-    {
-     "producto": "Software de gestión de licencias",
-     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
-     "cantidad": 1.0,
-     "unidad": "Global",
-     "detalle": "LINEA 2: Licencia SKETCHUP STUDIO o similar para la unidad de SECPLAN (según referencias técnicas adjuntas)"
-    },
-    {
-     "producto": "Software de gestión de licencias",
-     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
-     "cantidad": 1.0,
-     "unidad": "Global",
-     "detalle": "LINEA 3: Licencia CREATIVE CLOUD FOR TEAMS 1-Y SUSC GOB L1 o Similar para Unidad de Comunicaciones. (según referencias técnicas adjuntas)"
-    },
-    {
-     "producto": "Software de gestión de licencias",
-     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
-     "cantidad": 1.0,
-     "unidad": "Global",
-     "detalle": "LINEA 4:  Licencia SOFTWARE NOTRASNOCHES PRESUPUESTO DE OBRAS de ONDAC o Similar para unidad de SECPLAN. (según referencias técnicas adjuntas)"
-    },
-    {
-     "producto": "Software de gestión de licencias",
-     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
-     "cantidad": 1.0,
-     "unidad": "Global",
-     "detalle": "LINEA 5: Licencias Antivirus Kaspersky Endpoint o Similar para la unidad de Informática. (según referencias técnicas adjuntas)"
-    },
-    {
-     "producto": "Software de gestión de licencias",
-     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
-     "cantidad": 1.0,
-     "unidad": "Global",
-     "detalle": "LINEA 6: Licencia FIREWALL FortiGate-200E o similar para la unidad de Informática. (según referencias técnicas adjuntas)"
-    },
-    {
-     "producto": "Software de gestión de licencias",
-     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
-     "cantidad": 1.0,
-     "unidad": "Global",
-     "detalle": "LINEA 7: Licencia Elementor Pro o similar para \r\nla unidad de Comunicaciones.  (según referencias técnicas adjuntas)"
-    },
-    {
-     "producto": "Software de gestión de licencias",
-     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
-     "cantidad": 1.0,
-     "unidad": "Global",
-     "detalle": "LINEA 8:  Licencia IA Claude o similar para la unidad Informática-Secplan-Control Interno- Jurídico-EGIS. (según referencias técnicas adjuntas)"
-    }
-   ],
-   "items_total": 8,
-   "etapas": 1,
-   "toma_razon": false,
-   "visita_terreno": null,
-   "direccion_visita": "",
-   "entrega_antecedentes": null,
-   "soporte_fisico": null,
-   "direccion_entrega": "",
-   "apertura_tecnica": "2027-01-04T15:02:00",
-   "apertura_economica": "2027-01-04T15:02:00",
-   "respuestas": "2026-12-30T17:42:00",
-   "estimada_adjudicacion": "2027-01-19T16:18:00",
-   "duracion": "12 meses",
-   "renovable": false,
-   "prohibiciones": "Según Art. 28 de las Bases Administrativas",
-   "extension_plazo": false,
-   "modalidad_pago": "pago a 30 días",
-   "estimacion": "presupuesto disponible",
-   "monto_nota": "",
-   "financiamiento": "MUNICIPAL",
-   "obras": false,
-   "reclamos_comprador": 46,
-   "contacto": "Elías Castillo Aguilera",
-   "contacto_email": "",
-   "contacto_fono": ""
-  },
-  "visto": "2026-12-24",
-  "actualizado": "2026-12-31",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=mxGxoKzuq78sCc5mYYVZqkdvkUgSkIrylxLyqvZYNuXTv5CfhMv3QduvIam15Z78OLPuwzfUI2qpD0BZXr2XW9IzdXNBF%2b3QGa5PwDLcOeOOqmVKl6cWI365obGPJntRd16Abl3zZ8QQd5eGxx6JZHwpxsvOlSWyNm%2bQRUdmMGQHx%2bfCVi9xo1Y%2bcox8FUyELtWXctKDbtr2H1KDeBOo94k7RkHMU64olktik1xsARMR7v%2fglGuydJuYM9Fg30mkdCmng0PJgOAQMVm7BCsJym5DDVsdWejvrrDFkPNyHO86ljrB20nvsSM%2fLP7FpGxj"
- },
- {
   "codigo": "3445-14-LE26",
   "nombre": "SOFTWARE DE GESTION GUBERNAMENTAL SC-00286-2026",
   "descripcion": "La necesidad de Departamento Alcaldía Ilustre Municipalidad de Rinconada de contar con Software de Gestión Gubernamental para la correcta y oportuna atención de la comunidad se requiere licitar el licenciamiento de sistemas de  CONTABILIDAD TESORERIA CONCILIACION BANCARIA ACTIVO FIJO LICENCIAS DE CONDUCIR ORDENES DE INGRESO PATENTES COMERCIALES PERMISO DE CIRCULACION PERSONAL REMUNERACIONES",
@@ -453,6 +395,64 @@
   "visto": "2026-12-24",
   "actualizado": "2026-12-31",
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=Tn4czrSG%2f6I9rOe5TWPXBWO%2brRiO2RBE106Mydzb11srzheucIigyrj9%2b2ZwOIyfWCq4YW59FOOGP7SrVka%2b6qYRrYd3K%2fORbZ%2fHaNux4oBWM8lchIzVNhCYhWNslXTp%2f%2fsGjdNF%2fkAVR8cRhANW5E538Sl00NbqDAoJCXpL6y35sVU5JlpAy7bOheXR70BKejVONyo2RubLeUK4EDj59rnyJWqnaKgwpsV7i4XhcmgI%2b0ArX5lJD2C648h%2bSlVx%2b3NtFE1oNpAXnufmeyntbetsXcmiUa18Lya79CMsbiqR7e1%2f%2fwQ5EpWjKMH5MFJ7"
+ },
+ {
+  "codigo": "3759-69-LR26",
+  "nombre": "ARRIENDO DE PLATAFORMA PARA GESTIÓN Y VENTA PCV.",
+  "descripcion": "ARRIENDO DE PLATAFORMA PARA GESTIÓN Y VENTA PCV.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LR",
+  "publicacion": "2026-12-01T15:05:00",
+  "cierre": "2027-01-04T15:01:00",
+  "monto": null,
+  "moneda": "CLP",
+  "organismo": "Ilustre Municipalidad de Yerbas Buenas",
+  "unidad": "Ilustre Municipalidad de Yerbas Buenas",
+  "region": "Región del Maule ",
+  "comuna": "Yerbas Buenas",
+  "categorias": [
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Software de gestión de adquisiciones",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Software de gestión",
+     "cantidad": 1.0,
+     "unidad": "Global",
+     "detalle": "ARRIENDO DE PLATAFORMA PARA GESTIÓN Y VENTA PCV."
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2027-01-04T15:02:00",
+   "apertura_economica": "2027-01-04T15:02:00",
+   "respuestas": "2026-12-14T18:00:00",
+   "estimada_adjudicacion": "2027-01-07T15:33:00",
+   "duracion": "24 meses",
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "presupuesto disponible",
+   "monto_nota": "",
+   "financiamiento": "2209999 PRESUPUESTO MUNICIPAL",
+   "obras": false,
+   "reclamos_comprador": 850,
+   "contacto": "MUNICIPALIDAD DE YERBAS BUENAS",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-02",
+  "actualizado": "2026-12-30",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=niYoQ2C%2fYm8dHOUBdCtP%2bX5uSqRJHCRn7whL36%2fbPMYJ%2blZM0wGN2HG1GrL9AqkuFsk9gY6ADyHUE%2bv8Rw4OeRU0Rm%2bQMJ3q6BZsKxoG%2fyd7SpADlk6ViK04zvb4qBHckmfjM6H%2fzo7uC9pKmFZ691s23PCH2WmJRTSzakBOabZgEG8NhjxWIHGTds8txWtVlqtupNc%2fb1tIXeWrG4KQpD9DBv%2fWrW4D8m%2f1V6I4Azn8JT2nd0K2599NyKPJLsgZypSwHdfWdxHcLqBECVibnEV7Dc1CBH1YyW4jCi13LJnKDnNOfTxrcLKyWZ5yOfij"
  },
  {
   "codigo": "5482-141-LP26",
@@ -1096,8 +1096,8 @@
    "contacto_fono": ""
   },
   "visto": "2026-11-27",
-  "actualizado": "2026-12-25",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=TNP6H%2brGYfuXrJoOwyDrix2%2bC2cRX8cNSemu1LqSVMirzc33tc%2fU7aJDgriT8RZLGoxnpF0EWkZtUFdMz6u5NBFvx8Nrwv7a5DTWNmZv5jHKWte5jndIrxo7wtDwFduVIyLtH4bBAH0hmDTOBoKyKfmsuv5FWeiQCkcrBydaX40X7grV9Q%2bxzXigXHqyvZoEVVxhgyoCDTg0D%2bGqhkyI%2fOJjFzfkQidsLX7GdU0yNWwdhiRt8h3hRe%2fY%2f02HI8R6D7REbsTnsNE9IUK2QCUMNFKGsP5KdcBSErcSVYxjpdPGBDG0N3IMnXK6W2qKcBfv"
+  "actualizado": "2027-01-01",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=lBFTZEptm0X3baeELTbA1PTUFkktCTtPDPkrGhAKhO3zCpvy6xKFcS0Y3ttEVTG88PcNhreCNmm2cT6n08O8ZgqZFnufFyJaJrmWdcGcFKWa5SA9aJMGbt%2bk2ZM05ZmdtBOyde5qsHLlt5SB%2f%2fjqpBgGimgjSgy2kPcTdU%2fn2siXHdov%2fcGamzJ2p9eI8BSNK%2fR2rrMWDI6F%2bODvsQKhneeniL7o7oiC28cRk7VlsR0ZkuFFknY051vPzB1XIKHWcjhjdiWQhJDfA0mafZEA5TzMLgfZBMUnNZqktd7Pkc%2b%2bLWRPEzOnemySYXrJ%2bHr1"
  },
  {
   "codigo": "2013-25-LE26",
@@ -1908,8 +1908,8 @@
    "contacto_fono": ""
   },
   "visto": "2026-12-18",
-  "actualizado": "2026-12-25",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=dTT166wQmBp8gN8%2bY%2b23HNhQRDf9%2fD0%2bl%2fGqzX7sB6SSg6t3d3eWEvPxjHtGB5ySd%2bvpEnv77vaoaWPceSXEJJCdvKTxVmxR8QZputHz%2fhFxwwfezUb9MrfS4nM%2fmvra8gFSNWe%2bzrjJ3%2brcy9p%2fHaQXJR%2b1JTUSeKgoYEXOVCknnHa50SpDNPYZDIivmho3LLGLzCxFog7PQYtLPjJ3c8bCJpBkG07TcM6%2fTvDAhVS1LdLL0G1ycT6wiIo9FoQqFceMwdqh0m7t8%2bu103HUWzDFozX7sfKQm7h4b2QXtraFmVnwl49HsIj3vdhmnNiV"
+  "actualizado": "2027-01-01",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=VBl4B3BIgdJvVhmI4COZL53VvUZJqUtgFRKE3rKo99NL7IlkPPZhkV%2btzqC%2fuLLmRczZOB9pUznLCzRnWi5%2b4LUXPHKJB8fyzVgqC8pr%2f%2fqUyxV1UAoH6CzZ0QJm%2bbbUZmYyG9uJDBZzpaybFoTFDRUOdHWkDg6JeDaVKEALbkrvWI0YieUTn5%2bi9REXOEvVlKiSF4%2bBopfqXgjMLZDj%2fUy%2f%2bIFYIMVSEX92aIrXkmUXcIFmd2OaUO%2b4VbPBeJLq82UL%2b6%2fdDQh4ZjEE9WV%2bmuEYsNXIeNDlvUMNeTgmu2Pp7VAOpNQQ%2bT7MkiA1DPWh"
  },
  {
   "codigo": "2369-106-LP26",
@@ -2150,8 +2150,8 @@
    "contacto_fono": ""
   },
   "visto": "2026-12-18",
-  "actualizado": "2026-12-25",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=SN9bOql4qx8pRZ0cmBoQVv5jjOhVBPqsPpEOHiBfDpJ%2fnAxYAwTjY2IQ5fjMS2wf2sDZKk0zlLJrtNeJqe%2bIjrA%2bEYm86Vl6HpPUNlCzRHa5YnHmSSvodCC8SVBEbLWQL7SG0VWUwQdLSQ%2beDGObncCxpZone5EggCJzt%2bWSCdVxTCARlkDcT4E4f2ZlKYpzEplGHK7xXwNhKKtwG6wYYcp7QkaZdIa%2fSCp13qUGDG6kGNF%2bzFBT%2fXV4sQVjXN2fR%2fX4d9yEYac9gI%2fJ0VBQr91oAYeh0WwGFmZ9bfq%2fVSvsEHLl%2bZDoDoUsafdnGhvP"
+  "actualizado": "2027-01-01",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=MnpBK4zIXcay3p7j7nlnyp78n6XhkTvch5ZV3u7insl9B%2bnOzpJSCthnwwRf0pnlDWEauYn0125453FPDlMQ%2fcgpt4%2fh7GqDIENfxeCMD64lLWUpMkB4J%2fRxir9Yq8Bco5BO3f%2bmyn2CiyD6MW%2b4jUpQHYaI9rqqmVFXS9Jfw%2br0vlT7wWJ3z7S8XYudAxqb%2faZe6dKO%2f9NAJYcOh3KmonshotPgF0v%2fSDKTzD7GiW7eIkU6zSWuhIvrgSnl33FXZ27WYsy3IS1cJeus2vID2XnrVSEvcDBfbOZjs%2fYONjo8Ifzv%2bhBeJ7IR5ZSPyB6o"
  },
  {
   "codigo": "1415862-25-LE26",
@@ -2208,8 +2208,8 @@
    "contacto_fono": ""
   },
   "visto": "2026-12-11",
-  "actualizado": "2026-12-25",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=Z79byE9cclfJkOkLO7Se20aWiy03gNRAm%2fIIsa%2bS1KgTXo%2bgfyUWliR4XtbKfEMImuo0DxZ7S4fJTpSLMku8uJK9TeWDqdGlygB9%2f3izS%2brafKs0Xcf5si2iyGMbwjNytBwqDuhhGTCnstxFhAdugHYIxVxJVnrqv8%2f8pfKDJ%2bMBlgpJJtpNFMC88BpNs4nIDINgfRvur8MOFOYFvDJ1dnx6%2fddTKLZ76c2IGurUJFIQeyiabWp8D0VEuDoqDYDcEOUZlQGDqwJ%2baDiaeRix5sNseU%2bDHaccJyk2Pcyrfy%2bqieeasYGi7VBR0%2fizyHbS"
+  "actualizado": "2027-01-01",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=WprLYquXK4B0hnTRg2RDtd1utAU%2bqtTJkaS33cwPcGx%2fDgzipPGButTOdMEwedD2HEYUF%2f%2ftzMSQUjIs9GolHB%2fWxn7X50uoVONG2ALwbP6F1iiN6llk0P6TR47pJSNrdFAyquo%2f6uHOCbkyHXwePaM%2fdVy5s%2fqztPo34TvzxfbPk9TOA%2f7jfuBS%2b%2fI3%2bbZ5lu9V9O3YGS%2fQLb4iOrF3ltr3Y1cuPudjbzKetQ70bHr1v0TRN20AMqnLbX3F6aG%2b6ZP7L7ZFcHuJ7%2f8dsG7l4zpqOVKgmG%2bBGklecOOYWuhCRUJPv7ZfPqlLBaJpq%2bjm"
  },
  {
   "codigo": "598-40-LP26",
@@ -2656,6 +2656,64 @@
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=Kn%2fq6rbD9A0lF2S94sIH0PzuF%2fAf%2bN96wJjqND1xcTcB3QE2vVVlQPl7NBb2vUqDCZCna9cGqaM6DLMk%2bvdCd%2fe4ilBLGf1Ss1LvJldFSj9JnK2KPKhcHNnLq%2f%2fXpgYFd9GEWq27WMBrypfpi1T04zYqMMRTsEqB4eer6C4LA9u6GVW8UFqG6JTu12YkfnA%2f9Zc526xDOXEgRmnhMBRWygP3CPJCM4FsaddnQJNJy6AYeKftSODq79YDmhMGd4fSDKo9XW0ai3cNju40BPHW5Jos8ioE9z%2flZEUtMn4NdNHRQTnuVqfVo9e2EfarWBvO"
  },
  {
+  "codigo": "2432-53-LE26",
+  "nombre": "Sol. 646 - Sitio web municipal - Adm. Municipal",
+  "descripcion": "Continuidad operativa de su página web municipal, actualmente en funcionamiento y utilizada como canal institucional de información y comunicación con la comunidad.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LE",
+  "publicacion": "2026-12-31T12:28:22.867",
+  "cierre": "2027-01-11T15:30:00",
+  "monto": null,
+  "moneda": "CLP",
+  "organismo": "I MUNICIPALIDAD ESTACION CENTRAL",
+  "unidad": "IMUNI_ESTCENTRAL ADQUISICIONES",
+  "region": "Región Metropolitana de Santiago",
+  "comuna": "Estación Central",
+  "categorias": [
+   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Programas de desarrollo"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Software de desarrollo de plataforma Web",
+     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Programas de desarrollo",
+     "cantidad": 1.0,
+     "unidad": "Unidad",
+     "detalle": "Sol.646 - Sitio web municipal - Adm. municipal"
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2027-01-11T15:31:00",
+   "apertura_economica": "2027-01-11T15:31:00",
+   "respuestas": "2027-01-05T18:00:00",
+   "estimada_adjudicacion": "2027-02-01T18:00:00",
+   "duracion": "12 meses",
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "precio referencial",
+   "monto_nota": "",
+   "financiamiento": "",
+   "obras": false,
+   "reclamos_comprador": 2244,
+   "contacto": "Felipe Ramos",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-31",
+  "actualizado": "2026-12-31",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=4Ml%2bYcFb7ZpU0k4bdH2P41dvRwYXm0xazWtG9N1deoCBs0Z1sMgVswolyAVuTE7MQZjoNbRXsxpttUMQQcTw0VA7dRKFX113QqPDO4V6Sr4OUYuVOjLXnvxxNoIT8DPl2HLSMynZa27Cbcev76eh8CkQz76ScUex4gdDvwo3QCMzY54gB49AcAeE26MX4%2frMsRaioXtCLSALog8I6BdU%2fWSJT6fuxENM3De5cPRNcpjhSe4LL04rLk1wbyNkQiZBVCweSxunQ3r3sy8tK6lSsbfPeJ7IEbdGgYHBsaFt6x3urvrIG%2bZwypQiJsfG9%2f4H"
+ },
+ {
   "codigo": "3798-26-LE26",
   "nombre": "REESTRUCTURACIÓN RED DE DATOS EDIFICIO CONSISTORIAL EMPEDRADO RECURSOS PROPIOS.",
   "descripcion": "REESTRUCTURACIÓN RED DE DATOS EDIFICIO CONSISTORIAL, EMPEDRADO/ RECURSOS PROPIOS, SEGÚN DOCUMENTACIÓN ADJUNTA.",
@@ -2770,64 +2828,6 @@
   "visto": "2026-12-30",
   "actualizado": "2026-12-30",
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=iXQAojD%2bWxI2OS7JbzxXqRJTNza52iw3XDqpZ6r2hOA41TGIau4jnAoT8jRijDcNoMYeFFUxlfHO6gYA77QppT5PIv4CQ26KwvGf633AqKQTitLqBycvUpLLZm6MHVVd6%2fXgLOP8uUaZGVJCH4RULKTzXMilcC0dmJCwUlqYbvU5WFYwpUMcnptWsfcNa75X2yACLOPJhJhwPrKvep6Wd%2bUfV1a6rW8zrYr5ApYLbnPHsnTNlFacvNwcHd9f6eCIGbTqZ2mgGo4bfqeZhMQvgGuCRcJFlT6dWsFXiZRSFc30KhK%2fFfv8l3XvboUjVyPm"
- },
- {
-  "codigo": "2432-53-LE26",
-  "nombre": "Sol. 646 - Sitio web municipal - Adm. Municipal",
-  "descripcion": "Continuidad operativa de su página web municipal, actualmente en funcionamiento y utilizada como canal institucional de información y comunicación con la comunidad.",
-  "estado": "Publicada",
-  "codigo_estado": "5",
-  "tipo": "LE",
-  "publicacion": "2026-12-31T12:28:22.867",
-  "cierre": "2027-01-11T15:30:00",
-  "monto": null,
-  "moneda": "CLP",
-  "organismo": "I MUNICIPALIDAD ESTACION CENTRAL",
-  "unidad": "IMUNI_ESTCENTRAL ADQUISICIONES",
-  "region": "Región Metropolitana de Santiago",
-  "comuna": "Estación Central",
-  "categorias": [
-   "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Programas de desarrollo"
-  ],
-  "requerimientos": {
-   "items": [
-    {
-     "producto": "Software de desarrollo de plataforma Web",
-     "categoria": "Tecnologías de la información, telecomunicaciones y radiodifusión / Software / Programas de desarrollo",
-     "cantidad": 1.0,
-     "unidad": "Unidad",
-     "detalle": "Sol.646 - Sitio web municipal - Adm. municipal"
-    }
-   ],
-   "items_total": 1,
-   "etapas": 1,
-   "toma_razon": false,
-   "visita_terreno": null,
-   "direccion_visita": "",
-   "entrega_antecedentes": null,
-   "soporte_fisico": null,
-   "direccion_entrega": "",
-   "apertura_tecnica": "2027-01-11T15:31:00",
-   "apertura_economica": "2027-01-11T15:31:00",
-   "respuestas": "2027-01-05T18:00:00",
-   "estimada_adjudicacion": "2027-02-01T18:00:00",
-   "duracion": "12 meses",
-   "renovable": false,
-   "prohibiciones": "",
-   "extension_plazo": false,
-   "modalidad_pago": "pago a 30 días",
-   "estimacion": "precio referencial",
-   "monto_nota": "",
-   "financiamiento": "",
-   "obras": false,
-   "reclamos_comprador": 2244,
-   "contacto": "Felipe Ramos",
-   "contacto_email": "",
-   "contacto_fono": ""
-  },
-  "visto": "2026-12-31",
-  "actualizado": "2026-12-31",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=4Ml%2bYcFb7ZpU0k4bdH2P41dvRwYXm0xazWtG9N1deoCBs0Z1sMgVswolyAVuTE7MQZjoNbRXsxpttUMQQcTw0VA7dRKFX113QqPDO4V6Sr4OUYuVOjLXnvxxNoIT8DPl2HLSMynZa27Cbcev76eh8CkQz76ScUex4gdDvwo3QCMzY54gB49AcAeE26MX4%2frMsRaioXtCLSALog8I6BdU%2fWSJT6fuxENM3De5cPRNcpjhSe4LL04rLk1wbyNkQiZBVCweSxunQ3r3sy8tK6lSsbfPeJ7IEbdGgYHBsaFt6x3urvrIG%2bZwypQiJsfG9%2f4H"
  },
  {
   "codigo": "5240-117-LR26",
@@ -3302,64 +3302,6 @@
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=tSTtlrQY75XxWcZkBH2NhjPdo4Q%2bNCOfidkeCVrIZz%2bjq9N8Wnx4Qdvsjwtf41gS0eYFgO4w4NvJKEJVRPUEJwVMikOC73fv%2bCfRlACn5vyT50S3GDFFxNYXOWLVW4SuquaRj%2fcUA6lNop6VYnYuwU2ZSDyV%2fFwz5iZjeQ%2fEqUTm%2bRrvb27gS67f2WtEVAil6djzE1ii9fI6qkRQpmXO1XaPgQ%2bEJUa2zLfSNlmd1opymznjmmaDs%2fJOnYAwEU9KqrQTvFVHVj1lVcKjVxiT4SU%2b0CkKpsoPNadJYPIZvQn7f%2bwgdEYJ1DjcTkBSH%2bxR"
  },
  {
-  "codigo": "3838-116-LE26",
-  "nombre": "SERVICIO DE TELEFONÍA Y DATOS MÓVILES",
-  "descripcion": "SERVICIO DE TELEFONÍA Y DATOS MÓVILES. Según Bases Administrativas, Bases Técnicas y Formatos adjuntos.",
-  "estado": "Publicada",
-  "codigo_estado": "5",
-  "tipo": "LE",
-  "publicacion": "2026-12-29T17:49:33.147",
-  "cierre": "2027-01-12T15:00:00",
-  "monto": 35000000.0,
-  "moneda": "CLP",
-  "organismo": "I MUNICIPALIDAD DE SANTA CRUZ",
-  "unidad": "I MUNICIPALIDAD DE SANTA CRUZ",
-  "region": "Región del Libertador General Bernardo O´Higgins",
-  "comuna": "",
-  "categorias": [
-   "Servicios básicos y de información pública / Telecomunicaciones / Comunicaciones móviles"
-  ],
-  "requerimientos": {
-   "items": [
-    {
-     "producto": "Servicios de telefonía móvil",
-     "categoria": "Servicios básicos y de información pública / Telecomunicaciones / Comunicaciones móviles",
-     "cantidad": 1.0,
-     "unidad": "Global",
-     "detalle": "SERVICIO DE TELEFONÍA Y DATOS MÓVILES. Según Bases Administrativas, Bases Técnicas y Formatos adjuntos."
-    }
-   ],
-   "items_total": 1,
-   "etapas": 1,
-   "toma_razon": false,
-   "visita_terreno": null,
-   "direccion_visita": "",
-   "entrega_antecedentes": null,
-   "soporte_fisico": null,
-   "direccion_entrega": "",
-   "apertura_tecnica": "2027-01-12T15:01:00",
-   "apertura_economica": "2027-01-12T15:01:00",
-   "respuestas": "2027-01-07T18:00:00",
-   "estimada_adjudicacion": "2027-02-10T18:00:00",
-   "duracion": "18 meses",
-   "renovable": false,
-   "prohibiciones": "",
-   "extension_plazo": false,
-   "modalidad_pago": "pago a 30 días",
-   "estimacion": "presupuesto disponible",
-   "monto_nota": "",
-   "financiamiento": "",
-   "obras": false,
-   "reclamos_comprador": 195,
-   "contacto": "Jaime Ordenes",
-   "contacto_email": "",
-   "contacto_fono": ""
-  },
-  "visto": "2026-12-30",
-  "actualizado": "2026-12-30",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=O7uuqzzlQqekcBTI4mKlFnsp4EnZYUSziLPM0opYxG4GLzLgQP06grUXKRAk81ng4bm0rHaF2vcv18XiDG3FzEQTVqVmgjv661YT2C3wd4iZyc6bBC5dJ6ASiZu7UXEP5HFrXvkgVSW0fc47aHRqt1Ap4%2fMvMM86Perdxicxuv7noT01ZT1cGJDcLDZRm5xfDN0m780rMRi5fTLmy2Pb%2byyV%2bT6t2kYq6Psy0Ed7Ik64Ck%2f6%2f1eAWwX6gy9J3RxxgfBRBrGut%2fLVlryn475Q%2bVl2mNdQVbaDlSBIicwyXbUkfhlp6Ych290Zcu0%2b%2bMGy"
- },
- {
   "codigo": "1057509-470-LP26",
   "nombre": "OPERACIÓN CONTROL Y TRABAJOS MENORES DE LOS SISTEMAS DE AUTOMATIZACIÓN Y CONTROL CENTRALIZADO nat",
   "descripcion": "El Hospital Regional de Ñuble, ubicado en Av. O’Higgins N°1651, comuna de Chillán, perteneciente al Servicio de Salud Ñuble, requiere la operación, control y trabajos menores de los Sistemas de Automatización y Control Centralizado y sistemas asociados del establecimiento, en régimen presencial y continuo durante las 24 horas del día, los 7 días de la semana, incluidos sábados, domingos y festivos, durante un período de 12 meses, conforme a las condiciones establecidas en las presentes bases. Esta licitación tiene por objetivo asegurar la continuidad operacional, disponibilidad, confiabilidad y correcto funcionamiento de las plataformas tecnológicas, equipos, dispositivos de campo, redes de comunicación y demás componentes de los sistemas de automatización del Hospital, acorde con los protocolos técnicos y administrativos del establecimiento.",
@@ -3418,6 +3360,64 @@
   "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=vQRJvLe%2bQ0TnoJ7w8ZBQuehAdvoICZNV6JPcjJcUlBaf0rUHNMVNjJJhlcR66L2J%2bKLMOuP63ULaHyJ%2fEakbJjUMZR8rirPrVg%2beFRXr89%2f0WVVS9fCzqMFMg4am4QOeqUsOvX0F6x5ODfhqe7YIqdNx21EB239dYx4KmfpOZH%2fuwSAC0%2ffdkCoBmJ2MBe83WGxfFTyxHeSRXQoBttslnlcpwOzx0q6MnB5j14bbI%2fJ%2fRILIUvmkYiH42PttypoDYbkIAyxYTqIaL%2fMqntgig0ZrA3sKmkfsuF66VyuibBSEtxX6%2bmeiIF5gNtyz33Q%2f"
  },
  {
+  "codigo": "3838-116-LE26",
+  "nombre": "SERVICIO DE TELEFONÍA Y DATOS MÓVILES",
+  "descripcion": "SERVICIO DE TELEFONÍA Y DATOS MÓVILES. Según Bases Administrativas, Bases Técnicas y Formatos adjuntos.",
+  "estado": "Publicada",
+  "codigo_estado": "5",
+  "tipo": "LE",
+  "publicacion": "2026-12-29T17:49:33.147",
+  "cierre": "2027-01-12T15:00:00",
+  "monto": 35000000.0,
+  "moneda": "CLP",
+  "organismo": "I MUNICIPALIDAD DE SANTA CRUZ",
+  "unidad": "I MUNICIPALIDAD DE SANTA CRUZ",
+  "region": "Región del Libertador General Bernardo O´Higgins",
+  "comuna": "",
+  "categorias": [
+   "Servicios básicos y de información pública / Telecomunicaciones / Comunicaciones móviles"
+  ],
+  "requerimientos": {
+   "items": [
+    {
+     "producto": "Servicios de telefonía móvil",
+     "categoria": "Servicios básicos y de información pública / Telecomunicaciones / Comunicaciones móviles",
+     "cantidad": 1.0,
+     "unidad": "Global",
+     "detalle": "SERVICIO DE TELEFONÍA Y DATOS MÓVILES. Según Bases Administrativas, Bases Técnicas y Formatos adjuntos."
+    }
+   ],
+   "items_total": 1,
+   "etapas": 1,
+   "toma_razon": false,
+   "visita_terreno": null,
+   "direccion_visita": "",
+   "entrega_antecedentes": null,
+   "soporte_fisico": null,
+   "direccion_entrega": "",
+   "apertura_tecnica": "2027-01-12T15:01:00",
+   "apertura_economica": "2027-01-12T15:01:00",
+   "respuestas": "2027-01-07T18:00:00",
+   "estimada_adjudicacion": "2027-02-10T18:00:00",
+   "duracion": "18 meses",
+   "renovable": false,
+   "prohibiciones": "",
+   "extension_plazo": false,
+   "modalidad_pago": "pago a 30 días",
+   "estimacion": "presupuesto disponible",
+   "monto_nota": "",
+   "financiamiento": "",
+   "obras": false,
+   "reclamos_comprador": 195,
+   "contacto": "Jaime Ordenes",
+   "contacto_email": "",
+   "contacto_fono": ""
+  },
+  "visto": "2026-12-30",
+  "actualizado": "2026-12-30",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=O7uuqzzlQqekcBTI4mKlFnsp4EnZYUSziLPM0opYxG4GLzLgQP06grUXKRAk81ng4bm0rHaF2vcv18XiDG3FzEQTVqVmgjv661YT2C3wd4iZyc6bBC5dJ6ASiZu7UXEP5HFrXvkgVSW0fc47aHRqt1Ap4%2fMvMM86Perdxicxuv7noT01ZT1cGJDcLDZRm5xfDN0m780rMRi5fTLmy2Pb%2byyV%2bT6t2kYq6Psy0Ed7Ik64Ck%2f6%2f1eAWwX6gy9J3RxxgfBRBrGut%2fLVlryn475Q%2bVl2mNdQVbaDlSBIicwyXbUkfhlp6Ych290Zcu0%2b%2bMGy"
+ },
+ {
   "codigo": "188-121-LP26",
   "nombre": "CONTRATACIÓN DE UN SOFTWARE DE GESTIÓN",
   "descripcion": "CONTRATACIÓN DE UN SOFTWARE DE GESTIÓN ADMINISTRATIVA INTEGRADA PARA LA CORPORACIÓN MUNICIPAL DE LA FLORIDA - COMUDEF",
@@ -3466,14 +3466,14 @@
    "monto_nota": "SEGÚN RESOLUCIÓN N°516-2026",
    "financiamiento": "COMUDEF",
    "obras": false,
-   "reclamos_comprador": 1671,
+   "reclamos_comprador": 1680,
    "contacto": "Adrián Jaramillo",
    "contacto_email": "",
    "contacto_fono": ""
   },
   "visto": "2026-12-11",
-  "actualizado": "2026-12-25",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=T%2b5a94PPIFHJMSsI84me2xrOgYjawZ2HmNosaYOU0CXNcxbpe1KlMzRRF8ZxwnJrRqxGZBsikkGui8fPfFWeRAPspjDdLfzDAs%2b3UhuA6Zf36bSOtybt9A6va3qxQwg%2fEhatB%2bRJQ1k9nz54ZV4WfSUy4%2f7BWhtLReFNxF%2fTbsntxjPjstRuycdJZikWmsB%2bOXeS4EM1VfZ3d%2fPiWBFt2vp5XBaSM4Ewd%2fDdl5rPbdrjpGhQ12WF6CCOgb9xfrMk1UdqSBmChQFcFtOiZN8CmrLA%2fzdatt9kPeHT77Io%2f4d2aLpGHfVb9eU0ftFAxRHw"
+  "actualizado": "2027-01-01",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=eC13CcOqszixNJDF6G2lno%2bX3qLTL3G93wOQbl8v%2b9GP2j5NmO3rnHyE7LX8D2jjVDFLd6B5Z5eVzXMx%2ftBR%2bpzIiTqpMmuaUGUKi5tkFEUdKYtudC7Jos0jZwobrPlR23E29SqYaGd3%2bRD%2fMLRE6NnGsWWy91AHMaEmKshzkPggo3W0ILs4iPyAXpml9ZMR%2fMNBEKestMXKFKdsx6SygCJB2S%2bXCn0yNuNwd9Um9GI2eKvfMPXiFHWd7ysK6R7OOkzj1rcX3aO8E9hEKOG%2fCKsQlwOnKXbDMbzg4dnAwppaw%2bJrlMh35v0paEmIK55N"
  },
  {
   "codigo": "548874-100-LR26",
@@ -3582,14 +3582,14 @@
    "monto_nota": "",
    "financiamiento": "",
    "obras": false,
-   "reclamos_comprador": 5919,
+   "reclamos_comprador": 5935,
    "contacto": "Gisela Teresa Castro Gomez",
    "contacto_email": "",
    "contacto_fono": ""
   },
   "visto": "2026-12-18",
-  "actualizado": "2026-12-25",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=h8JRLwHY8SaF4TYCfrEbX6%2b1PT1n0Vy1M6mTcyA3XE4qkokowdCdwTzp3J8lW%2flkPRmqorwTfr0x5WRDuyYtXqElLWBvcXMIK3z9TjR3pmw4OQ31aCAnDqt2ipC0kY7T6OTAxAAe3nC7Oqcn%2bKN7%2b%2fl342sMPQh572MGvX5N3Orq6kSP4KVss%2fITF1xnf0t58Sj7JNj5GS4uwGCh4p9QEz2xSWfdyFpDE7wL%2bgG3e5o1dxpzjWeoR4prZ8gtsmnUCrGeUEoRBmYIddcGGzjKPsS9yTo0VSJNzCU4gVg%2b80EVon1mUereuxS58vwzAH1G"
+  "actualizado": "2027-01-01",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=FDhopKEGzaZllLu2isDt2ABlABavpl3txocv%2fptcSrC%2fXA83Yd61uOsDCjSq9JTjAuLj%2fYgPD60G7vQ39KsFXsZROdxqCw1PlMKSX%2b%2fyyyne3w8n%2fNozyU%2fSrYHsbFmhAx23Hy2p6T4%2bMjOXcM949C39JC4DbolSB10KkmZRL6JB33QKKDAg6h1jRftHQQxNleYkWk%2b6nu5w%2fYpJi0HGP3ElgHq2UgAXhRlBcc%2fS71HnF39ZFJgzB3fn%2fDR1NjuOkiNze7flIG4XonGCSSSiMDLFdYF51nJfRWDUE88%2fRnx%2fsWKFsVxQcnjNL6KELV0q"
  },
  {
   "codigo": "1456841-7-LE26",
@@ -3943,8 +3943,8 @@
    "contacto_fono": ""
   },
   "visto": "2026-12-18",
-  "actualizado": "2026-12-25",
-  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=l1cEsiW6u5xCTMk1WPHUWBITTVjhRJed%2f3rlaciMquICzMU8aQznM1PVxqQE%2fx9CWEY1mxor3coi3t2FD1AK0pYMxaiZjNM4shs%2byZqCS4JIBYVx7LcjKtxhdOqmDuzQGRSPleFJBAQcn9orjcijd6zFULeuaT6U9HYKtF%2fZc7v%2fMgM9vjHhlPLTf%2bJC2%2b1Wd1Ec4StdIUw%2ba1w2494z8rPeNsYNE067iSSeXEn8s8cfg1uBGm6SD84oZpfyfScALhFYg%2bwfJ1G5zf8DMbnEVX6SS1KcJwn60sHFV7aY9gbFH5X7tnYa7JZAwvOUX63h"
+  "actualizado": "2027-01-01",
+  "url_anexos": "https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=XhRT4hhVhxi4WHu3elZcCZjS4D5iG9K4PAkoTlEeXPnuNocK98hvHr1ZvqEPMHI96YH7YxSMkHipTbJ8pUpLk%2f5kmFYduBlQNEkGfwHfAxB5f81QqX4sEO8ojzBOPglLTREYl7EEphRSu8WYQrokh04AI%2fMOORAAxQO9OMwN9Q9Npq%2b4MPKpBQMXEoIe%2feUGYnouSRn7alFIZ5rws5lm6%2fI1aThQmJVnFYDvHcX6xD0OSXukQzdxG4iupdXR8snfq%2fKjghP03J9voaavUt8Yt8jzTEXODDYqKQqiN0qpHSetivsFCZY8aLQRGnV4aKvo"
  },
  {
   "codigo": "529229-3-LR26",
